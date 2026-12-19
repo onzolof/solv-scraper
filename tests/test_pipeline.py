@@ -1,4 +1,5 @@
 import csv
+import json
 from datetime import date
 from pathlib import Path
 
@@ -6,24 +7,55 @@ from solv_scraper.affinity_export import run_affinity_export
 from solv_scraper.filter_club import run_filter
 from solv_scraper.merge import run_merge
 
+FIXTURES = Path(__file__).parent / "fixtures"
+
 
 def test_merge_filter_affinity(tmp_path):
     data_dir = tmp_path / "downloaded-data"
     data_dir.mkdir()
-    csv_content = (
-        "Kategorie;Laenge;Steigung;PoAnz;Rang;Name;Jahrgang;Ort;Club;Zeit\n"
-        "H40;5.3;0;22;3;Test Runner;40;Appenzell;OLG St. Gallen/App.;1:00:00\n"
-    ).encode("iso-8859-1")
-    csv_path = data_dir / "2026-04-15-test-ol.csv"
-    csv_path.write_bytes(csv_content)
-    meta = {
-        "event_name": "Test OL",
-        "event_date": "2026-04-15",
-        "event_location": "Test Area",
-        "filename": csv_path.name,
-    }
-    (data_dir / f"{csv_path.name}.meta.json").write_text(
-        __import__("json").dumps(meta),
+    json_path = data_dir / "2026-04-15-test-ol.json"
+    json_path.write_text(
+        json.dumps(
+            {
+                "data": {
+                    "type": "default",
+                    "result_list_classes": [
+                        {
+                            "short_name": "H40",
+                            "course_length": 5300,
+                            "course_climb": 0,
+                            "course_control_count": 22,
+                            "entries": [
+                                {
+                                    "type": "individual",
+                                    "firstname": "Test",
+                                    "lastname": "Runner",
+                                    "birth_year": 1986,
+                                    "city": "Appenzell",
+                                    "clubs": [{"name": {"de": "OLG St. Gallen/App."}}],
+                                    "time": "3600.000",
+                                    "position": 3,
+                                }
+                            ],
+                        }
+                    ],
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    (data_dir / f"{json_path.name}.meta.json").write_text(
+        json.dumps(
+            {
+                "event_name": "Test OL",
+                "event_date": "2026-04-15",
+                "event_location": "Test Area",
+                "filename": json_path.name,
+                "format_slug": "individual",
+                "discipline_slug": "foot",
+                "list_type": "default",
+            }
+        ),
         encoding="utf-8",
     )
 

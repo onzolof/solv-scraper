@@ -7,7 +7,7 @@ import re
 import unicodedata
 from pathlib import Path
 
-BASE_URL = "https://o-l.ch/cgi-bin/"
+GATEWAY_BASE_URL = "https://gateway.swiss-orienteering.ch"
 USER_AGENT = "solv-scraper/0.1 (Swiss orienteering results; github.com/jonasvogel/solv-scraper)"
 
 # Month keys are matched after lowercasing and UMLAUT_MAP translation (ä→ae, etc.).

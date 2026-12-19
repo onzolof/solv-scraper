@@ -1,10 +1,4 @@
-from pathlib import Path
-
-from solv_scraper.parse_index import parse_index_html
 from solv_scraper.utils import parse_german_date, slugify_event_name
-
-
-FIXTURES = Path(__file__).parent / "fixtures"
 
 
 # All month name variants observed on o-l.ch (2020–2026 index pages).
@@ -51,35 +45,4 @@ def test_parse_german_date_full_month_names():
 
 def test_slugify():
     assert slugify_event_name("52. Galgener OL") == "galgener-ol"
-
-
-def test_parse_index_snippet():
-    html = (FIXTURES / "index_snippet.html").read_text(encoding="utf-8")
-    events = parse_index_html(html)
-    assert len(events) == 2
-    assert events[0].result_event_id == "3933"
-    assert events[0].event_date == "2026-05-17"
-    assert events[0].event_name == "52. Galgener OL"
-    assert "result_event_id=3933" in events[0].csv_url
-
-
-def test_parse_index_june_and_march():
-    html = (FIXTURES / "index_june_snippet.html").read_text(encoding="utf-8")
-    events = parse_index_html(html)
-    assert len(events) == 2
-    assert events[0].result_event_id == "3948"
-    assert events[0].event_date == "2026-06-07"
-    assert events[0].event_name == "48. Wisliger OL"
-    assert events[1].result_event_id == "3864"
-    assert events[1].event_date == "2026-03-01"
-    assert events[1].event_name == "18. Stöff Memorial OL"
-
-
-def test_parse_index_name_only_in_anchor():
-    """Some events put the full title in the link text with only a date after it."""
-    html = (FIXTURES / "index_name_in_anchor_snippet.html").read_text(encoding="utf-8")
-    events = parse_index_html(html)
-    assert len(events) == 1
-    assert events[0].result_event_id == "2808"
-    assert events[0].event_date == "2021-04-09"
-    assert events[0].event_name == "1. Milchsuppe-Abend OL"
+    assert slugify_event_name("Sprint Ski-OL Realp, Ski-OL Cup 2") == "sprint-ski-ol-realp-ski-ol-cup-2"

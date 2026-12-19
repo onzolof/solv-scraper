@@ -1,0 +1,63 @@
+{
+  "data": [
+    {
+      "id": "01a26f9d-79a9-7235-830e-f15ae3910fdc",
+      "fixture_type": "race",
+      "start_date": "2026-12-05",
+      "discipline_slug": "foot",
+      "format_slug": "individual",
+      "name": {"de": "Zuger Samichlaus OL"},
+      "map_name": {"de": "Steinhauserwald"},
+      "published_result_lists": [
+        {"id": "01a26fc7-128c-7600-b9f7-83ec26040261", "type": "default", "name": {}}
+      ]
+    },
+    {
+      "id": "01a26f9d-6f6e-77db-b1e4-781d5402dab0",
+      "fixture_type": "race",
+      "start_date": "2026-01-11",
+      "discipline_slug": "foot",
+      "format_slug": "individual",
+      "name": {"de": "Winter Stadt OL"},
+      "map_name": {"de": "Uster"},
+      "published_result_lists": [
+        {"id": "list-default", "type": "default", "name": {}},
+        {"id": "list-final", "type": "final", "name": {}},
+        {"id": "list-legs", "type": "legs", "name": {}},
+        {"id": "list-splits", "type": "split_times", "name": {}}
+      ]
+    },
+    {
+      "id": "01a26f9d-7371-7e28-a375-5fba9266757b",
+      "fixture_type": "race",
+      "start_date": "2026-08-08",
+      "discipline_slug": "foot",
+      "format_slug": "team",
+      "name": {"de": "SIMM - Swiss International Mountain Marathon"},
+      "map_name": {},
+      "published_result_lists": [
+        {"id": "simm-1", "type": "stage-1", "name": {"de": "Tag 1"}},
+        {"id": "simm-2", "type": "stage-2", "name": {"de": "Tag 2"}}
+      ]
+    },
+    {
+      "id": "01a26f9d-702d-7b37-8566-a97b10f99f9a",
+      "fixture_type": "race",
+      "start_date": "2026-05-23",
+      "discipline_slug": "foot",
+      "format_slug": "relay",
+      "name": {"de": "Pfingststaffel"},
+      "map_name": {"de": "Communal de la Sagne"},
+      "published_result_lists": [
+        {"id": "pfingst-side", "type": "side_event", "name": {"de": "Gesamt"}},
+        {"id": "pfingst-side-legs", "type": "side_event_legs", "name": {}}
+      ]
+    }
+  ],
+  "meta": {
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 250,
+    "total": 4
+  }
+}

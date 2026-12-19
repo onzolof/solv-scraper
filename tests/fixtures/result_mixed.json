@@ -1,0 +1,38 @@
+{
+  "data": {
+    "id": "list-mixed",
+    "type": "default",
+    "result_list_classes": [
+      {
+        "short_name": "Samichlaus",
+        "course_length": 2530,
+        "course_climb": 70,
+        "course_control_count": 10,
+        "entries": [
+          {
+            "type": "individual",
+            "firstname": "Claude",
+            "lastname": "Müller Werder",
+            "birth_year": null,
+            "city": null,
+            "clubs": [],
+            "time": "2432.000",
+            "position": 1,
+            "swiss_status_text": null
+          },
+          {
+            "type": "team",
+            "name": {"de": "Team"},
+            "clubs": [],
+            "time": "3973.000",
+            "position": 34,
+            "members": [
+              {"firstname": "Alex", "lastname": "Somieski", "birth_year": null},
+              {"firstname": "Nina", "lastname": "Beispiel", "birth_year": null}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

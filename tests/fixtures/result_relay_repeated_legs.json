@@ -1,0 +1,31 @@
+{
+  "data": {
+    "id": "list-relay-repeat",
+    "type": "default",
+    "result_list_classes": [
+      {
+        "short_name": "TRE",
+        "course_length": null,
+        "course_climb": null,
+        "course_control_count": null,
+        "entries": [
+          {
+            "type": "team",
+            "name": {"de": "OLG Beispiel"},
+            "clubs": [{"name": {"de": "OLG Beispiel"}}],
+            "time": "6080.000",
+            "position": 1,
+            "members": [
+              {"firstname": "Timo", "lastname": "Tantanini", "birth_year": 1998, "leg": 1},
+              {"firstname": "Loic", "lastname": "Fäh", "birth_year": 1999, "leg": 2},
+              {"firstname": "Thomas", "lastname": "Curiger", "birth_year": 1997, "leg": 3},
+              {"firstname": "Timo", "lastname": "Tantanini", "birth_year": 1998, "leg": 4},
+              {"firstname": "Loic", "lastname": "Fäh", "birth_year": 1999, "leg": 5},
+              {"firstname": "Thomas", "lastname": "Curiger", "birth_year": 1997, "leg": 6}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

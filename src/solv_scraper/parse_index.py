@@ -1,71 +1,73 @@
-"""Parse o-l.ch year index pages for event listings."""
+"""Parse Gateway fixture listings for race result downloads."""
 
 from __future__ import annotations
 
-import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from typing import Any
 
-from bs4 import BeautifulSoup
+SKIP_LIST_TYPES = frozenset({"legs", "side_event_legs", "split_times"})
 
-from solv_scraper.utils import BASE_URL, parse_german_date, unescape_html
+
+def translatable_text(value: Any) -> str:
+    """Return the German string from a translatable object, or empty."""
+    if not value:
+        return ""
+    if isinstance(value, str):
+        return value.strip()
+    if isinstance(value, dict):
+        text = value.get("de") or next((v for v in value.values() if v), "")
+        return str(text).strip()
+    return str(value).strip()
+
+
+@dataclass(frozen=True)
+class ResultListRef:
+    list_id: str
+    list_type: str
+    name: str = ""
 
 
 @dataclass(frozen=True)
 class EventListing:
-    result_event_id: str
-    short_name: str
+    fixture_id: str
     event_date: str
     event_name: str
-    csv_url: str
+    event_location: str
+    format_slug: str
+    discipline_slug: str
+    result_lists: tuple[ResultListRef, ...] = field(default_factory=tuple)
 
 
-EVENT_LINK_RE = re.compile(
-    r'results\?type=rang&result_event_id=(\d+)&kind=all&csv=1',
-)
-
-
-def parse_index_html(html: str) -> list[EventListing]:
-    """Extract events from a year index page."""
-    soup = BeautifulSoup(html, "html.parser")
+def parse_fixtures_payload(payload: dict[str, Any]) -> list[EventListing]:
+    """Extract race fixtures from a Gateway fixtures response."""
     events: list[EventListing] = []
-    seen_ids: set[str] = set()
-
-    for anchor in soup.find_all("a", href=True):
-        href = anchor["href"]
-        match = EVENT_LINK_RE.search(href)
-        if not match:
-            continue
-        event_id = match.group(1)
-        if event_id in seen_ids:
-            continue
-
-        short_name = unescape_html(anchor.get_text())
-        tail = anchor.next_sibling
-        if tail is None:
-            continue
-        tail_text = str(tail)
-        parts = re.split(r"\s{2,}", tail_text.strip(), maxsplit=1)
-        if not parts:
-            continue
-        date_str = parts[0].strip()
-        event_date = parse_german_date(date_str)
-        if not event_date:
-            continue
-
-        if len(parts) >= 2 and parts[1].strip():
-            full_name = unescape_html(parts[1].strip())
-        else:
-            full_name = short_name
-        csv_url = href if href.startswith("http") else BASE_URL + href.lstrip("/")
+    for item in payload.get("data") or []:
+        lists = []
+        for published in item.get("published_result_lists") or []:
+            list_id = published.get("id")
+            if not list_id:
+                continue
+            lists.append(
+                ResultListRef(
+                    list_id=str(list_id),
+                    list_type=str(published.get("type") or "default"),
+                    name=translatable_text(published.get("name")),
+                )
+            )
         events.append(
             EventListing(
-                result_event_id=event_id,
-                short_name=short_name,
-                event_date=event_date,
-                event_name=full_name,
-                csv_url=csv_url,
+                fixture_id=str(item.get("id") or ""),
+                event_date=str(item.get("start_date") or ""),
+                event_name=translatable_text(item.get("name")),
+                event_location=translatable_text(item.get("map_name")),
+                format_slug=str(item.get("format_slug") or ""),
+                discipline_slug=str(item.get("discipline_slug") or ""),
+                result_lists=tuple(lists),
             )
         )
-        seen_ids.add(event_id)
-
     return events
+
+
+def select_result_lists(event: EventListing) -> list[ResultListRef]:
+    """Keep overall lists; drop leg and split-time alternate views."""
+    return [item for item in event.result_lists if item.list_type not in SKIP_LIST_TYPES]

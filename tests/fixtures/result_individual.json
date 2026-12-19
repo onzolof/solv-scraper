@@ -1,0 +1,45 @@
+{
+  "data": {
+    "id": "list-individual",
+    "type": "default",
+    "fixture": {
+      "id": "fix-1",
+      "name": {"de": "Ski-OL SM Sprint"},
+      "start_date": "2026-01-17"
+    },
+    "result_list_classes": [
+      {
+        "short_name": "HE",
+        "course_length": 3990,
+        "course_climb": 125,
+        "course_control_count": 20,
+        "entries": [
+          {
+            "type": "individual",
+            "firstname": "Lavio",
+            "lastname": "Müller",
+            "birth_year": 2007,
+            "city": "Einsiedeln",
+            "clubs": [{"name": {"de": "OLG Galgenen/Goldau"}}],
+            "time": "1032.000",
+            "position": 1,
+            "iof_status_code": "OK",
+            "swiss_status_text": null
+          },
+          {
+            "type": "individual",
+            "firstname": "Test",
+            "lastname": "Runner",
+            "birth_year": 1990,
+            "city": "St. Gallen",
+            "clubs": [{"name": {"de": "OLG St.Gallen/Appenzell"}}],
+            "time": null,
+            "position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f."
+          }
+        ]
+      }
+    ]
+  }
+}

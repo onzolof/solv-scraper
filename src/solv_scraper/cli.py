@@ -15,7 +15,7 @@ from solv_scraper.utils import project_root
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
-        description="Download and aggregate Swiss orienteering results from o-l.ch",
+        description="Download and aggregate Swiss orienteering results from the Swiss Orienteering Gateway API",
     )
     parser.add_argument(
         "--year",
@@ -34,20 +34,11 @@ def main(argv: list[str] | None = None) -> None:
         action="store_true",
         help="Skip download step; only merge and filter existing data",
     )
-    parser.add_argument(
-        "--skip-location-fetch",
-        action="store_true",
-        help="Do not fetch fixture pages for event location during download",
-    )
     args = parser.parse_args(argv)
     root = args.root or project_root()
 
     if not args.skip_download:
-        run_download(
-            args.year,
-            root,
-            fetch_locations=not args.skip_location_fetch,
-        )
+        run_download(args.year, root)
     run_merge(root)
     run_filter(root)
     run_affinity_export(root)

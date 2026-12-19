@@ -1,6 +1,6 @@
 # solv-scraper
 
-Python scraper for Swiss orienteering (SOLV) results from [o-l.ch](https://o-l.ch/cgi-bin/results). Downloads per-event CSV files, merges them into a unified dataset, and extracts top-10 results for OLG St.Gallen/Appenzell (OLGSGA).
+Python scraper for Swiss orienteering (SOLV) results from the public [Swiss Orienteering Gateway API](https://gateway.swiss-orienteering.ch/v3/api-docs). Downloads per-event JSON result lists, merges them into a unified dataset, and extracts top-10 results for OLG St.Gallen/Appenzell (OLGSGA).
 
 A static **Resultatspiegel** dashboard (`index.html`) lets club members browse merged results in the browser (year filter, search, OLGSGA / top-10 filters).
 
@@ -24,20 +24,24 @@ Run the full pipeline (download + merge + filter + Affinity export):
 python -m solv_scraper --year 2026
 ```
 
-This downloads all events for **2026 and 2025** that are not yet in `downloaded-data/`, then writes:
+This downloads all **race** fixtures for **2026 and 2025** that have published results and are not yet in `downloaded-data/`, then writes:
 
 | Output | Description |
 |--------|-------------|
-| `downloaded-data/YYYY-MM-DD-event-name.csv` | Raw result CSV per event |
-| `downloaded-data/*.meta.json` | Event metadata (id, name, location) |
+| `downloaded-data/YYYY-MM-DD-event-name.json` | Raw Gateway result list (`default` lists) |
+| `downloaded-data/YYYY-MM-DD-event-name-<list-type>.json` | Extra published lists such as `final`, `stage-1`, `aggregate`, `side_event`, `supplement` |
+| `downloaded-data/*.meta.json` | Event metadata (fixture id, list type, name, map location) |
 | `aggregated-data/master-<year>.csv` | All results for that year in a flat schema |
 | `aggregated-data/master-top-ten.csv` | Ranks 1–10 for OLGSGA club (all years) |
 | `aggregated-data/master-affinity.txt` | OLGSGA top-10 from the last 4 months, grouped by event for Affinity copy-paste |
 
+Listing uses `GET /api/v1/public/activities/fixtures` with `fixture_type=race`, `only_with=result_list`, and `year`. Each selected list is fetched from `GET /api/v1/public/activities/result-lists/{uuid}`. The API is public (no login) and rate-limited to 60 requests per minute; the client paces requests and retries on HTTP 429.
+
+Download skips a list when the matching `.json` already exists. School `fixture_type=scool` events are out of scope. sCOOL Cups such as Freiburger sCOOL-Cup are `fixture_type=race` and stay in scope.
+
 ### Options
 
 - `--skip-download` — rebuild master files from existing downloads only
-- `--skip-location-fetch` — skip fixture lookups during download (faster)
 - `--root PATH` — repository root (auto-detected by default)
 
 ## GitHub Actions
@@ -46,26 +50,16 @@ The workflow in `.github/workflows/scrape.yml` runs on Sunday, Monday, Thursday,
 
 ## Data formats
 
-The scraper detects four CSV layouts from o-l.ch:
+Downloads are Gateway JSON. One schema covers individual, team, relay, stage, KO final, aggregate, side-event, and supplement lists. Entries are either `type: individual` or `type: team` with `members[]`. Repeated relay legs keep each runner once. Times arrive as seconds and are stored as `m:ss` / `h:mm:ss`. When a time is missing, the Swiss status text is kept (`Po.f.`, `aufgeg.`, …). Birth years are stored as two digits.
 
-| Format | Detection | Team handling |
-|--------|-----------|---------------|
-| **Standard** | Header contains `Jahrgang` | Single runner per row |
-| **Team** | Header contains `Name2`, `Jg` | `Name`/`Name2`/`Name3` joined with commas |
-| **Relay block** | Lines like `SS12;;<b> 1. Club …` | Runners parsed from leg lines |
-| **Relay compact** | Lines like `HS;0.0;0;0; 1. Club …` | Runners on following line with 2-digit years |
-
-**Standard CSV** (most events): semicolon-separated with columns `Kategorie`, `Rang`, `Name`, `Jahrgang`, `Ort`, `Club`, `Zeit`, etc.
-
-**Team CSV** (e.g. Schweizermeisterschaft Team-OL, sCOOL-Cup): same structure but `Jg`/`Name2`/`Jg2`/`Name3`/`Jg3` for 3-person teams.
-
-**Relay/Staffel CSV** (e.g. Oster-Staffel, Pfingststaffel, Sprint-Staffel): multi-line blocks per category; runner names are aggregated into the `name` field comma-separated.
+Alternate views `legs`, `side_event_legs`, and `split_times` are not downloaded.
 
 ## Limitations
 
-- Classic relay-block CSVs do not include birth years; `year_of_birth` is empty unless the compact relay layout provides 2-digit years on the runner line.
-- Club names in relay headers may be truncated; OLGSGA matching uses substring patterns.
-- Source pages use ISO-8859-1; outputs are UTF-8.
+- School sCOOL fixtures (`fixture_type=scool`) are not scraped.
+- Split times, GPS tracks, rankings, and start lists are not downloaded.
+- Aggregate lists may have ranks and names with a null time; those rows are kept with an empty `time`.
+- Existing JSON files are not re-fetched, so later result corrections stay unchanged until those files are replaced.
 
 ## Tests
 
@@ -95,4 +89,4 @@ Optional assets: `header.png` in the repo root for the club banner.
 
 ## License
 
-[MIT License](LICENSE). Result CSVs originate from [o-l.ch](https://o-l.ch); respect the source site’s terms when reusing data.
+[MIT License](LICENSE). Result data originate from Swiss Orienteering; respect the source site’s terms when reusing data.
