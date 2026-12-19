@@ -1,0 +1,5147 @@
+{
+  "data": {
+    "id": "01a26fc5-79fd-7b1a-ae98-7853905a3163",
+    "fixture": {
+      "id": "01a26f9d-71b7-7bf3-930b-45afe6d425e0",
+      "legacy_unique_id": 13337,
+      "name": {
+        "de": "Ski-OL SM Sprint Moosalp Region VS"
+      },
+      "start_date": "2026-01-17",
+      "classification_slug": "ordinary",
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 315,
+          "name": {
+            "de": "Ski-O Swiss",
+            "en": "Ski-O Swiss",
+            "fr": "Ski-O Swiss",
+            "it": "Ski-O Swiss"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 8067,
+    "type": "default",
+    "name": {},
+    "description": {},
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": true,
+    "result_list_status_slug": "complete",
+    "software_slug": "oleinzel",
+    "version": 1,
+    "zero_time": "12:00:00",
+    "generated_at": "2026-01-17",
+    "result_list_classes": [
+      {
+        "id": 174452,
+        "class_id": 7,
+        "name": {
+          "de": "Herren Elite"
+        },
+        "short_name": "HE",
+        "course_length": 3400,
+        "course_climb": 140,
+        "course_control_count": 21,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 3053802,
+            "type": "individual",
+            "competitor_id": 15362,
+            "firstname": "Nicola",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1999,
+            "city": "Einsiedeln",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 21193,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8310905",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:49:00+01:00",
+            "finish_time": "2026-01-17T14:07:56+01:00",
+            "time": "1136.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 23,
+                "name": {
+                  "de": "OLG Galgenen",
+                  "en": "OLG Galgenen",
+                  "fr": "OLG Galgenen",
+                  "it": "OLG Galgenen"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053803,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Niklas",
+            "lastname": "Ekström",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2002,
+            "city": "Turku",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8638449",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:35:01+01:00",
+            "finish_time": "2026-01-17T13:54:15+01:00",
+            "time": "1154.000",
+            "time_behind": "18.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 15829,
+                "name": {
+                  "de": "Ms Parma",
+                  "en": "Ms Parma",
+                  "fr": "Ms Parma",
+                  "it": "Ms Parma"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053804,
+            "type": "individual",
+            "competitor_id": 12344,
+            "firstname": "Andri",
+            "lastname": "Jordi",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2001,
+            "city": "Heiligenschwendi",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 24167,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8110901",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:57:01+01:00",
+            "finish_time": "2026-01-17T14:17:00+01:00",
+            "time": "1199.000",
+            "time_behind": "63.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 29,
+                "name": {
+                  "de": "OLG Hondrich",
+                  "en": "OLG Hondrich",
+                  "fr": "OLG Hondrich",
+                  "it": "OLG Hondrich"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053805,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Tuomas",
+            "lastname": "Outinen",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2001,
+            "city": "TURKU",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8021208",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:37:01+01:00",
+            "finish_time": "2026-01-17T13:57:29+01:00",
+            "time": "1228.000",
+            "time_behind": "92.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": []
+          },
+          {
+            "id": 3053806,
+            "type": "individual",
+            "competitor_id": 11287,
+            "firstname": "Gion",
+            "lastname": "Schnyder",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1986,
+            "city": "Siat",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 15996,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8198618",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:53:00+01:00",
+            "finish_time": "2026-01-17T14:13:51+01:00",
+            "time": "1251.000",
+            "time_behind": "115.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 315,
+                "name": {
+                  "de": "Ski-O Swiss",
+                  "en": "Ski-O Swiss",
+                  "fr": "Ski-O Swiss",
+                  "it": "Ski-O Swiss"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053807,
+            "type": "individual",
+            "competitor_id": 11477,
+            "firstname": "Corsin",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2005,
+            "city": "Einsiedeln",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 26727,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8240305",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:41:00+01:00",
+            "finish_time": "2026-01-17T14:01:56+01:00",
+            "time": "1256.000",
+            "time_behind": "120.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 767,
+                "name": {
+                  "de": "OLG Galgenen/Goldau"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  23,
+                  26
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053808,
+            "type": "individual",
+            "competitor_id": 10050,
+            "firstname": "Corsin",
+            "lastname": "Boos",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2000,
+            "city": "Malters",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 21351,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8220600",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:47:00+01:00",
+            "finish_time": "2026-01-17T14:08:10+01:00",
+            "time": "1270.000",
+            "time_behind": "134.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 40,
+                "name": {
+                  "de": "OLV Luzern",
+                  "en": "OLV Luzern",
+                  "fr": "OLV Luzern",
+                  "it": "OLV Luzern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053809,
+            "type": "individual",
+            "competitor_id": 13710,
+            "firstname": "Daniel",
+            "lastname": "Grätzer",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1998,
+            "city": "Studen SZ",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 21362,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8019211",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:45:00+01:00",
+            "finish_time": "2026-01-17T14:07:07+01:00",
+            "time": "1327.000",
+            "time_behind": "191.000",
+            "time_adjustment": null,
+            "position": 8,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 23,
+                "name": {
+                  "de": "OLG Galgenen",
+                  "en": "OLG Galgenen",
+                  "fr": "OLG Galgenen",
+                  "it": "OLG Galgenen"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053810,
+            "type": "individual",
+            "competitor_id": 14901,
+            "firstname": "Andrin",
+            "lastname": "Bieri",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1998,
+            "city": "Umeå",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 26994,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8662224",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:51:00+01:00",
+            "finish_time": "2026-01-17T14:14:30+01:00",
+            "time": "1410.000",
+            "time_behind": "274.000",
+            "time_adjustment": null,
+            "position": 9,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14688,
+                "name": {
+                  "de": "OLG Pfäffikon / Ski-O Swiss",
+                  "en": "OLG Pfäffikon / Ski-O Swiss",
+                  "fr": "OLG Pfäffikon / Ski-O Swiss",
+                  "it": "OLG Pfäffikon / Ski-O Swiss"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  46,
+                  315
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053811,
+            "type": "individual",
+            "competitor_id": 9294,
+            "firstname": "Noel",
+            "lastname": "Boos",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1997,
+            "city": "Malters",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 21194,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8210597",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:58:59+01:00",
+            "finish_time": "2026-01-17T14:22:30+01:00",
+            "time": "1411.000",
+            "time_behind": "275.000",
+            "time_adjustment": null,
+            "position": 10,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 40,
+                "name": {
+                  "de": "OLV Luzern",
+                  "en": "OLV Luzern",
+                  "fr": "OLV Luzern",
+                  "it": "OLV Luzern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053812,
+            "type": "individual",
+            "competitor_id": 7458,
+            "firstname": "Lars",
+            "lastname": "Beglinger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1996,
+            "city": "Jeuss",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 20671,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8045098",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:42:59+01:00",
+            "finish_time": "2026-01-17T14:07:54+01:00",
+            "time": "1495.000",
+            "time_behind": "359.000",
+            "time_adjustment": null,
+            "position": 11,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 41,
+                "name": {
+                  "de": "OLG Murten",
+                  "en": "OLG Murten",
+                  "fr": "OLG Murten",
+                  "it": "OLG Murten"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053813,
+            "type": "individual",
+            "competitor_id": 10219,
+            "firstname": "Flurin",
+            "lastname": "Schnyder",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2003,
+            "city": "Bern",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8120203",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:39:01+01:00",
+            "finish_time": "2026-01-17T14:25:40+01:00",
+            "time": "2799.000",
+            "time_behind": "1663.000",
+            "time_adjustment": null,
+            "position": 12,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 44,
+                "name": {
+                  "de": "OLC Omström Sense",
+                  "en": "OLC Omström Sense",
+                  "fr": "OLC Omström Sense",
+                  "it": "OLC Omström Sense"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053814,
+            "type": "individual",
+            "competitor_id": 9093,
+            "firstname": "Reto",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1961,
+            "city": "Einsiedeln",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 13979,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8280561",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:55:01+01:00",
+            "finish_time": "2026-01-17T14:24:24+01:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f.",
+            "clubs": [
+              {
+                "id": 23,
+                "name": {
+                  "de": "OLG Galgenen",
+                  "en": "OLG Galgenen",
+                  "fr": "OLG Galgenen",
+                  "it": "OLG Galgenen"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174453,
+        "class_id": 29,
+        "name": {
+          "de": "Damen Elite"
+        },
+        "short_name": "DE",
+        "course_length": 3200,
+        "course_climb": 130,
+        "course_control_count": 18,
+        "sort_order": 1,
+        "entries": [
+          {
+            "id": 3053815,
+            "type": "individual",
+            "competitor_id": 9761,
+            "firstname": "Eliane",
+            "lastname": "Deininger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2000,
+            "city": "St. Gallen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 21468,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8270520",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:46:01+01:00",
+            "finish_time": "2026-01-17T14:07:32+01:00",
+            "time": "1291.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 15830,
+                "name": {
+                  "de": "Ski-O Swiss / OLG St. Gallen/App.",
+                  "en": "Ski-O Swiss / OLG St. Gallen/App.",
+                  "fr": "Ski-O Swiss / OLG St. Gallen/App.",
+                  "it": "Ski-O Swiss / OLG St. Gallen/App."
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  315,
+                  57
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053816,
+            "type": "individual",
+            "competitor_id": 9764,
+            "firstname": "Delia",
+            "lastname": "Giezendanner",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2002,
+            "city": "Chur",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8665852",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:38:01+01:00",
+            "finish_time": "2026-01-17T13:59:45+01:00",
+            "time": "1304.000",
+            "time_behind": "13.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053817,
+            "type": "individual",
+            "competitor_id": 10329,
+            "firstname": "Flurina",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2001,
+            "city": "Einsiedeln",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 24166,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8250201",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:42:01+01:00",
+            "finish_time": "2026-01-17T14:05:10+01:00",
+            "time": "1389.000",
+            "time_behind": "98.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 767,
+                "name": {
+                  "de": "OLG Galgenen/Goldau"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  23,
+                  26
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053818,
+            "type": "individual",
+            "competitor_id": 12460,
+            "firstname": "Daisy",
+            "lastname": "Kudre-Schnyder",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1993,
+            "city": "Siat",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 3165,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8662659",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:44:01+01:00",
+            "finish_time": "2026-01-17T14:08:02+01:00",
+            "time": "1441.000",
+            "time_behind": "150.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 305,
+                "name": {
+                  "de": "Värska OK Peko",
+                  "en": "Värska OK Peko",
+                  "fr": "Värska OK Peko",
+                  "it": "Värska OK Peko"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053819,
+            "type": "individual",
+            "competitor_id": 9779,
+            "firstname": "Elin",
+            "lastname": "Neuenschwander",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2005,
+            "city": "Heimberg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 36500,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8150505",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:40:02+01:00",
+            "finish_time": "2026-01-17T14:08:27+01:00",
+            "time": "1705.000",
+            "time_behind": "414.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174454,
+        "class_id": 6,
+        "name": {
+          "de": "Junioren 20"
+        },
+        "short_name": "H20",
+        "course_length": 3400,
+        "course_climb": 140,
+        "course_control_count": 21,
+        "sort_order": 2,
+        "entries": [
+          {
+            "id": 3053820,
+            "type": "individual",
+            "competitor_id": 11562,
+            "firstname": "Rico",
+            "lastname": "Maissen",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2008,
+            "city": "Rhäzüns",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8303505",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:31:01+01:00",
+            "finish_time": "2026-01-17T13:56:58+01:00",
+            "time": "1557.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174455,
+        "class_id": 28,
+        "name": {
+          "de": "Juniorinnen 20"
+        },
+        "short_name": "D20",
+        "course_length": 3200,
+        "course_climb": 130,
+        "course_control_count": 18,
+        "sort_order": 3,
+        "entries": [
+          {
+            "id": 3053821,
+            "type": "individual",
+            "competitor_id": 10115,
+            "firstname": "Nesa",
+            "lastname": "Schiller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2007,
+            "city": "Speicher",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 43650,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8220407",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:34:01+01:00",
+            "finish_time": "2026-01-17T14:03:28+01:00",
+            "time": "1767.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 57,
+                "name": {
+                  "de": "OLG St. Gallen/App.",
+                  "en": "OLG St. Gallen/App.",
+                  "fr": "OLG St. Gallen/App.",
+                  "it": "OLG St. Gallen/App."
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053822,
+            "type": "individual",
+            "competitor_id": 11608,
+            "firstname": "Alvina",
+            "lastname": "Koch",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2008,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8654172",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:32:00+01:00",
+            "finish_time": "2026-01-17T14:03:32+01:00",
+            "time": "1892.000",
+            "time_behind": "125.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053823,
+            "type": "individual",
+            "competitor_id": 7683,
+            "firstname": "Alina",
+            "lastname": "Bieri",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2008,
+            "city": "Kriens",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8252960",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:30:04+01:00",
+            "finish_time": "2026-01-17T14:36:47+01:00",
+            "time": "4003.000",
+            "time_behind": "2236.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 40,
+                "name": {
+                  "de": "OLV Luzern",
+                  "en": "OLV Luzern",
+                  "fr": "OLV Luzern",
+                  "it": "OLV Luzern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174456,
+        "class_id": 558,
+        "name": {
+          "de": "H11",
+          "en": "H11",
+          "fr": "H11",
+          "it": "H11"
+        },
+        "short_name": "H11",
+        "course_length": 1500,
+        "course_climb": 40,
+        "course_control_count": 11,
+        "sort_order": 4,
+        "entries": [
+          {
+            "id": 3053824,
+            "type": "individual",
+            "competitor_id": 13429,
+            "firstname": "Jari",
+            "lastname": "Welti",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2016,
+            "city": "Bäretswil",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8344315",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:51:59+01:00",
+            "finish_time": "2026-01-17T13:04:23+01:00",
+            "time": "744.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 46,
+                "name": {
+                  "de": "OLG Pfäffikon",
+                  "en": "OLG Pfäffikon",
+                  "fr": "OLG Pfäffikon",
+                  "it": "OLG Pfäffikon"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053825,
+            "type": "individual",
+            "competitor_id": 14892,
+            "firstname": "Mattia",
+            "lastname": "Kappenberger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2017,
+            "city": "Hittnau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8183040",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:34:02+01:00",
+            "finish_time": "2026-01-17T12:51:49+01:00",
+            "time": "1067.000",
+            "time_behind": "323.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 46,
+                "name": {
+                  "de": "OLG Pfäffikon",
+                  "en": "OLG Pfäffikon",
+                  "fr": "OLG Pfäffikon",
+                  "it": "OLG Pfäffikon"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174457,
+        "class_id": 3,
+        "name": {
+          "de": "Knaben 14"
+        },
+        "short_name": "H14",
+        "course_length": 1700,
+        "course_climb": 50,
+        "course_control_count": 11,
+        "sort_order": 5,
+        "entries": [
+          {
+            "id": 3053826,
+            "type": "individual",
+            "competitor_id": 10527,
+            "firstname": "Joshua",
+            "lastname": "Hückstädt",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2012,
+            "city": "Horgen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8052743",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:23:02+01:00",
+            "finish_time": "2026-01-17T13:35:32+01:00",
+            "time": "750.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 13,
+                "name": {
+                  "de": "OL Zimmerberg",
+                  "en": "OL Zimmerberg",
+                  "fr": "OL Zimmerberg",
+                  "it": "OL Zimmerberg"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053827,
+            "type": "individual",
+            "competitor_id": 11034,
+            "firstname": "Matti",
+            "lastname": "Lauenstein",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2013,
+            "city": "Cormondrèche",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8160413",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:02:01+01:00",
+            "finish_time": "2026-01-17T13:14:51+01:00",
+            "time": "770.000",
+            "time_behind": "20.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 594,
+                "name": {
+                  "de": "ANCO",
+                  "en": "ANCO",
+                  "fr": "ANCO",
+                  "it": "ANCO"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053828,
+            "type": "individual",
+            "competitor_id": 13625,
+            "firstname": "David",
+            "lastname": "Rossier",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Lovens",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8533468",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:41:07+01:00",
+            "finish_time": "2026-01-17T12:55:41+01:00",
+            "time": "874.000",
+            "time_behind": "124.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 49,
+                "name": {
+                  "de": "CA Rosé",
+                  "en": "CA Rosé",
+                  "fr": "CA Rosé",
+                  "it": "CA Rosé"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053829,
+            "type": "individual",
+            "competitor_id": 13626,
+            "firstname": "Jonathan",
+            "lastname": "Rossier",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2012,
+            "city": "Lovens",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8012033",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:44:00+01:00",
+            "finish_time": "2026-01-17T12:59:42+01:00",
+            "time": "942.000",
+            "time_behind": "192.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 49,
+                "name": {
+                  "de": "CA Rosé",
+                  "en": "CA Rosé",
+                  "fr": "CA Rosé",
+                  "it": "CA Rosé"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053830,
+            "type": "individual",
+            "competitor_id": 10323,
+            "firstname": "Mattis",
+            "lastname": "Wegmüller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Steffisburg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8030214",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:17:04+01:00",
+            "finish_time": "2026-01-17T12:35:21+01:00",
+            "time": "1097.000",
+            "time_behind": "347.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053831,
+            "type": "individual",
+            "competitor_id": 14320,
+            "firstname": "Robin",
+            "lastname": "Gerber",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Glis",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8141127",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:32:03+01:00",
+            "finish_time": "2026-01-17T12:55:55+01:00",
+            "time": "1432.000",
+            "time_behind": "682.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1036,
+                "name": {
+                  "de": "OLG Thun / OLG Säuliamt"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  59,
+                  52
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174458,
+        "class_id": 187,
+        "name": {
+          "de": "Junioren 17 (Bike-OL)"
+        },
+        "short_name": "H17",
+        "course_length": 2900,
+        "course_climb": 115,
+        "course_control_count": 16,
+        "sort_order": 6,
+        "entries": [
+          {
+            "id": 3053832,
+            "type": "individual",
+            "competitor_id": 10336,
+            "firstname": "Erik",
+            "lastname": "Lauenstein",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Cormondrèche",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8008848",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:01:01+01:00",
+            "finish_time": "2026-01-17T13:21:33+01:00",
+            "time": "1232.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 594,
+                "name": {
+                  "de": "ANCO",
+                  "en": "ANCO",
+                  "fr": "ANCO",
+                  "it": "ANCO"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053833,
+            "type": "individual",
+            "competitor_id": 15965,
+            "firstname": "Andri",
+            "lastname": "Aebi",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2009,
+            "city": "Ftan",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8482547",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:16:01+01:00",
+            "finish_time": "2026-01-17T13:38:07+01:00",
+            "time": "1326.000",
+            "time_behind": "94.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 885,
+                "name": {
+                  "de": "CO Engiadina/OLG Chur"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  884,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053834,
+            "type": "individual",
+            "competitor_id": 11566,
+            "firstname": "Rémi",
+            "lastname": "Geiges",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Männedorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8091842",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:25:01+01:00",
+            "finish_time": "2026-01-17T13:56:18+01:00",
+            "time": "1877.000",
+            "time_behind": "645.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 56,
+                "name": {
+                  "de": "OLG Stäfa",
+                  "en": "OLG Stäfa",
+                  "fr": "OLG Stäfa",
+                  "it": "OLG Stäfa"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053835,
+            "type": "individual",
+            "competitor_id": 11564,
+            "firstname": "Pierre",
+            "lastname": "Geiges",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2009,
+            "city": "Männedorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8303539",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:28:01+01:00",
+            "finish_time": "2026-01-17T14:02:17+01:00",
+            "time": "2056.000",
+            "time_behind": "824.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 56,
+                "name": {
+                  "de": "OLG Stäfa",
+                  "en": "OLG Stäfa",
+                  "fr": "OLG Stäfa",
+                  "it": "OLG Stäfa"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053836,
+            "type": "individual",
+            "competitor_id": 8924,
+            "firstname": "Laurin",
+            "lastname": "Zettel",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Oberdiessbach",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8177712",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:05:46+01:00",
+            "finish_time": "2026-01-17T12:42:26+01:00",
+            "time": "2200.000",
+            "time_behind": "968.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053837,
+            "type": "individual",
+            "competitor_id": 9566,
+            "firstname": "Andrin",
+            "lastname": "Wegmüller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Steffisburg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8280110",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:31:01+01:00",
+            "finish_time": "2026-01-17T13:08:38+01:00",
+            "time": "2257.000",
+            "time_behind": "1025.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053838,
+            "type": "individual",
+            "competitor_id": 13812,
+            "firstname": "Marc",
+            "lastname": "Wyss",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Richterswil",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8086034",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:21:02+01:00",
+            "finish_time": "2026-01-17T14:02:23+01:00",
+            "time": "2481.000",
+            "time_behind": "1249.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1021,
+                "name": {
+                  "de": "OL Zimmerberg/OL Regio Olten"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  13,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053839,
+            "type": "individual",
+            "competitor_id": 9567,
+            "firstname": "Lino",
+            "lastname": "Wegmüller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Steffisburg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8211011",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:08:02+01:00",
+            "finish_time": "2026-01-17T12:51:53+01:00",
+            "time": "2631.000",
+            "time_behind": "1399.000",
+            "time_adjustment": null,
+            "position": 8,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174459,
+        "class_id": 77,
+        "name": {
+          "de": "HA"
+        },
+        "short_name": "HA",
+        "course_length": 2800,
+        "course_climb": 90,
+        "course_control_count": 15,
+        "sort_order": 7,
+        "entries": [
+          {
+            "id": 3053840,
+            "type": "individual",
+            "competitor_id": 12933,
+            "firstname": "David",
+            "lastname": "Zürcher",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2000,
+            "city": "Kernenried",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8712000",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:33:01+01:00",
+            "finish_time": "2026-01-17T12:55:00+01:00",
+            "time": "1319.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 138,
+                "name": {
+                  "de": "OL Regio Burgdorf/ol norska"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  28,
+                  69
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053841,
+            "type": "individual",
+            "competitor_id": 15221,
+            "firstname": "Florian",
+            "lastname": "Moser",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1998,
+            "city": "Bern",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 38481,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8641423",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:36:01+01:00",
+            "finish_time": "2026-01-17T12:59:09+01:00",
+            "time": "1388.000",
+            "time_behind": "69.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 69,
+                "name": {
+                  "de": "ol norska",
+                  "en": "ol norska",
+                  "fr": "ol norska",
+                  "it": "ol norska"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053842,
+            "type": "individual",
+            "competitor_id": 10561,
+            "firstname": "Christian",
+            "lastname": "Häfliger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1967,
+            "city": "Lenzburg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8280167",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:12:04+01:00",
+            "finish_time": "2026-01-17T12:46:01+01:00",
+            "time": "2037.000",
+            "time_behind": "718.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 76,
+                "name": {
+                  "de": "OLG Suhr",
+                  "en": "OLG Suhr",
+                  "fr": "OLG Suhr",
+                  "it": "OLG Suhr"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174460,
+        "class_id": 11,
+        "name": {
+          "de": "Herren B"
+        },
+        "short_name": "HB",
+        "course_length": 1900,
+        "course_climb": 60,
+        "course_control_count": 13,
+        "sort_order": 8,
+        "entries": [
+          {
+            "id": 3053843,
+            "type": "individual",
+            "competitor_id": 12196,
+            "firstname": "Leon",
+            "lastname": "Rohweder",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2001,
+            "city": "Egg b. Zürich",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8040401",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:34:02+01:00",
+            "finish_time": "2026-01-17T12:53:28+01:00",
+            "time": "1166.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 315,
+                "name": {
+                  "de": "Ski-O Swiss",
+                  "en": "Ski-O Swiss",
+                  "fr": "Ski-O Swiss",
+                  "it": "Ski-O Swiss"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053844,
+            "type": "individual",
+            "competitor_id": 2275,
+            "firstname": "Roland",
+            "lastname": "Deininger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "St. Gallen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8631708",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:40:00+01:00",
+            "finish_time": "2026-01-17T13:02:11+01:00",
+            "time": "1331.000",
+            "time_behind": "165.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 57,
+                "name": {
+                  "de": "OLG St. Gallen/App.",
+                  "en": "OLG St. Gallen/App.",
+                  "fr": "OLG St. Gallen/App.",
+                  "it": "OLG St. Gallen/App."
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053845,
+            "type": "individual",
+            "competitor_id": 7338,
+            "firstname": "Antonio",
+            "lastname": "Kocsis",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1959,
+            "city": "Porza",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8310359",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:44:12+01:00",
+            "finish_time": "2026-01-17T13:12:12+01:00",
+            "time": "1680.000",
+            "time_behind": "514.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 83,
+                "name": {
+                  "de": "ASCO Lugano",
+                  "en": "ASCO Lugano",
+                  "fr": "ASCO Lugano",
+                  "it": "ASCO Lugano"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174461,
+        "class_id": 13,
+        "name": {
+          "de": "Senioren 40"
+        },
+        "short_name": "H40",
+        "course_length": 2900,
+        "course_climb": 115,
+        "course_control_count": 16,
+        "sort_order": 9,
+        "entries": [
+          {
+            "id": 3053846,
+            "type": "individual",
+            "competitor_id": 7410,
+            "firstname": "Samuel",
+            "lastname": "Hodler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1985,
+            "city": "Bürglen UR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8080385",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:25:01+01:00",
+            "finish_time": "2026-01-17T13:03:49+01:00",
+            "time": "2328.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 3,
+                "name": {
+                  "de": "OLG KTV Altdorf",
+                  "en": "OLG KTV Altdorf",
+                  "fr": "OLG KTV Altdorf",
+                  "it": "OLG KTV Altdorf"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053847,
+            "type": "individual",
+            "competitor_id": 12647,
+            "firstname": "Frank",
+            "lastname": "Maissen",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1977,
+            "city": "Rhäzüns",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8667784",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:13:02+01:00",
+            "finish_time": "2026-01-17T13:57:29+01:00",
+            "time": "2667.000",
+            "time_behind": "339.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053848,
+            "type": "individual",
+            "competitor_id": 10066,
+            "firstname": "Flurin",
+            "lastname": "Wegmüller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1982,
+            "city": "Steffisburg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8667824",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:01:11+01:00",
+            "finish_time": "2026-01-17T12:54:44+01:00",
+            "time": "3213.000",
+            "time_behind": "885.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174462,
+        "class_id": 15,
+        "name": {
+          "de": "Senioren 50"
+        },
+        "short_name": "H50",
+        "course_length": 2800,
+        "course_climb": 90,
+        "course_control_count": 15,
+        "sort_order": 10,
+        "entries": [
+          {
+            "id": 3053849,
+            "type": "individual",
+            "competitor_id": 15104,
+            "firstname": "Christian",
+            "lastname": "Aebi",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1976,
+            "city": "Ftan",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8482610",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:00:02+01:00",
+            "finish_time": "2026-01-17T13:23:32+01:00",
+            "time": "1410.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 885,
+                "name": {
+                  "de": "CO Engiadina/OLG Chur"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  884,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053850,
+            "type": "individual",
+            "competitor_id": 14075,
+            "firstname": "Jonas",
+            "lastname": "Mattsson",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Palézieux",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8240168",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:42:08+01:00",
+            "finish_time": "2026-01-17T13:06:16+01:00",
+            "time": "1448.000",
+            "time_behind": "38.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1028,
+                "name": {
+                  "de": "Rimbo SOK",
+                  "en": "Rimbo SOK",
+                  "fr": "Rimbo SOK",
+                  "it": "Rimbo SOK"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053851,
+            "type": "individual",
+            "competitor_id": 10157,
+            "firstname": "Michele",
+            "lastname": "Ren",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1972,
+            "city": "Ponte Capriasca",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8201272",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:48:06+01:00",
+            "finish_time": "2026-01-17T13:14:01+01:00",
+            "time": "1555.000",
+            "time_behind": "145.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 83,
+                "name": {
+                  "de": "ASCO Lugano",
+                  "en": "ASCO Lugano",
+                  "fr": "ASCO Lugano",
+                  "it": "ASCO Lugano"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053852,
+            "type": "individual",
+            "competitor_id": 14591,
+            "firstname": "Conrad",
+            "lastname": "Hückstädt",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1976,
+            "city": "Horgen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8044513",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:28:10+01:00",
+            "finish_time": "2026-01-17T13:58:02+01:00",
+            "time": "1792.000",
+            "time_behind": "382.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 13,
+                "name": {
+                  "de": "OL Zimmerberg",
+                  "en": "OL Zimmerberg",
+                  "fr": "OL Zimmerberg",
+                  "it": "OL Zimmerberg"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053853,
+            "type": "individual",
+            "competitor_id": 11698,
+            "firstname": "Peter",
+            "lastname": "Jordi",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Heiligenschwendi",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8642233",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:03:02+01:00",
+            "finish_time": "2026-01-17T12:33:30+01:00",
+            "time": "1828.000",
+            "time_behind": "418.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 29,
+                "name": {
+                  "de": "OLG Hondrich",
+                  "en": "OLG Hondrich",
+                  "fr": "OLG Hondrich",
+                  "it": "OLG Hondrich"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053854,
+            "type": "individual",
+            "competitor_id": 11574,
+            "firstname": "Rolf",
+            "lastname": "Flückiger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Hindelbank",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8525699",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:45:02+01:00",
+            "finish_time": "2026-01-17T13:17:22+01:00",
+            "time": "1940.000",
+            "time_behind": "530.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 28,
+                "name": {
+                  "de": "OL Regio Burgdorf",
+                  "en": "OL Regio Burgdorf",
+                  "fr": "OL Regio Burgdorf",
+                  "it": "OL Regio Burgdorf"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053855,
+            "type": "individual",
+            "competitor_id": 7318,
+            "firstname": "Reto",
+            "lastname": "Koch",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8646144",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:39:02+01:00",
+            "finish_time": "2026-01-17T13:11:47+01:00",
+            "time": "1965.000",
+            "time_behind": "555.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053856,
+            "type": "individual",
+            "competitor_id": 12093,
+            "firstname": "Manolo",
+            "lastname": "Gaggetta",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1970,
+            "city": "Contone",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8662381",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:03:08+01:00",
+            "finish_time": "2026-01-17T13:40:52+01:00",
+            "time": "2264.000",
+            "time_behind": "854.000",
+            "time_adjustment": null,
+            "position": 8,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 156,
+                "name": {
+                  "de": "Societa Unitas Malcantone",
+                  "en": "Societa Unitas Malcantone",
+                  "fr": "Societa Unitas Malcantone",
+                  "it": "Societa Unitas Malcantone"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174463,
+        "class_id": 17,
+        "name": {
+          "de": "Senioren 60"
+        },
+        "short_name": "H60",
+        "course_length": 2200,
+        "course_climb": 60,
+        "course_control_count": 14,
+        "sort_order": 11,
+        "entries": [
+          {
+            "id": 3053857,
+            "type": "individual",
+            "competitor_id": 2053,
+            "firstname": "Lukas",
+            "lastname": "Stoffel",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1964,
+            "city": "Davos Dorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 16742,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8041188",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:38:00+01:00",
+            "finish_time": "2026-01-17T12:53:39+01:00",
+            "time": "939.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 70,
+                "name": {
+                  "de": "OLG Davos",
+                  "en": "OLG Davos",
+                  "fr": "OLG Davos",
+                  "it": "OLG Davos"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053858,
+            "type": "individual",
+            "competitor_id": 10125,
+            "firstname": "Marcel",
+            "lastname": "Ruppenthal",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1965,
+            "city": "Domat/Ems",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8300565",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:26:02+01:00",
+            "finish_time": "2026-01-17T13:43:00+01:00",
+            "time": "1018.000",
+            "time_behind": "79.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053859,
+            "type": "individual",
+            "competitor_id": 9579,
+            "firstname": "Markus",
+            "lastname": "Bieri",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1966,
+            "city": "Saland",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 7632,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8644515",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:14:01+01:00",
+            "finish_time": "2026-01-17T12:31:14+01:00",
+            "time": "1033.000",
+            "time_behind": "94.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 32618,
+                "name": {
+                  "de": "Umeå OK / OLG Pfäffikon",
+                  "en": "Umeå OK / OLG Pfäffikon",
+                  "fr": "Umeå OK / OLG Pfäffikon",
+                  "it": "Umeå OK / OLG Pfäffikon"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  6925,
+                  46
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053860,
+            "type": "individual",
+            "competitor_id": 9726,
+            "firstname": "Alois",
+            "lastname": "Achermann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1960,
+            "city": "Dietikon",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8610908",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:59:02+01:00",
+            "finish_time": "2026-01-17T13:17:04+01:00",
+            "time": "1082.000",
+            "time_behind": "143.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 47,
+                "name": {
+                  "de": "OLK Piz Hasi",
+                  "en": "OLK Piz Hasi",
+                  "fr": "OLK Piz Hasi",
+                  "it": "OLK Piz Hasi"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053861,
+            "type": "individual",
+            "competitor_id": 8868,
+            "firstname": "Hansruedi",
+            "lastname": "Häny",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1962,
+            "city": "Kölliken",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8191162",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:32:00+01:00",
+            "finish_time": "2026-01-17T12:53:42+01:00",
+            "time": "1302.000",
+            "time_behind": "363.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 592,
+                "name": {
+                  "de": "OLG Kölliken",
+                  "en": "OLG Kölliken",
+                  "fr": "OLG Kölliken",
+                  "it": "OLG Kölliken"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053862,
+            "type": "individual",
+            "competitor_id": 7310,
+            "firstname": "Matthias",
+            "lastname": "Boos",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1965,
+            "city": "Malters",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8051265",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:53:00+01:00",
+            "finish_time": "2026-01-17T13:15:37+01:00",
+            "time": "1357.000",
+            "time_behind": "418.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 40,
+                "name": {
+                  "de": "OLV Luzern",
+                  "en": "OLV Luzern",
+                  "fr": "OLV Luzern",
+                  "it": "OLV Luzern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053863,
+            "type": "individual",
+            "competitor_id": 12203,
+            "firstname": "Arne",
+            "lastname": "Rohweder",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1962,
+            "city": "Egg b. Zürich",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8170162",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:41:08+01:00",
+            "finish_time": "2026-01-17T13:04:32+01:00",
+            "time": "1404.000",
+            "time_behind": "465.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 315,
+                "name": {
+                  "de": "Ski-O Swiss",
+                  "en": "Ski-O Swiss",
+                  "fr": "Ski-O Swiss",
+                  "it": "Ski-O Swiss"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053864,
+            "type": "individual",
+            "competitor_id": 10504,
+            "firstname": "Joseph",
+            "lastname": "Brügger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1962,
+            "city": "Plaffeien",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 8033,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8160462",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:29:02+01:00",
+            "finish_time": "2026-01-17T13:47:58+01:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f.",
+            "clubs": [
+              {
+                "id": 44,
+                "name": {
+                  "de": "OLC Omström Sense",
+                  "en": "OLC Omström Sense",
+                  "fr": "OLC Omström Sense",
+                  "it": "OLC Omström Sense"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053865,
+            "type": "individual",
+            "competitor_id": 13202,
+            "firstname": "Juerg",
+            "lastname": "Ehrler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1960,
+            "city": "Sursee",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8654157",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:50:03+01:00",
+            "finish_time": "2026-01-17T13:15:28+01:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f.",
+            "clubs": [
+              {
+                "id": 40,
+                "name": {
+                  "de": "OLV Luzern",
+                  "en": "OLV Luzern",
+                  "fr": "OLV Luzern",
+                  "it": "OLV Luzern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174464,
+        "class_id": 19,
+        "name": {
+          "de": "Senioren 70"
+        },
+        "short_name": "H70",
+        "course_length": 1900,
+        "course_climb": 60,
+        "course_control_count": 13,
+        "sort_order": 12,
+        "entries": [
+          {
+            "id": 3053866,
+            "type": "individual",
+            "competitor_id": 11109,
+            "firstname": "Francesco",
+            "lastname": "Guglielmetti",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1954,
+            "city": "Manno",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8446666",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:46:01+01:00",
+            "finish_time": "2026-01-17T13:01:51+01:00",
+            "time": "950.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 89,
+                "name": {
+                  "de": "GOLD Savosa",
+                  "en": "GOLD Savosa",
+                  "fr": "GOLD Savosa",
+                  "it": "GOLD Savosa"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053867,
+            "type": "individual",
+            "competitor_id": 15242,
+            "firstname": "Daniel",
+            "lastname": "Dévaud",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1955,
+            "city": "Semsales",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8610907",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:19:06+01:00",
+            "finish_time": "2026-01-17T12:38:57+01:00",
+            "time": "1191.000",
+            "time_behind": "241.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 82,
+                "name": {
+                  "de": "GCO Gruyère",
+                  "en": "GCO Gruyère",
+                  "fr": "GCO Gruyère",
+                  "it": "GCO Gruyère"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053868,
+            "type": "individual",
+            "competitor_id": 8127,
+            "firstname": "Alfred",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1953,
+            "city": "Thun",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8641375",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:01:10+01:00",
+            "finish_time": "2026-01-17T12:36:46+01:00",
+            "time": "2136.000",
+            "time_behind": "1186.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174465,
+        "class_id": 559,
+        "name": {
+          "de": "D11",
+          "en": "D11",
+          "fr": "D11",
+          "it": "D11"
+        },
+        "short_name": "D11",
+        "course_length": 1500,
+        "course_climb": 40,
+        "course_control_count": 11,
+        "sort_order": 13,
+        "entries": [
+          {
+            "id": 3053869,
+            "type": "individual",
+            "competitor_id": 11031,
+            "firstname": "Elisa",
+            "lastname": "Hodler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2016,
+            "city": "Bürglen UR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8161213",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:22:04+01:00",
+            "finish_time": "2026-01-17T12:50:24+01:00",
+            "time": "1700.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 3,
+                "name": {
+                  "de": "OLG KTV Altdorf",
+                  "en": "OLG KTV Altdorf",
+                  "fr": "OLG KTV Altdorf",
+                  "it": "OLG KTV Altdorf"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174466,
+        "class_id": 25,
+        "name": {
+          "de": "Mädchen 14"
+        },
+        "short_name": "D14",
+        "course_length": 1700,
+        "course_climb": 50,
+        "course_control_count": 11,
+        "sort_order": 14,
+        "entries": [
+          {
+            "id": 3053870,
+            "type": "individual",
+            "competitor_id": 12516,
+            "firstname": "Julia",
+            "lastname": "Gujan",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2013,
+            "city": "Trin Mulin",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8191213",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:23:01+01:00",
+            "finish_time": "2026-01-17T12:41:03+01:00",
+            "time": "1082.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053871,
+            "type": "individual",
+            "competitor_id": 12649,
+            "firstname": "Linnea",
+            "lastname": "Hodler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Bürglen UR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8140620",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:20:03+01:00",
+            "finish_time": "2026-01-17T12:41:56+01:00",
+            "time": "1313.000",
+            "time_behind": "231.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 3,
+                "name": {
+                  "de": "OLG KTV Altdorf",
+                  "en": "OLG KTV Altdorf",
+                  "fr": "OLG KTV Altdorf",
+                  "it": "OLG KTV Altdorf"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053872,
+            "type": "individual",
+            "competitor_id": 14592,
+            "firstname": "Josephine",
+            "lastname": "Hückstädt",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Horgen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8536368",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:14:02+01:00",
+            "finish_time": "2026-01-17T13:36:40+01:00",
+            "time": "1358.000",
+            "time_behind": "276.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 13,
+                "name": {
+                  "de": "OL Zimmerberg",
+                  "en": "OL Zimmerberg",
+                  "fr": "OL Zimmerberg",
+                  "it": "OL Zimmerberg"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053873,
+            "type": "individual",
+            "competitor_id": 15387,
+            "firstname": "Erika",
+            "lastname": "Mattsson",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2013,
+            "city": "Palézieux",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8610906",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:29:14+01:00",
+            "finish_time": "2026-01-17T12:58:09+01:00",
+            "time": "1735.000",
+            "time_behind": "653.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1028,
+                "name": {
+                  "de": "Rimbo SOK",
+                  "en": "Rimbo SOK",
+                  "fr": "Rimbo SOK",
+                  "it": "Rimbo SOK"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053874,
+            "type": "individual",
+            "competitor_id": 13428,
+            "firstname": "Sanna",
+            "lastname": "Welti",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Bäretswil",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8344228",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:08:03+01:00",
+            "finish_time": "2026-01-17T12:36:45+01:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f.",
+            "clubs": [
+              {
+                "id": 46,
+                "name": {
+                  "de": "OLG Pfäffikon",
+                  "en": "OLG Pfäffikon",
+                  "fr": "OLG Pfäffikon",
+                  "it": "OLG Pfäffikon"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174467,
+        "class_id": 186,
+        "name": {
+          "de": "Juniorinnen 17 (Bike-OL)"
+        },
+        "short_name": "D17",
+        "course_length": 2500,
+        "course_climb": 90,
+        "course_control_count": 14,
+        "sort_order": 15,
+        "entries": [
+          {
+            "id": 3053875,
+            "type": "individual",
+            "competitor_id": 14450,
+            "firstname": "Bianca",
+            "lastname": "Aebi",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Ftan",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8025626",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:03:02+01:00",
+            "finish_time": "2026-01-17T13:24:03+01:00",
+            "time": "1261.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 885,
+                "name": {
+                  "de": "CO Engiadina/OLG Chur"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  884,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053876,
+            "type": "individual",
+            "competitor_id": 11563,
+            "firstname": "Lynn",
+            "lastname": "Maissen",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Rhäzüns",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8303511",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:21:00+01:00",
+            "finish_time": "2026-01-17T13:42:24+01:00",
+            "time": "1284.000",
+            "time_behind": "23.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053877,
+            "type": "individual",
+            "competitor_id": 14416,
+            "firstname": "Fiona",
+            "lastname": "Ehrler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2009,
+            "city": "Horw",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8151109",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:00:01+01:00",
+            "finish_time": "2026-01-17T13:23:09+01:00",
+            "time": "1388.000",
+            "time_behind": "127.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 40,
+                "name": {
+                  "de": "OLV Luzern",
+                  "en": "OLV Luzern",
+                  "fr": "OLV Luzern",
+                  "it": "OLV Luzern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053878,
+            "type": "individual",
+            "competitor_id": 15155,
+            "firstname": "Eleni",
+            "lastname": "Janett",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Altdorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8010802",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:33:00+01:00",
+            "finish_time": "2026-01-17T12:57:44+01:00",
+            "time": "1484.000",
+            "time_behind": "223.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 3,
+                "name": {
+                  "de": "OLG KTV Altdorf",
+                  "en": "OLG KTV Altdorf",
+                  "fr": "OLG KTV Altdorf",
+                  "it": "OLG KTV Altdorf"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053879,
+            "type": "individual",
+            "competitor_id": 15388,
+            "firstname": "Michelle",
+            "lastname": "Mattsson",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Palézieux",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8610910",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:29:59+01:00",
+            "finish_time": "2026-01-17T13:08:24+01:00",
+            "time": "2305.000",
+            "time_behind": "1044.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1028,
+                "name": {
+                  "de": "Rimbo SOK",
+                  "en": "Rimbo SOK",
+                  "fr": "Rimbo SOK",
+                  "it": "Rimbo SOK"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174468,
+        "class_id": 61,
+        "name": {
+          "de": "DA"
+        },
+        "short_name": "DA",
+        "course_length": 2500,
+        "course_climb": 90,
+        "course_control_count": 14,
+        "sort_order": 16,
+        "entries": [
+          {
+            "id": 3053880,
+            "type": "individual",
+            "competitor_id": 14897,
+            "firstname": "Noemi",
+            "lastname": "Inderst",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1995,
+            "city": "Caslano",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8610909",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:15:03+01:00",
+            "finish_time": "2026-01-17T12:47:51+01:00",
+            "time": "1968.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 89,
+                "name": {
+                  "de": "GOLD Savosa",
+                  "en": "GOLD Savosa",
+                  "fr": "GOLD Savosa",
+                  "it": "GOLD Savosa"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174469,
+        "class_id": 33,
+        "name": {
+          "de": "Damen B"
+        },
+        "short_name": "DB",
+        "course_length": 1700,
+        "course_climb": 50,
+        "course_control_count": 11,
+        "sort_order": 17,
+        "entries": [
+          {
+            "id": 3053881,
+            "type": "individual",
+            "competitor_id": 9652,
+            "firstname": "Nathalie",
+            "lastname": "Waldner",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1970,
+            "city": "Pfäffikon",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8050370",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:59:46+01:00",
+            "finish_time": "2026-01-17T14:19:35+01:00",
+            "time": "1189.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 46,
+                "name": {
+                  "de": "OLG Pfäffikon",
+                  "en": "OLG Pfäffikon",
+                  "fr": "OLG Pfäffikon",
+                  "it": "OLG Pfäffikon"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053882,
+            "type": "individual",
+            "competitor_id": 9565,
+            "firstname": "Ariane",
+            "lastname": "Wegmüller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1981,
+            "city": "Steffisburg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8104281",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:14:06+01:00",
+            "finish_time": "2026-01-17T12:35:13+01:00",
+            "time": "1267.000",
+            "time_behind": "78.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053883,
+            "type": "individual",
+            "competitor_id": 14831,
+            "firstname": "Emma",
+            "lastname": "Teubner",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2007,
+            "city": "Langenthal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8507648",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:26:03+01:00",
+            "finish_time": "2026-01-17T13:48:44+01:00",
+            "time": "1361.000",
+            "time_behind": "172.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1052,
+                "name": {
+                  "de": "OL Oberaargau",
+                  "en": "OL Oberaargau",
+                  "fr": "OL Oberaargau",
+                  "it": "OL Oberaargau"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053884,
+            "type": "individual",
+            "competitor_id": 13063,
+            "firstname": "Susanne",
+            "lastname": "Gerber",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Langnau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8643855",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:53:02+01:00",
+            "finish_time": "2026-01-17T13:17:04+01:00",
+            "time": "1442.000",
+            "time_behind": "253.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 71,
+                "name": {
+                  "de": "OLG Skandia",
+                  "en": "OLG Skandia",
+                  "fr": "OLG Skandia",
+                  "it": "OLG Skandia"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053885,
+            "type": "individual",
+            "competitor_id": 15960,
+            "firstname": "Therese",
+            "lastname": "Achermann-Aeberhard",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1971,
+            "city": "Dietikon",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8050700",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:11:04+01:00",
+            "finish_time": "2026-01-17T12:35:22+01:00",
+            "time": "1458.000",
+            "time_behind": "269.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 47,
+                "name": {
+                  "de": "OLK Piz Hasi",
+                  "en": "OLK Piz Hasi",
+                  "fr": "OLK Piz Hasi",
+                  "it": "OLK Piz Hasi"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053886,
+            "type": "individual",
+            "competitor_id": 11136,
+            "firstname": "Kinga",
+            "lastname": "Csécs",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1982,
+            "city": "Aarau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 27903,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8641382",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:05:02+01:00",
+            "finish_time": "2026-01-17T12:32:14+01:00",
+            "time": "1632.000",
+            "time_behind": "443.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 346,
+                "name": {
+                  "de": "OLG Bern/bussola ok"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  10,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053887,
+            "type": "individual",
+            "competitor_id": 12955,
+            "firstname": "Daniela",
+            "lastname": "Zaugg",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Bärau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8133291",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:47:05+01:00",
+            "finish_time": "2026-01-17T13:22:42+01:00",
+            "time": "2137.000",
+            "time_behind": "948.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 71,
+                "name": {
+                  "de": "OLG Skandia",
+                  "en": "OLG Skandia",
+                  "fr": "OLG Skandia",
+                  "it": "OLG Skandia"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174470,
+        "class_id": 35,
+        "name": {
+          "de": "Seniorinnen 40"
+        },
+        "short_name": "D40",
+        "course_length": 2500,
+        "course_climb": 90,
+        "course_control_count": 14,
+        "sort_order": 18,
+        "entries": [
+          {
+            "id": 3053888,
+            "type": "individual",
+            "competitor_id": 9035,
+            "firstname": "Yvonne",
+            "lastname": "Welti",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Bäretswil",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 1693,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8344910",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:41:01+01:00",
+            "finish_time": "2026-01-17T14:02:19+01:00",
+            "time": "1278.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 738,
+                "name": {
+                  "de": "OLG Chur/OLG Pfäffikon"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  19,
+                  46
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053889,
+            "type": "individual",
+            "competitor_id": 14210,
+            "firstname": "Carmen",
+            "lastname": "Kappenberger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1983,
+            "city": "Hittnau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 5672,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8504029",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:45:00+01:00",
+            "finish_time": "2026-01-17T13:06:30+01:00",
+            "time": "1290.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 10880,
+                "name": {
+                  "de": "Ski-O Swiss / OLG Pfäffikon",
+                  "en": "Ski-O Swiss / OLG Pfäffikon",
+                  "fr": "Ski-O Swiss / OLG Pfäffikon",
+                  "it": "Ski-O Swiss / OLG Pfäffikon"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  315,
+                  46
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053890,
+            "type": "individual",
+            "competitor_id": 10584,
+            "firstname": "Mathilde",
+            "lastname": "Geiges",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1979,
+            "city": "Männedorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8303533",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:24:05+01:00",
+            "finish_time": "2026-01-17T13:46:05+01:00",
+            "time": "1320.000",
+            "time_behind": "42.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 56,
+                "name": {
+                  "de": "OLG Stäfa",
+                  "en": "OLG Stäfa",
+                  "fr": "OLG Stäfa",
+                  "it": "OLG Stäfa"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053891,
+            "type": "individual",
+            "competitor_id": 10231,
+            "firstname": "Bettina",
+            "lastname": "Wyss",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1980,
+            "city": "Richterswil",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8004091",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:19:04+01:00",
+            "finish_time": "2026-01-17T13:43:35+01:00",
+            "time": "1471.000",
+            "time_behind": "193.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1021,
+                "name": {
+                  "de": "OL Zimmerberg/OL Regio Olten"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  13,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3053892,
+            "type": "individual",
+            "competitor_id": 9010,
+            "firstname": "Regula",
+            "lastname": "Wagner",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1976,
+            "city": "Wilderswil",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8651961",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:39:00+01:00",
+            "finish_time": "2026-01-17T13:04:04+01:00",
+            "time": "1504.000",
+            "time_behind": "226.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 59,
+                "name": {
+                  "de": "OLG Thun",
+                  "en": "OLG Thun",
+                  "fr": "OLG Thun",
+                  "it": "OLG Thun"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053893,
+            "type": "individual",
+            "competitor_id": 5893,
+            "firstname": "Caroline",
+            "lastname": "Maissen-Wegmüller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Rhäzüns",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8183096",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:18:01+01:00",
+            "finish_time": "2026-01-17T13:47:55+01:00",
+            "time": "1794.000",
+            "time_behind": "516.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053894,
+            "type": "individual",
+            "competitor_id": 7411,
+            "firstname": "Regula",
+            "lastname": "Hodler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1985,
+            "city": "Bürglen UR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 2237,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8260414",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:24:01+01:00",
+            "finish_time": "2026-01-17T12:56:35+01:00",
+            "time": "1954.000",
+            "time_behind": "676.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 3,
+                "name": {
+                  "de": "OLG KTV Altdorf",
+                  "en": "OLG KTV Altdorf",
+                  "fr": "OLG KTV Altdorf",
+                  "it": "OLG KTV Altdorf"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053895,
+            "type": "individual",
+            "competitor_id": 12515,
+            "firstname": "Ursina",
+            "lastname": "Gujan",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1980,
+            "city": "Trin Mulin",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8020580",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:21:03+01:00",
+            "finish_time": "2026-01-17T12:53:59+01:00",
+            "time": "1976.000",
+            "time_behind": "698.000",
+            "time_adjustment": null,
+            "position": 8,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174471,
+        "class_id": 37,
+        "name": {
+          "de": "Seniorinnen 50"
+        },
+        "short_name": "D50",
+        "course_length": 2200,
+        "course_climb": 60,
+        "course_control_count": 14,
+        "sort_order": 19,
+        "entries": [
+          {
+            "id": 3053896,
+            "type": "individual",
+            "competitor_id": 7505,
+            "firstname": "Ursi",
+            "lastname": "Ruppenthal",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1971,
+            "city": "Domat/Ems",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8190711",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:17:01+01:00",
+            "finish_time": "2026-01-17T12:35:26+01:00",
+            "time": "1105.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 19,
+                "name": {
+                  "de": "OLG Chur",
+                  "en": "OLG Chur",
+                  "fr": "OLG Chur",
+                  "it": "OLG Chur"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053897,
+            "type": "individual",
+            "competitor_id": 14208,
+            "firstname": "Franziska",
+            "lastname": "Müller-Hotz",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Einsiedeln",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 26726,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230768",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:23:03+01:00",
+            "finish_time": "2026-01-17T13:42:56+01:00",
+            "time": "1193.000",
+            "time_behind": "88.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 23,
+                "name": {
+                  "de": "OLG Galgenen",
+                  "en": "OLG Galgenen",
+                  "fr": "OLG Galgenen",
+                  "it": "OLG Galgenen"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053898,
+            "type": "individual",
+            "competitor_id": 12409,
+            "firstname": "Silvia",
+            "lastname": "Jordi",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Heiligenschwendi",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8156804",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:02:04+01:00",
+            "finish_time": "2026-01-17T12:29:40+01:00",
+            "time": "1656.000",
+            "time_behind": "551.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 29,
+                "name": {
+                  "de": "OLG Hondrich",
+                  "en": "OLG Hondrich",
+                  "fr": "OLG Hondrich",
+                  "it": "OLG Hondrich"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053899,
+            "type": "individual",
+            "competitor_id": 11638,
+            "firstname": "Jasmine",
+            "lastname": "Radaelli",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1976,
+            "city": "Pura",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8532188",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:02:02+01:00",
+            "finish_time": "2026-01-17T13:30:29+01:00",
+            "time": "1707.000",
+            "time_behind": "602.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 156,
+                "name": {
+                  "de": "Societa Unitas Malcantone",
+                  "en": "Societa Unitas Malcantone",
+                  "fr": "Societa Unitas Malcantone",
+                  "it": "Societa Unitas Malcantone"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174472,
+        "class_id": 39,
+        "name": {
+          "de": "Seniorinnen 60"
+        },
+        "short_name": "D60",
+        "course_length": 1900,
+        "course_climb": 60,
+        "course_control_count": 13,
+        "sort_order": 20,
+        "entries": [
+          {
+            "id": 3053900,
+            "type": "individual",
+            "competitor_id": 15335,
+            "firstname": "Elisabeth",
+            "lastname": "Pilloud-Ernst",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1965,
+            "city": "Bossonnens",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8131265",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:10:04+01:00",
+            "finish_time": "2026-01-17T12:36:07+01:00",
+            "time": "1563.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 38,
+                "name": {
+                  "de": "CO Lausanne-Jorat",
+                  "en": "CO Lausanne-Jorat",
+                  "fr": "CO Lausanne-Jorat",
+                  "it": "CO Lausanne-Jorat"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053901,
+            "type": "individual",
+            "competitor_id": 12905,
+            "firstname": "Yvonne",
+            "lastname": "Häuptli",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1966,
+            "city": "Gränichen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8045065",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:25:03+01:00",
+            "finish_time": "2026-01-17T12:53:43+01:00",
+            "time": "1720.000",
+            "time_behind": "157.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 315,
+                "name": {
+                  "de": "Ski-O Swiss",
+                  "en": "Ski-O Swiss",
+                  "fr": "Ski-O Swiss",
+                  "it": "Ski-O Swiss"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3053902,
+            "type": "individual",
+            "competitor_id": 13953,
+            "firstname": "Doris",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1959,
+            "city": "Uerikon",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8270159",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T12:04:01+01:00",
+            "finish_time": "2026-01-17T12:34:42+01:00",
+            "time": "1841.000",
+            "time_behind": "278.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 56,
+                "name": {
+                  "de": "OLG Stäfa",
+                  "en": "OLG Stäfa",
+                  "fr": "OLG Stäfa",
+                  "it": "OLG Stäfa"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 174473,
+        "class_id": 48,
+        "name": {
+          "de": "Familien"
+        },
+        "short_name": "FAM",
+        "course_length": 1400,
+        "course_climb": 35,
+        "course_control_count": 11,
+        "sort_order": 21,
+        "entries": [
+          {
+            "id": 3053903,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Seraina",
+            "lastname": "Kappenberger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2019,
+            "city": "Hittnau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8049172",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-01-17T13:27:08+01:00",
+            "finish_time": "2026-01-17T14:09:15+01:00",
+            "time": "2527.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 32687,
+                "name": {
+                  "de": "Swi-O Swiss / OLG Pfäffikon",
+                  "en": "Swi-O Swiss / OLG Pfäffikon",
+                  "fr": "Swi-O Swiss / OLG Pfäffikon",
+                  "it": "Swi-O Swiss / OLG Pfäffikon"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  32686,
+                  46
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 594,
+        "name": {
+          "de": "ANCO",
+          "en": "ANCO",
+          "fr": "ANCO",
+          "it": "ANCO"
+        },
+        "is_official": true
+      },
+      {
+        "id": 83,
+        "name": {
+          "de": "ASCO Lugano",
+          "en": "ASCO Lugano",
+          "fr": "ASCO Lugano",
+          "it": "ASCO Lugano"
+        },
+        "is_official": true
+      },
+      {
+        "id": 49,
+        "name": {
+          "de": "CA Rosé",
+          "en": "CA Rosé",
+          "fr": "CA Rosé",
+          "it": "CA Rosé"
+        },
+        "is_official": true
+      },
+      {
+        "id": 884,
+        "name": {
+          "de": "CO Engiadina",
+          "en": "CO Engiadina",
+          "fr": "CO Engiadina",
+          "it": "CO Engiadina"
+        },
+        "is_official": true
+      },
+      {
+        "id": 38,
+        "name": {
+          "de": "CO Lausanne-Jorat",
+          "en": "CO Lausanne-Jorat",
+          "fr": "CO Lausanne-Jorat",
+          "it": "CO Lausanne-Jorat"
+        },
+        "is_official": true
+      },
+      {
+        "id": 82,
+        "name": {
+          "de": "GCO Gruyère",
+          "en": "GCO Gruyère",
+          "fr": "GCO Gruyère",
+          "it": "GCO Gruyère"
+        },
+        "is_official": true
+      },
+      {
+        "id": 89,
+        "name": {
+          "de": "GOLD Savosa",
+          "en": "GOLD Savosa",
+          "fr": "GOLD Savosa",
+          "it": "GOLD Savosa"
+        },
+        "is_official": true
+      },
+      {
+        "id": 15829,
+        "name": {
+          "de": "Ms Parma",
+          "en": "Ms Parma",
+          "fr": "Ms Parma",
+          "it": "Ms Parma"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1052,
+        "name": {
+          "de": "OL Oberaargau",
+          "en": "OL Oberaargau",
+          "fr": "OL Oberaargau",
+          "it": "OL Oberaargau"
+        },
+        "is_official": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "de": "OL Regio Burgdorf",
+          "en": "OL Regio Burgdorf",
+          "fr": "OL Regio Burgdorf",
+          "it": "OL Regio Burgdorf"
+        },
+        "is_official": true
+      },
+      {
+        "id": 6,
+        "name": {
+          "de": "OL Regio Olten",
+          "en": "OL Regio Olten",
+          "fr": "OL Regio Olten",
+          "it": "OL Regio Olten"
+        },
+        "is_official": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "de": "OL Zimmerberg",
+          "en": "OL Zimmerberg",
+          "fr": "OL Zimmerberg",
+          "it": "OL Zimmerberg"
+        },
+        "is_official": true
+      },
+      {
+        "id": 44,
+        "name": {
+          "de": "OLC Omström Sense",
+          "en": "OLC Omström Sense",
+          "fr": "OLC Omström Sense",
+          "it": "OLC Omström Sense"
+        },
+        "is_official": true
+      },
+      {
+        "id": 10,
+        "name": {
+          "de": "OLG Bern",
+          "en": "OLG Bern",
+          "fr": "OLG Bern",
+          "it": "OLG Bern"
+        },
+        "is_official": true
+      },
+      {
+        "id": 19,
+        "name": {
+          "de": "OLG Chur",
+          "en": "OLG Chur",
+          "fr": "OLG Chur",
+          "it": "OLG Chur"
+        },
+        "is_official": true
+      },
+      {
+        "id": 70,
+        "name": {
+          "de": "OLG Davos",
+          "en": "OLG Davos",
+          "fr": "OLG Davos",
+          "it": "OLG Davos"
+        },
+        "is_official": true
+      },
+      {
+        "id": 23,
+        "name": {
+          "de": "OLG Galgenen",
+          "en": "OLG Galgenen",
+          "fr": "OLG Galgenen",
+          "it": "OLG Galgenen"
+        },
+        "is_official": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "de": "OLG Goldau",
+          "en": "OLG Goldau",
+          "fr": "OLG Goldau",
+          "it": "OLG Goldau"
+        },
+        "is_official": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "de": "OLG Hondrich",
+          "en": "OLG Hondrich",
+          "fr": "OLG Hondrich",
+          "it": "OLG Hondrich"
+        },
+        "is_official": true
+      },
+      {
+        "id": 3,
+        "name": {
+          "de": "OLG KTV Altdorf",
+          "en": "OLG KTV Altdorf",
+          "fr": "OLG KTV Altdorf",
+          "it": "OLG KTV Altdorf"
+        },
+        "is_official": true
+      },
+      {
+        "id": 592,
+        "name": {
+          "de": "OLG Kölliken",
+          "en": "OLG Kölliken",
+          "fr": "OLG Kölliken",
+          "it": "OLG Kölliken"
+        },
+        "is_official": true
+      },
+      {
+        "id": 41,
+        "name": {
+          "de": "OLG Murten",
+          "en": "OLG Murten",
+          "fr": "OLG Murten",
+          "it": "OLG Murten"
+        },
+        "is_official": true
+      },
+      {
+        "id": 46,
+        "name": {
+          "de": "OLG Pfäffikon",
+          "en": "OLG Pfäffikon",
+          "fr": "OLG Pfäffikon",
+          "it": "OLG Pfäffikon"
+        },
+        "is_official": true
+      },
+      {
+        "id": 71,
+        "name": {
+          "de": "OLG Skandia",
+          "en": "OLG Skandia",
+          "fr": "OLG Skandia",
+          "it": "OLG Skandia"
+        },
+        "is_official": true
+      },
+      {
+        "id": 57,
+        "name": {
+          "de": "OLG St. Gallen/App.",
+          "en": "OLG St. Gallen/App.",
+          "fr": "OLG St. Gallen/App.",
+          "it": "OLG St. Gallen/App."
+        },
+        "is_official": true
+      },
+      {
+        "id": 56,
+        "name": {
+          "de": "OLG Stäfa",
+          "en": "OLG Stäfa",
+          "fr": "OLG Stäfa",
+          "it": "OLG Stäfa"
+        },
+        "is_official": true
+      },
+      {
+        "id": 76,
+        "name": {
+          "de": "OLG Suhr",
+          "en": "OLG Suhr",
+          "fr": "OLG Suhr",
+          "it": "OLG Suhr"
+        },
+        "is_official": true
+      },
+      {
+        "id": 52,
+        "name": {
+          "de": "OLG Säuliamt",
+          "en": "OLG Säuliamt",
+          "fr": "OLG Säuliamt",
+          "it": "OLG Säuliamt"
+        },
+        "is_official": true
+      },
+      {
+        "id": 59,
+        "name": {
+          "de": "OLG Thun",
+          "en": "OLG Thun",
+          "fr": "OLG Thun",
+          "it": "OLG Thun"
+        },
+        "is_official": true
+      },
+      {
+        "id": 47,
+        "name": {
+          "de": "OLK Piz Hasi",
+          "en": "OLK Piz Hasi",
+          "fr": "OLK Piz Hasi",
+          "it": "OLK Piz Hasi"
+        },
+        "is_official": true
+      },
+      {
+        "id": 7,
+        "name": {
+          "de": "OLV Baselland",
+          "en": "OLV Baselland",
+          "fr": "OLV Baselland",
+          "it": "OLV Baselland"
+        },
+        "is_official": true
+      },
+      {
+        "id": 40,
+        "name": {
+          "de": "OLV Luzern",
+          "en": "OLV Luzern",
+          "fr": "OLV Luzern",
+          "it": "OLV Luzern"
+        },
+        "is_official": true
+      },
+      {
+        "id": 1028,
+        "name": {
+          "de": "Rimbo SOK",
+          "en": "Rimbo SOK",
+          "fr": "Rimbo SOK",
+          "it": "Rimbo SOK"
+        },
+        "is_official": true
+      },
+      {
+        "id": 315,
+        "name": {
+          "de": "Ski-O Swiss",
+          "en": "Ski-O Swiss",
+          "fr": "Ski-O Swiss",
+          "it": "Ski-O Swiss"
+        },
+        "is_official": true
+      },
+      {
+        "id": 156,
+        "name": {
+          "de": "Societa Unitas Malcantone",
+          "en": "Societa Unitas Malcantone",
+          "fr": "Societa Unitas Malcantone",
+          "it": "Societa Unitas Malcantone"
+        },
+        "is_official": true
+      },
+      {
+        "id": 32686,
+        "name": {
+          "de": "Swi-O Swiss",
+          "en": "Swi-O Swiss",
+          "fr": "Swi-O Swiss",
+          "it": "Swi-O Swiss"
+        },
+        "is_official": false
+      },
+      {
+        "id": 6925,
+        "name": {
+          "de": "Umeå OK",
+          "en": "Umeå OK",
+          "fr": "Umeå OK",
+          "it": "Umeå OK"
+        },
+        "is_official": false
+      },
+      {
+        "id": 305,
+        "name": {
+          "de": "Värska OK Peko",
+          "en": "Värska OK Peko",
+          "fr": "Värska OK Peko",
+          "it": "Värska OK Peko"
+        },
+        "is_official": true
+      },
+      {
+        "id": 16,
+        "name": {
+          "de": "bussola ok",
+          "en": "bussola ok",
+          "fr": "bussola ok",
+          "it": "bussola ok"
+        },
+        "is_official": true
+      },
+      {
+        "id": 69,
+        "name": {
+          "de": "ol norska",
+          "en": "ol norska",
+          "fr": "ol norska",
+          "it": "ol norska"
+        },
+        "is_official": true
+      }
+    ]
+  }
+}

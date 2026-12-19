@@ -1,0 +1,554 @@
+{
+  "data": {
+    "id": "01a26fc6-d23e-71be-b3c4-eabb37ddebd6",
+    "fixture": {
+      "id": "01a26f9d-72fd-729b-9d02-119bfd1c3bcd",
+      "legacy_unique_id": 13381,
+      "name": {
+        "de": "Harzer-Staffel"
+      },
+      "start_date": "2026-09-19",
+      "classification_slug": "regional",
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 44,
+          "name": {
+            "de": "OLC Omström Sense",
+            "en": "OLC Omström Sense",
+            "fr": "OLC Omström Sense",
+            "it": "OLC Omström Sense"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 8380,
+    "type": "supplement",
+    "name": {
+      "de": "Offen"
+    },
+    "description": {},
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": true,
+    "result_list_status_slug": "complete",
+    "software_slug": "orware",
+    "version": 4,
+    "zero_time": "13:15:00",
+    "generated_at": "2026-09-19",
+    "result_list_classes": [
+      {
+        "id": 178050,
+        "class_id": 44,
+        "name": {
+          "de": "Offen kurz"
+        },
+        "short_name": "OK",
+        "course_length": 1500,
+        "course_climb": 70,
+        "course_control_count": 7,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 3133865,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hilbich",
+            "lastname": "Siri und Nele",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": null,
+            "city": "Fribourg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8740271",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T14:25:51+02:00",
+            "finish_time": "2026-09-19T14:43:39+02:00",
+            "time": "1068.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 44,
+                "name": {
+                  "de": "OLC Omström Sense",
+                  "en": "OLC Omström Sense",
+                  "fr": "OLC Omström Sense",
+                  "it": "OLC Omström Sense"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133866,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Ilda",
+            "lastname": "Habermayr",
+            "bib_number": null,
+            "sex_slug": "female",
+            "birth_year": 2019,
+            "city": "Riffenmatt",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8180419",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T15:06:13+02:00",
+            "finish_time": "2026-09-19T15:25:28+02:00",
+            "time": "1155.000",
+            "time_behind": "87.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 44,
+                "name": {
+                  "de": "OLC Omström Sense",
+                  "en": "OLC Omström Sense",
+                  "fr": "OLC Omström Sense",
+                  "it": "OLC Omström Sense"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133867,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Thibaut",
+            "lastname": "Meyrat",
+            "bib_number": null,
+            "sex_slug": "male",
+            "birth_year": 2019,
+            "city": "Fribourg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "504626",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T13:07:34+02:00",
+            "finish_time": "2026-09-19T13:47:18+02:00",
+            "time": "2384.000",
+            "time_behind": "1316.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 49,
+                "name": {
+                  "de": "CA Rosé",
+                  "en": "CA Rosé",
+                  "fr": "CA Rosé",
+                  "it": "CA Rosé"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133868,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Lucien",
+            "lastname": "Meyrat",
+            "bib_number": null,
+            "sex_slug": "male",
+            "birth_year": 2021,
+            "city": "Fribourg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8665419",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T13:07:30+02:00",
+            "finish_time": "2026-09-19T13:47:18+02:00",
+            "time": "2388.000",
+            "time_behind": "1320.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 49,
+                "name": {
+                  "de": "CA Rosé",
+                  "en": "CA Rosé",
+                  "fr": "CA Rosé",
+                  "it": "CA Rosé"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 178051,
+        "class_id": 45,
+        "name": {
+          "de": "Offen mittel"
+        },
+        "short_name": "OM",
+        "course_length": 3200,
+        "course_climb": 180,
+        "course_control_count": 13,
+        "sort_order": 1,
+        "entries": [
+          {
+            "id": 3133869,
+            "type": "individual",
+            "competitor_id": 13561,
+            "firstname": "Corina",
+            "lastname": "Gwerder",
+            "bib_number": null,
+            "sex_slug": "female",
+            "birth_year": 1980,
+            "city": "Mühlethurnen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8312719",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T13:27:57+02:00",
+            "finish_time": "2026-09-19T14:10:48+02:00",
+            "time": "2571.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 69,
+                "name": {
+                  "de": "ol norska",
+                  "en": "ol norska",
+                  "fr": "ol norska",
+                  "it": "ol norska"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133870,
+            "type": "individual",
+            "competitor_id": 15394,
+            "firstname": "Beat",
+            "lastname": "Philipona",
+            "bib_number": null,
+            "sex_slug": "male",
+            "birth_year": 1957,
+            "city": "Plaffeien",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8310357",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T13:42:20+02:00",
+            "finish_time": "2026-09-19T14:29:42+02:00",
+            "time": "2842.000",
+            "time_behind": "271.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 44,
+                "name": {
+                  "de": "OLC Omström Sense",
+                  "en": "OLC Omström Sense",
+                  "fr": "OLC Omström Sense",
+                  "it": "OLC Omström Sense"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133871,
+            "type": "individual",
+            "competitor_id": 12035,
+            "firstname": "Pekka",
+            "lastname": "Marti",
+            "bib_number": null,
+            "sex_slug": "male",
+            "birth_year": 1951,
+            "city": "Twann",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8087811",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T13:26:03+02:00",
+            "finish_time": "2026-09-19T14:14:22+02:00",
+            "time": "2899.000",
+            "time_behind": "328.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 12,
+                "name": {
+                  "de": "ol.biel.seeland",
+                  "en": "ol.biel.seeland",
+                  "fr": "ol.biel.seeland",
+                  "it": "ol.biel.seeland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133872,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Marianne",
+            "lastname": "Jungo",
+            "bib_number": null,
+            "sex_slug": "female",
+            "birth_year": 1962,
+            "city": "Düdingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8482606",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T14:01:11+02:00",
+            "finish_time": "2026-09-19T14:51:03+02:00",
+            "time": "2992.000",
+            "time_behind": "421.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 12,
+                "name": {
+                  "de": "ol.biel.seeland",
+                  "en": "ol.biel.seeland",
+                  "fr": "ol.biel.seeland",
+                  "it": "ol.biel.seeland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133873,
+            "type": "individual",
+            "competitor_id": 2914,
+            "firstname": "Caroline",
+            "lastname": "Kilchenmann",
+            "bib_number": null,
+            "sex_slug": "female",
+            "birth_year": 1984,
+            "city": "Barberêche",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8667747",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T14:38:05+02:00",
+            "finish_time": "2026-09-19T15:33:46+02:00",
+            "time": "3341.000",
+            "time_behind": "770.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 49,
+                "name": {
+                  "de": "CA Rosé",
+                  "en": "CA Rosé",
+                  "fr": "CA Rosé",
+                  "it": "CA Rosé"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3133874,
+            "type": "individual",
+            "competitor_id": 11136,
+            "firstname": "Kinga",
+            "lastname": "Csecs",
+            "bib_number": null,
+            "sex_slug": "female",
+            "birth_year": 1982,
+            "city": "Aarau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 27903,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8641382",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-09-19T13:45:26+02:00",
+            "finish_time": "2026-09-19T14:43:16+02:00",
+            "time": "3470.000",
+            "time_behind": "899.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 10,
+                "name": {
+                  "de": "OLG Bern",
+                  "en": "OLG Bern",
+                  "fr": "OLG Bern",
+                  "it": "OLG Bern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 49,
+        "name": {
+          "de": "CA Rosé",
+          "en": "CA Rosé",
+          "fr": "CA Rosé",
+          "it": "CA Rosé"
+        },
+        "is_official": true
+      },
+      {
+        "id": 44,
+        "name": {
+          "de": "OLC Omström Sense",
+          "en": "OLC Omström Sense",
+          "fr": "OLC Omström Sense",
+          "it": "OLC Omström Sense"
+        },
+        "is_official": true
+      },
+      {
+        "id": 10,
+        "name": {
+          "de": "OLG Bern",
+          "en": "OLG Bern",
+          "fr": "OLG Bern",
+          "it": "OLG Bern"
+        },
+        "is_official": true
+      },
+      {
+        "id": 69,
+        "name": {
+          "de": "ol norska",
+          "en": "ol norska",
+          "fr": "ol norska",
+          "it": "ol norska"
+        },
+        "is_official": true
+      },
+      {
+        "id": 12,
+        "name": {
+          "de": "ol.biel.seeland",
+          "en": "ol.biel.seeland",
+          "fr": "ol.biel.seeland",
+          "it": "ol.biel.seeland"
+        },
+        "is_official": true
+      }
+    ]
+  }
+}

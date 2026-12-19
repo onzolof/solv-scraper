@@ -1,0 +1,3469 @@
+{
+  "data": {
+    "id": "01a26fc5-4d8d-7866-99e3-947fdc3c8630",
+    "fixture": {
+      "id": "01a26f9d-666f-709f-b9da-c34583e2ab88",
+      "legacy_unique_id": 12703,
+      "name": {
+        "de": "OL Galoppen"
+      },
+      "start_date": "2025-10-25",
+      "classification_slug": "ordinary",
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 1079,
+          "name": {
+            "de": "NWK ROLV NWS",
+            "en": "NWK ROLV NWS",
+            "fr": "NWK ROLV NWS",
+            "it": "NWK ROLV NWS"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 7995,
+    "type": "default",
+    "name": {},
+    "description": {},
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": true,
+    "result_list_status_slug": "complete",
+    "software_slug": "other",
+    "version": 1,
+    "zero_time": null,
+    "generated_at": "2025-10-25",
+    "result_list_classes": [
+      {
+        "id": 173857,
+        "class_id": 47,
+        "name": {
+          "de": "Offen sCOOL"
+        },
+        "short_name": "OS",
+        "course_length": 2510,
+        "course_climb": 60,
+        "course_control_count": 10,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 3044348,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Robin+Flynn",
+            "lastname": "Brodmann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2023,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "9005056",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:49:50+02:00",
+            "finish_time": "2025-10-25T12:36:47+02:00",
+            "time": "2817.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044349,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Selma",
+            "lastname": "Holer",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2023,
+            "city": "Magden",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "2037539",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:55:32+02:00",
+            "finish_time": "2025-10-25T12:56:40+02:00",
+            "time": "3668.000",
+            "time_behind": "851.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 22,
+                "name": {
+                  "de": "OLK Fricktal",
+                  "en": "OLK Fricktal",
+                  "fr": "OLK Fricktal",
+                  "it": "OLK Fricktal"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044350,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Frida",
+            "lastname": "Holer",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2019,
+            "city": "Magden",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "2037551",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:55:35+02:00",
+            "finish_time": "2025-10-25T12:57:27+02:00",
+            "time": "3712.000",
+            "time_behind": "895.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 22,
+                "name": {
+                  "de": "OLK Fricktal",
+                  "en": "OLK Fricktal",
+                  "fr": "OLK Fricktal",
+                  "it": "OLK Fricktal"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173858,
+        "class_id": 67,
+        "name": {
+          "de": "GRÜN"
+        },
+        "short_name": "GRÜN",
+        "course_length": 2820,
+        "course_climb": 105,
+        "course_control_count": 12,
+        "sort_order": 1,
+        "entries": [
+          {
+            "id": 3044351,
+            "type": "individual",
+            "competitor_id": 10560,
+            "firstname": "André W.",
+            "lastname": "Schoepfer",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1958,
+            "city": "Hofstetten",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8045213",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:23:13+02:00",
+            "finish_time": "2025-10-25T12:08:14+02:00",
+            "time": "2701.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173859,
+        "class_id": 56,
+        "name": {
+          "de": "BLAU"
+        },
+        "short_name": "BLAU",
+        "course_length": 3370,
+        "course_climb": 145,
+        "course_control_count": 14,
+        "sort_order": 2,
+        "entries": [
+          {
+            "id": 3044352,
+            "type": "individual",
+            "competitor_id": 1359,
+            "firstname": "Hans",
+            "lastname": "Giger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1952,
+            "city": "Reinach BL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8509151",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:32:14+02:00",
+            "finish_time": "2025-10-25T11:22:45+02:00",
+            "time": "3031.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044353,
+            "type": "individual",
+            "competitor_id": 14747,
+            "firstname": "Julia",
+            "lastname": "Hufschmid",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1986,
+            "city": "Büren SO",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8537131",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:10:19+02:00",
+            "finish_time": "2025-10-25T11:02:12+02:00",
+            "time": "3113.000",
+            "time_behind": "82.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044354,
+            "type": "individual",
+            "competitor_id": 10966,
+            "firstname": "Felix",
+            "lastname": "Peter",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1957,
+            "city": "Reinach BL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8280357",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:24:15+02:00",
+            "finish_time": "2025-10-25T11:16:44+02:00",
+            "time": "3149.000",
+            "time_behind": "118.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044355,
+            "type": "individual",
+            "competitor_id": 13015,
+            "firstname": "Hans",
+            "lastname": "Leuenberger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1955,
+            "city": "Oberdorf BL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "1470293",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:05:14+02:00",
+            "finish_time": "2025-10-25T11:06:24+02:00",
+            "time": "3670.000",
+            "time_behind": "639.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": []
+          },
+          {
+            "id": 3044356,
+            "type": "individual",
+            "competitor_id": 13451,
+            "firstname": "Ruth",
+            "lastname": "Brodmann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1956,
+            "city": "Riehen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8642199",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:26:18+02:00",
+            "finish_time": "2025-10-25T11:28:10+02:00",
+            "time": "3712.000",
+            "time_behind": "681.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044357,
+            "type": "individual",
+            "competitor_id": 15673,
+            "firstname": "Bettina",
+            "lastname": "Ernst",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1983,
+            "city": "Büren",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "2037513",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:11:13+02:00",
+            "finish_time": "2025-10-25T11:16:51+02:00",
+            "time": "3938.000",
+            "time_behind": "907.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173860,
+        "class_id": 164,
+        "name": {
+          "de": "ROT"
+        },
+        "short_name": "ROT",
+        "course_length": 4550,
+        "course_climb": 200,
+        "course_control_count": 17,
+        "sort_order": 3,
+        "entries": [
+          {
+            "id": 3044358,
+            "type": "individual",
+            "competitor_id": 10598,
+            "firstname": "Daniel",
+            "lastname": "Hanselmann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1965,
+            "city": "Buus",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 10393,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8236923",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:30:55+02:00",
+            "finish_time": "2025-10-25T12:23:18+02:00",
+            "time": "3143.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044359,
+            "type": "individual",
+            "competitor_id": 14839,
+            "firstname": "Philipp",
+            "lastname": "Senn",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1977,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8654181",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:43:11+02:00",
+            "finish_time": "2025-10-25T11:41:44+02:00",
+            "time": "3513.000",
+            "time_behind": "370.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044360,
+            "type": "individual",
+            "competitor_id": 15159,
+            "firstname": "Francesco",
+            "lastname": "Castelli",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Ziefen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8502138",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:10:16+02:00",
+            "finish_time": "2025-10-25T11:09:16+02:00",
+            "time": "3540.000",
+            "time_behind": "397.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044361,
+            "type": "individual",
+            "competitor_id": 7832,
+            "firstname": "Aurel",
+            "lastname": "Gloor",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2006,
+            "city": "Bertschikon (Gossau ZH)",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8422644",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:46:42+02:00",
+            "finish_time": "2025-10-25T12:46:48+02:00",
+            "time": "3606.000",
+            "time_behind": "463.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 46,
+                "name": {
+                  "de": "OLG Pfäffikon",
+                  "en": "OLG Pfäffikon",
+                  "fr": "OLG Pfäffikon",
+                  "it": "OLG Pfäffikon"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044362,
+            "type": "individual",
+            "competitor_id": 7376,
+            "firstname": "Dieter",
+            "lastname": "Strub",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1960,
+            "city": "Itingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8170860",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:15:12+02:00",
+            "finish_time": "2025-10-25T11:24:25+02:00",
+            "time": "4153.000",
+            "time_behind": "1010.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044363,
+            "type": "individual",
+            "competitor_id": 13206,
+            "firstname": "Manuel",
+            "lastname": "Ernst",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1982,
+            "city": "Büren SO",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8507660",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:57:33+02:00",
+            "finish_time": "2025-10-25T12:12:23+02:00",
+            "time": "4490.000",
+            "time_behind": "1347.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044364,
+            "type": "individual",
+            "competitor_id": 7372,
+            "firstname": "Frizzi",
+            "lastname": "Tagwerker Gloor",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1967,
+            "city": "Bertschikon (Gossau ZH)",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8004496",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:47:25+02:00",
+            "finish_time": "2025-10-25T13:02:39+02:00",
+            "time": "4514.000",
+            "time_behind": "1371.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 46,
+                "name": {
+                  "de": "OLG Pfäffikon",
+                  "en": "OLG Pfäffikon",
+                  "fr": "OLG Pfäffikon",
+                  "it": "OLG Pfäffikon"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044365,
+            "type": "individual",
+            "competitor_id": 10802,
+            "firstname": "Denise",
+            "lastname": "Roth",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1982,
+            "city": "Tecknau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8007618",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:09:18+02:00",
+            "finish_time": "2025-10-25T12:25:55+02:00",
+            "time": "4597.000",
+            "time_behind": "1454.000",
+            "time_adjustment": null,
+            "position": 8,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044366,
+            "type": "individual",
+            "competitor_id": 11447,
+            "firstname": "Dieter",
+            "lastname": "Polheim",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1959,
+            "city": "Basel",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "1470344",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:54:15+02:00",
+            "finish_time": "2025-10-25T12:14:11+02:00",
+            "time": "4796.000",
+            "time_behind": "1653.000",
+            "time_adjustment": null,
+            "position": 9,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044367,
+            "type": "individual",
+            "competitor_id": 7615,
+            "firstname": "Franziska",
+            "lastname": "Ankli",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1972,
+            "city": "Bottmingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8025572",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:14:12+02:00",
+            "finish_time": "2025-10-25T11:38:51+02:00",
+            "time": "5079.000",
+            "time_behind": "1936.000",
+            "time_adjustment": null,
+            "position": 10,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044368,
+            "type": "individual",
+            "competitor_id": 13076,
+            "firstname": "Cécile",
+            "lastname": "Scheller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Bubendorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8506804",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:09:11+02:00",
+            "finish_time": "2025-10-25T11:34:59+02:00",
+            "time": "5148.000",
+            "time_behind": "2005.000",
+            "time_adjustment": null,
+            "position": 11,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044369,
+            "type": "individual",
+            "competitor_id": 12026,
+            "firstname": "Franziska",
+            "lastname": "Neumann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1976,
+            "city": "Bottmingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8511367",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:08:16+02:00",
+            "finish_time": "2025-10-25T11:34:58+02:00",
+            "time": "5202.000",
+            "time_behind": "2059.000",
+            "time_adjustment": null,
+            "position": 12,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044370,
+            "type": "individual",
+            "competitor_id": 8514,
+            "firstname": "Michelle",
+            "lastname": "Dorn",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1979,
+            "city": "Münchenstein",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8647079",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:41:18+02:00",
+            "finish_time": "2025-10-25T12:25:31+02:00",
+            "time": "6253.000",
+            "time_behind": "3110.000",
+            "time_adjustment": null,
+            "position": 13,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044371,
+            "type": "individual",
+            "competitor_id": 7706,
+            "firstname": "Anna",
+            "lastname": "Seiz-Kessler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1969,
+            "city": "Füllinsdorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "1392191",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:47:52+02:00",
+            "finish_time": "2025-10-25T12:35:10+02:00",
+            "time": "6438.000",
+            "time_behind": "3295.000",
+            "time_adjustment": null,
+            "position": 14,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044372,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Jean-Marc +Megan",
+            "lastname": "Freuler + Morrow",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1982,
+            "city": "Zürich",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "59603",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:17:05+02:00",
+            "finish_time": "2025-10-25T12:18:18+02:00",
+            "time": "7273.000",
+            "time_behind": "4130.000",
+            "time_adjustment": null,
+            "position": 15,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044373,
+            "type": "individual",
+            "competitor_id": 7596,
+            "firstname": "Niklaus",
+            "lastname": "Freuler",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1941,
+            "city": "Basel",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "1401805",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:18:10+02:00",
+            "finish_time": "2025-10-25T13:32:46+02:00",
+            "time": "11676.000",
+            "time_behind": "8533.000",
+            "time_adjustment": null,
+            "position": 16,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044374,
+            "type": "individual",
+            "competitor_id": 7095,
+            "firstname": "Cornelia",
+            "lastname": "Coolen",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Diepflingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8040668",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:49:43+02:00",
+            "finish_time": "2025-10-25T13:02:42+02:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f.",
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044375,
+            "type": "individual",
+            "competitor_id": 14171,
+            "firstname": "Éva",
+            "lastname": "Bányai",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Basel",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8523803",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:12:12+02:00",
+            "finish_time": "2025-10-25T11:21:37+02:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "DidNotFinish",
+            "swiss_status_text": "aufg.",
+            "clubs": [
+              {
+                "id": 907,
+                "name": {
+                  "de": "OLG Basel/OLV Baselland"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  8,
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173861,
+        "class_id": 701,
+        "name": {
+          "de": "Schwarz",
+          "en": "Schwarz",
+          "fr": "Schwarz",
+          "it": "Schwarz"
+        },
+        "short_name": "Schwarz",
+        "course_length": 5520,
+        "course_climb": 255,
+        "course_control_count": 20,
+        "sort_order": 4,
+        "entries": [
+          {
+            "id": 3044376,
+            "type": "individual",
+            "competitor_id": 11298,
+            "firstname": "Sandro",
+            "lastname": "Brogli",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1991,
+            "city": "Basel",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 7980,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8020791",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:08:16+02:00",
+            "finish_time": "2025-10-25T12:05:16+02:00",
+            "time": "3420.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044377,
+            "type": "individual",
+            "competitor_id": 9583,
+            "firstname": "Hannes",
+            "lastname": "Friederich",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1983,
+            "city": "Basel",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 9622,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8528651",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:05:10+02:00",
+            "finish_time": "2025-10-25T11:07:06+02:00",
+            "time": "3716.000",
+            "time_behind": "296.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044378,
+            "type": "individual",
+            "competitor_id": 12043,
+            "firstname": "Lyonel",
+            "lastname": "Ehrl",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1978,
+            "city": "Visp",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "7203909",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:14:28+02:00",
+            "finish_time": "2025-10-25T12:18:11+02:00",
+            "time": "3823.000",
+            "time_behind": "403.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 10,
+                "name": {
+                  "de": "OLG Bern",
+                  "en": "OLG Bern",
+                  "fr": "OLG Bern",
+                  "it": "OLG Bern"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044379,
+            "type": "individual",
+            "competitor_id": 14160,
+            "firstname": "Cornelius",
+            "lastname": "Harlacher",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1979,
+            "city": "Aesch BL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8503544",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:12:17+02:00",
+            "finish_time": "2025-10-25T12:18:19+02:00",
+            "time": "3962.000",
+            "time_behind": "542.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044380,
+            "type": "individual",
+            "competitor_id": 13579,
+            "firstname": "Julian",
+            "lastname": "Grütter",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2008,
+            "city": "Lausen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8183020",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:29:10+02:00",
+            "finish_time": "2025-10-25T11:35:16+02:00",
+            "time": "3966.000",
+            "time_behind": "546.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044381,
+            "type": "individual",
+            "competitor_id": 7318,
+            "firstname": "Reto",
+            "lastname": "Koch",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1968,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8646144",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:56:16+02:00",
+            "finish_time": "2025-10-25T12:03:30+02:00",
+            "time": "4034.000",
+            "time_behind": "614.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044382,
+            "type": "individual",
+            "competitor_id": 7309,
+            "firstname": "Till",
+            "lastname": "Bolliger",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1999,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8500461",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:02:09+02:00",
+            "finish_time": "2025-10-25T12:11:06+02:00",
+            "time": "4137.000",
+            "time_behind": "717.000",
+            "time_adjustment": null,
+            "position": 7,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044383,
+            "type": "individual",
+            "competitor_id": 14068,
+            "firstname": "Christoph",
+            "lastname": "Staufer",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1959,
+            "city": "Bühl",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8403010",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:11:09+02:00",
+            "finish_time": "2025-10-25T12:26:19+02:00",
+            "time": "4510.000",
+            "time_behind": "1090.000",
+            "time_adjustment": null,
+            "position": 8,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044384,
+            "type": "individual",
+            "competitor_id": 13075,
+            "firstname": "Andreas",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1973,
+            "city": "Bubendorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8503954",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:06:15+02:00",
+            "finish_time": "2025-10-25T11:22:32+02:00",
+            "time": "4577.000",
+            "time_behind": "1157.000",
+            "time_adjustment": null,
+            "position": 9,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044385,
+            "type": "individual",
+            "competitor_id": 15513,
+            "firstname": "Urs",
+            "lastname": "Hofer",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1962,
+            "city": "Sissach",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8075988",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:16:17+02:00",
+            "finish_time": "2025-10-25T12:34:20+02:00",
+            "time": "4683.000",
+            "time_behind": "1263.000",
+            "time_adjustment": null,
+            "position": 10,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044386,
+            "type": "individual",
+            "competitor_id": 14979,
+            "firstname": "Henrik",
+            "lastname": "Haerden",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1979,
+            "city": "Dittingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8030979",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:37:13+02:00",
+            "finish_time": "2025-10-25T12:07:19+02:00",
+            "time": "5406.000",
+            "time_behind": "1986.000",
+            "time_adjustment": null,
+            "position": 11,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 94,
+                "name": {
+                  "de": "OLG Laufental-Thierstein",
+                  "en": "OLG Laufental-Thierstein",
+                  "fr": "OLG Laufental-Thierstein",
+                  "it": "OLG Laufental-Thierstein"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044387,
+            "type": "individual",
+            "competitor_id": 15178,
+            "firstname": "Rémy",
+            "lastname": "Vodoz",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2006,
+            "city": "Zunzgen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 50810,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8665438",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:13:12+02:00",
+            "finish_time": "2025-10-25T11:48:53+02:00",
+            "time": "5741.000",
+            "time_behind": "2321.000",
+            "time_adjustment": null,
+            "position": 12,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044388,
+            "type": "individual",
+            "competitor_id": 12027,
+            "firstname": "Frank",
+            "lastname": "Neumann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1973,
+            "city": "Bottmingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8119455",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:07:12+02:00",
+            "finish_time": "2025-10-25T11:47:47+02:00",
+            "time": "6035.000",
+            "time_behind": "2615.000",
+            "time_adjustment": null,
+            "position": 13,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044389,
+            "type": "individual",
+            "competitor_id": 14365,
+            "firstname": "Christoph",
+            "lastname": "Hollenstein",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1964,
+            "city": "Laufen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8080835",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:21:28+02:00",
+            "finish_time": "2025-10-25T12:03:48+02:00",
+            "time": "6140.000",
+            "time_behind": "2720.000",
+            "time_adjustment": null,
+            "position": 14,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 30151,
+                "name": {
+                  "de": "OLG Laufental-Thierstein / OLG B",
+                  "en": "OLG Laufental-Thierstein / OLG B",
+                  "fr": "OLG Laufental-Thierstein / OLG B",
+                  "it": "OLG Laufental-Thierstein / OLG B"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  94,
+                  2313
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3044390,
+            "type": "individual",
+            "competitor_id": 11266,
+            "firstname": "Florian",
+            "lastname": "Meier",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2006,
+            "city": "Hölstein",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 50806,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "1111998",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:08:10+02:00",
+            "finish_time": "2025-10-25T12:13:43+02:00",
+            "time": "7533.000",
+            "time_behind": "4113.000",
+            "time_adjustment": null,
+            "position": 15,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044391,
+            "type": "individual",
+            "competitor_id": 15201,
+            "firstname": "Jonas",
+            "lastname": "Dorn",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 1977,
+            "city": "Münchenstein",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8157001",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:40:01+02:00",
+            "finish_time": "2025-10-25T11:52:35+02:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f.",
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044392,
+            "type": "individual",
+            "competitor_id": 11446,
+            "firstname": "Tim",
+            "lastname": "Pachlatko",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2008,
+            "city": "Seltisberg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8022375",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T12:11:27+02:00",
+            "finish_time": "2025-10-25T13:07:39+02:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "DidNotFinish",
+            "swiss_status_text": "aufg.",
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173862,
+        "class_id": 1,
+        "name": {
+          "de": "Knaben 10"
+        },
+        "short_name": "H10",
+        "course_length": 2510,
+        "course_climb": 60,
+        "course_control_count": 10,
+        "sort_order": 5,
+        "entries": [
+          {
+            "id": 3044393,
+            "type": "individual",
+            "competitor_id": 14864,
+            "firstname": "Fionn",
+            "lastname": "Ernst",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2016,
+            "city": "Büren SO",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8537995",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:08:13+02:00",
+            "finish_time": "2025-10-25T10:36:13+02:00",
+            "time": "1680.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044394,
+            "type": "individual",
+            "competitor_id": 12861,
+            "firstname": "Nils",
+            "lastname": "Pusterla",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2015,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8180715",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:16:12+02:00",
+            "finish_time": "2025-10-25T10:45:13+02:00",
+            "time": "1741.000",
+            "time_behind": "61.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 907,
+                "name": {
+                  "de": "OLG Basel/OLV Baselland"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  8,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3044395,
+            "type": "individual",
+            "competitor_id": 15461,
+            "firstname": "Matti",
+            "lastname": "Ernst",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2018,
+            "city": "Büren",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "251923",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:10:22+02:00",
+            "finish_time": "2025-10-25T10:40:27+02:00",
+            "time": "1805.000",
+            "time_behind": "125.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173863,
+        "class_id": 2,
+        "name": {
+          "de": "Knaben 12"
+        },
+        "short_name": "H12",
+        "course_length": 2820,
+        "course_climb": 105,
+        "course_control_count": 12,
+        "sort_order": 6,
+        "entries": [
+          {
+            "id": 3044396,
+            "type": "individual",
+            "competitor_id": 10252,
+            "firstname": "Christian",
+            "lastname": "Dorn",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2013,
+            "city": "Münchenstein",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8482651",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:40:00+02:00",
+            "finish_time": "2025-10-25T11:05:02+02:00",
+            "time": "1502.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173864,
+        "class_id": 3,
+        "name": {
+          "de": "Knaben 14"
+        },
+        "short_name": "H14",
+        "course_length": 3370,
+        "course_climb": 145,
+        "course_control_count": 14,
+        "sort_order": 7,
+        "entries": [
+          {
+            "id": 3044397,
+            "type": "individual",
+            "competitor_id": 15669,
+            "firstname": "Laurin",
+            "lastname": "Harlacher",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Aesch BL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8323578",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:38:32+02:00",
+            "finish_time": "2025-10-25T12:06:09+02:00",
+            "time": "1657.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044398,
+            "type": "individual",
+            "competitor_id": 11501,
+            "firstname": "Levi",
+            "lastname": "Neumann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2012,
+            "city": "Bottmingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8136463",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:06:13+02:00",
+            "finish_time": "2025-10-25T10:37:14+02:00",
+            "time": "1861.000",
+            "time_behind": "204.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044399,
+            "type": "individual",
+            "competitor_id": 12840,
+            "firstname": "Jonas",
+            "lastname": "Ankli",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2012,
+            "city": "Bottmingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8523167",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:13:11+02:00",
+            "finish_time": "2025-10-25T10:49:44+02:00",
+            "time": "2193.000",
+            "time_behind": "536.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044400,
+            "type": "individual",
+            "competitor_id": 11269,
+            "firstname": "Yoann",
+            "lastname": "Müller",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2012,
+            "city": "Bubendorf",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8682062",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:41:12+02:00",
+            "finish_time": "2025-10-25T12:20:46+02:00",
+            "time": "2374.000",
+            "time_behind": "717.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044401,
+            "type": "individual",
+            "competitor_id": 11448,
+            "firstname": "Jan",
+            "lastname": "Pachlatko",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Seltisberg",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8035490",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:30:11+02:00",
+            "finish_time": "2025-10-25T11:16:20+02:00",
+            "time": "2769.000",
+            "time_behind": "1112.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173865,
+        "class_id": 4,
+        "name": {
+          "de": "Junioren 16"
+        },
+        "short_name": "H16",
+        "course_length": 4550,
+        "course_climb": 200,
+        "course_control_count": 17,
+        "sort_order": 8,
+        "entries": [
+          {
+            "id": 3044402,
+            "type": "individual",
+            "competitor_id": 15918,
+            "firstname": "Linus",
+            "lastname": "Pusterla",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": 53949,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8140510",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:07:11+02:00",
+            "finish_time": "2025-10-25T10:52:41+02:00",
+            "time": "2730.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 907,
+                "name": {
+                  "de": "OLG Basel/OLV Baselland"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  8,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3044403,
+            "type": "individual",
+            "competitor_id": 14337,
+            "firstname": "Lukas",
+            "lastname": "Studer",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2009,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8281009",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T11:50:48+02:00",
+            "finish_time": "2025-10-25T12:36:24+02:00",
+            "time": "2736.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 907,
+                "name": {
+                  "de": "OLG Basel/OLV Baselland"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  8,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "id": 3044404,
+            "type": "individual",
+            "competitor_id": 13705,
+            "firstname": "Levin",
+            "lastname": "Hürlimann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2009,
+            "city": "Liestal",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8540794",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:05:11+02:00",
+            "finish_time": "2025-10-25T11:00:37+02:00",
+            "time": "3326.000",
+            "time_behind": "596.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044405,
+            "type": "individual",
+            "competitor_id": 9018,
+            "firstname": "Nicolas",
+            "lastname": "Dorn",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Münchenstein",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8086027",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:39:55+02:00",
+            "finish_time": "2025-10-25T11:52:11+02:00",
+            "time": "4336.000",
+            "time_behind": "1606.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173866,
+        "class_id": 23,
+        "name": {
+          "de": "Mädchen 10"
+        },
+        "short_name": "D10",
+        "course_length": 2510,
+        "course_climb": 60,
+        "course_control_count": 10,
+        "sort_order": 9,
+        "entries": [
+          {
+            "id": 3044406,
+            "type": "individual",
+            "competitor_id": 15406,
+            "firstname": "Jelena",
+            "lastname": "Rebmann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2016,
+            "city": "Lausen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "2037545",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:28:15+02:00",
+            "finish_time": "2025-10-25T11:01:06+02:00",
+            "time": "1971.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173867,
+        "class_id": 24,
+        "name": {
+          "de": "Mädchen 12"
+        },
+        "short_name": "D12",
+        "course_length": 2820,
+        "course_climb": 105,
+        "course_control_count": 12,
+        "sort_order": 10,
+        "entries": [
+          {
+            "id": 3044407,
+            "type": "individual",
+            "competitor_id": 12890,
+            "firstname": "Ylva",
+            "lastname": "Ernst",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Büren SO",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8504012",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:08:13+02:00",
+            "finish_time": "2025-10-25T10:39:22+02:00",
+            "time": "1869.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044408,
+            "type": "individual",
+            "competitor_id": 14034,
+            "firstname": "Zofia",
+            "lastname": "Brodmann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2014,
+            "city": "Riehen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8512513",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:28:13+02:00",
+            "finish_time": "2025-10-25T11:05:09+02:00",
+            "time": "2216.000",
+            "time_behind": "347.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044409,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Sophie",
+            "lastname": "Haerden",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2013,
+            "city": "Dittingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8101320",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:33:18+02:00",
+            "finish_time": "2025-10-25T11:44:48+02:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "MissingPunch",
+            "swiss_status_text": "Po.f.",
+            "clubs": [
+              {
+                "id": 94,
+                "name": {
+                  "de": "OLG Laufental-Thierstein",
+                  "en": "OLG Laufental-Thierstein",
+                  "fr": "OLG Laufental-Thierstein",
+                  "it": "OLG Laufental-Thierstein"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173868,
+        "class_id": 25,
+        "name": {
+          "de": "Mädchen 14"
+        },
+        "short_name": "D14",
+        "course_length": 3370,
+        "course_climb": 145,
+        "course_control_count": 14,
+        "sort_order": 11,
+        "entries": [
+          {
+            "id": 3044410,
+            "type": "individual",
+            "competitor_id": 11967,
+            "firstname": "Anouk",
+            "lastname": "Hufschmid",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Büren SO",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8035545",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:08:14+02:00",
+            "finish_time": "2025-10-25T10:53:02+02:00",
+            "time": "2688.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044411,
+            "type": "individual",
+            "competitor_id": 14162,
+            "firstname": "Mara Luisa",
+            "lastname": "Gerle",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2012,
+            "city": "Basel",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8524488",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:09:13+02:00",
+            "finish_time": "2025-10-25T11:06:06+02:00",
+            "time": "3413.000",
+            "time_behind": "725.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044412,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Mona",
+            "lastname": "Haerden",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2011,
+            "city": "Dittingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8190611",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:33:17+02:00",
+            "finish_time": "2025-10-25T11:44:49+02:00",
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "DidNotFinish",
+            "swiss_status_text": "aufg.",
+            "clubs": [
+              {
+                "id": 94,
+                "name": {
+                  "de": "OLG Laufental-Thierstein",
+                  "en": "OLG Laufental-Thierstein",
+                  "fr": "OLG Laufental-Thierstein",
+                  "it": "OLG Laufental-Thierstein"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173869,
+        "class_id": 26,
+        "name": {
+          "de": "Juniorinnen 16"
+        },
+        "short_name": "D16",
+        "course_length": 4550,
+        "course_climb": 200,
+        "course_control_count": 17,
+        "sort_order": 12,
+        "entries": [
+          {
+            "id": 3044413,
+            "type": "individual",
+            "competitor_id": 13192,
+            "firstname": "Carla",
+            "lastname": "Castelli",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2009,
+            "city": "Ziefen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8533466",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:13:10+02:00",
+            "finish_time": "2025-10-25T11:09:16+02:00",
+            "time": "3366.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044414,
+            "type": "individual",
+            "competitor_id": 9977,
+            "firstname": "Anina",
+            "lastname": "Roth",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2009,
+            "city": "Tecknau",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8086049",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:11:12+02:00",
+            "finish_time": "2025-10-25T11:09:16+02:00",
+            "time": "3484.000",
+            "time_behind": "118.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 7,
+                "name": {
+                  "de": "OLV Baselland",
+                  "en": "OLV Baselland",
+                  "fr": "OLV Baselland",
+                  "it": "OLV Baselland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3044415,
+            "type": "individual",
+            "competitor_id": 11500,
+            "firstname": "Sophie",
+            "lastname": "Neumann",
+            "bib_number": null,
+            "sex_slug": null,
+            "birth_year": 2010,
+            "city": "Bottmingen",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8034545",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-10-25T10:06:11+02:00",
+            "finish_time": "2025-10-25T11:09:16+02:00",
+            "time": "3785.000",
+            "time_behind": "419.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173870,
+        "class_id": 5388,
+        "name": {
+          "de": "OLUMNI",
+          "en": "OLUMNI",
+          "fr": "OLUMNI",
+          "it": "OLUMNI"
+        },
+        "short_name": "OLUMNI",
+        "course_length": 4550,
+        "course_climb": 200,
+        "course_control_count": 17,
+        "sort_order": 13,
+        "entries": [
+          {
+            "id": 168119,
+            "type": "team",
+            "name": {
+              "de": "OLG Basel"
+            },
+            "bib_number": null,
+            "clubs": [
+              {
+                "id": 8,
+                "name": {
+                  "de": "OLG Basel",
+                  "en": "OLG Basel",
+                  "fr": "OLG Basel",
+                  "it": "OLG Basel"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "3518.000",
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": 1,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3044416,
+                "type": "member",
+                "competitor_id": 13368,
+                "firstname": "Nils",
+                "lastname": "Keller",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1979,
+                "city": "Basel",
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": "sportident",
+                "control_card_number": "8133288",
+                "course_length_override": null,
+                "leg": null,
+                "leg_order": null,
+                "start_time": "2025-10-25T10:52:00+02:00",
+                "finish_time": "2025-10-25T11:50:38+02:00",
+                "time": "3518.000",
+                "time_behind": null,
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "3518.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 8,
+                    "name": {
+                      "de": "OLG Basel",
+                      "en": "OLG Basel",
+                      "fr": "OLG Basel",
+                      "it": "OLG Basel"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3044417,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Stéphane",
+                "lastname": "Ecoffey",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": null,
+                "city": "Basel",
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": "sportident",
+                "control_card_number": "8133288",
+                "course_length_override": null,
+                "leg": null,
+                "leg_order": null,
+                "start_time": "2025-10-25T10:52:00+02:00",
+                "finish_time": "2025-10-25T11:50:38+02:00",
+                "time": "3518.000",
+                "time_behind": null,
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "3518.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 8,
+                    "name": {
+                      "de": "OLG Basel",
+                      "en": "OLG Basel",
+                      "fr": "OLG Basel",
+                      "it": "OLG Basel"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 168120,
+            "type": "team",
+            "name": {
+              "de": "OLG Kakowa"
+            },
+            "bib_number": null,
+            "clubs": [
+              {
+                "id": 32,
+                "name": {
+                  "de": "OLG Kakowa",
+                  "en": "OLG Kakowa",
+                  "fr": "OLG Kakowa",
+                  "it": "OLG Kakowa"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "4515.000",
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": 2,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3044418,
+                "type": "member",
+                "competitor_id": 2236,
+                "firstname": "Meret",
+                "lastname": "Gürtler",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1992,
+                "city": "Ormalingen",
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": "sportident",
+                "control_card_number": "905000",
+                "course_length_override": null,
+                "leg": null,
+                "leg_order": null,
+                "start_time": "2025-10-25T10:21:16+02:00",
+                "finish_time": "2025-10-25T11:36:31+02:00",
+                "time": "4515.000",
+                "time_behind": null,
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "4515.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32,
+                    "name": {
+                      "de": "OLG Kakowa",
+                      "en": "OLG Kakowa",
+                      "fr": "OLG Kakowa",
+                      "it": "OLG Kakowa"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3044419,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Nicolas",
+                "lastname": "Gürtler",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": null,
+                "city": "Ormalingen",
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": "sportident",
+                "control_card_number": "905000",
+                "course_length_override": null,
+                "leg": null,
+                "leg_order": null,
+                "start_time": "2025-10-25T10:21:16+02:00",
+                "finish_time": "2025-10-25T11:36:31+02:00",
+                "time": "4515.000",
+                "time_behind": null,
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "4515.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32,
+                    "name": {
+                      "de": "OLG Kakowa",
+                      "en": "OLG Kakowa",
+                      "fr": "OLG Kakowa",
+                      "it": "OLG Kakowa"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 2313,
+        "name": {
+          "de": "OLG B",
+          "en": "OLG B",
+          "fr": "OLG B",
+          "it": "OLG B"
+        },
+        "is_official": false
+      },
+      {
+        "id": 8,
+        "name": {
+          "de": "OLG Basel",
+          "en": "OLG Basel",
+          "fr": "OLG Basel",
+          "it": "OLG Basel"
+        },
+        "is_official": true
+      },
+      {
+        "id": 10,
+        "name": {
+          "de": "OLG Bern",
+          "en": "OLG Bern",
+          "fr": "OLG Bern",
+          "it": "OLG Bern"
+        },
+        "is_official": true
+      },
+      {
+        "id": 32,
+        "name": {
+          "de": "OLG Kakowa",
+          "en": "OLG Kakowa",
+          "fr": "OLG Kakowa",
+          "it": "OLG Kakowa"
+        },
+        "is_official": true
+      },
+      {
+        "id": 94,
+        "name": {
+          "de": "OLG Laufental-Thierstein",
+          "en": "OLG Laufental-Thierstein",
+          "fr": "OLG Laufental-Thierstein",
+          "it": "OLG Laufental-Thierstein"
+        },
+        "is_official": true
+      },
+      {
+        "id": 46,
+        "name": {
+          "de": "OLG Pfäffikon",
+          "en": "OLG Pfäffikon",
+          "fr": "OLG Pfäffikon",
+          "it": "OLG Pfäffikon"
+        },
+        "is_official": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "de": "OLK Fricktal",
+          "en": "OLK Fricktal",
+          "fr": "OLK Fricktal",
+          "it": "OLK Fricktal"
+        },
+        "is_official": true
+      },
+      {
+        "id": 7,
+        "name": {
+          "de": "OLV Baselland",
+          "en": "OLV Baselland",
+          "fr": "OLV Baselland",
+          "it": "OLV Baselland"
+        },
+        "is_official": true
+      }
+    ]
+  }
+}

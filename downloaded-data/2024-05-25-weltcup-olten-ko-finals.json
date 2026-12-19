@@ -1,0 +1,5703 @@
+{
+  "data": {
+    "id": "01a26fc3-30c4-7008-a56a-58d590509fe9",
+    "fixture": {
+      "id": "01a26f9d-8894-7010-9b40-f2e44b985f25",
+      "legacy_unique_id": 93537,
+      "name": {
+        "de": "Weltcup Olten - KO Finals"
+      },
+      "start_date": "2024-05-25",
+      "classification_slug": null,
+      "championship_slug": null,
+      "clubs": []
+    },
+    "legacy_id": 7419,
+    "type": "default",
+    "name": {},
+    "description": {},
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": true,
+    "result_list_status_slug": "complete",
+    "software_slug": "orware",
+    "version": 1,
+    "zero_time": "08:00:00",
+    "generated_at": "2024-05-25",
+    "result_list_classes": [
+      {
+        "id": 167473,
+        "class_id": 723,
+        "name": {
+          "de": "M*QF:1",
+          "en": "M*QF:1",
+          "fr": "M*QF:1",
+          "it": "M*QF:1"
+        },
+        "short_name": "M*QF:1",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 2930751,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Bjork",
+            "lastname": "Cornelius",
+            "bib_number": "6",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230178",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:00:00+02:00",
+            "finish_time": "2024-05-25T10:06:35+02:00",
+            "time": "395.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930752,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gustafsson",
+            "lastname": "Jonatan",
+            "bib_number": "11",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320230",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:00:00+02:00",
+            "finish_time": "2024-05-25T10:06:36+02:00",
+            "time": "396.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930753,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hubmann",
+            "lastname": "Daniel",
+            "bib_number": "21",
+            "sex_slug": "male",
+            "birth_year": 1983,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:00:00+02:00",
+            "finish_time": "2024-05-25T10:06:36+02:00",
+            "time": "396.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930754,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Kirmula",
+            "lastname": "Miika",
+            "bib_number": "7",
+            "sex_slug": "male",
+            "birth_year": 1994,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202376",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:00:00+02:00",
+            "finish_time": "2024-05-25T10:06:36+02:00",
+            "time": "396.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930755,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Seppa",
+            "lastname": "Touko",
+            "bib_number": "28",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8852023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:00:00+02:00",
+            "finish_time": "2024-05-25T10:06:38+02:00",
+            "time": "398.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930756,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Ferrando",
+            "lastname": "Pablo",
+            "bib_number": "25",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "ESP",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "ESP",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:00:00+02:00",
+            "finish_time": "2024-05-25T10:06:39+02:00",
+            "time": "399.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1934,
+                "name": {
+                  "de": "Spain",
+                  "en": "Spain",
+                  "fr": "Spain",
+                  "it": "Spain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167474,
+        "class_id": 724,
+        "name": {
+          "de": "M*QF:2",
+          "en": "M*QF:2",
+          "fr": "M*QF:2",
+          "it": "M*QF:2"
+        },
+        "short_name": "M*QF:2",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 1,
+        "entries": [
+          {
+            "id": 2930757,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Heikkila",
+            "lastname": "Tuomas",
+            "bib_number": "2",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202379",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:05:00+02:00",
+            "finish_time": "2024-05-25T10:11:32+02:00",
+            "time": "392.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930758,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Capbern",
+            "lastname": "Loic",
+            "bib_number": "13",
+            "sex_slug": "male",
+            "birth_year": 1993,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202388",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:05:00+02:00",
+            "finish_time": "2024-05-25T10:11:33+02:00",
+            "time": "393.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930759,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Rancan",
+            "lastname": "Riccardo",
+            "bib_number": "23",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:05:00+02:00",
+            "finish_time": "2024-05-25T10:11:35+02:00",
+            "time": "395.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930760,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Bonek",
+            "lastname": "Jannis",
+            "bib_number": "31",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "AUT",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "AUT",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8120235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:05:00+02:00",
+            "finish_time": "2024-05-25T10:11:37+02:00",
+            "time": "397.000",
+            "time_behind": "5.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1933,
+                "name": {
+                  "de": "Austria",
+                  "en": "Austria",
+                  "fr": "Austria",
+                  "it": "Austria"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930761,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Polsini",
+            "lastname": "Tino",
+            "bib_number": "16",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520237",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:05:00+02:00",
+            "finish_time": "2024-05-25T10:11:38+02:00",
+            "time": "398.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930762,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Mcnulty",
+            "lastname": "Henry",
+            "bib_number": "30",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "AUS",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "AUS",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8020236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:05:00+02:00",
+            "finish_time": "2024-05-25T10:11:43+02:00",
+            "time": "403.000",
+            "time_behind": "11.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 6781,
+                "name": {
+                  "de": "Australia",
+                  "en": "Australia",
+                  "fr": "Australia",
+                  "it": "Australia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167475,
+        "class_id": 725,
+        "name": {
+          "de": "M*QF:3",
+          "en": "M*QF:3",
+          "fr": "M*QF:3",
+          "it": "M*QF:3"
+        },
+        "short_name": "M*QF:3",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 2,
+        "entries": [
+          {
+            "id": 2930763,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hadorn",
+            "lastname": "Joey",
+            "bib_number": "4",
+            "sex_slug": "male",
+            "birth_year": 1997,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:10:00+02:00",
+            "finish_time": "2024-05-25T10:16:44+02:00",
+            "time": "404.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930764,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Barros Vallet",
+            "lastname": "Mathias",
+            "bib_number": "35",
+            "sex_slug": "male",
+            "birth_year": 2003,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202309",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:10:00+02:00",
+            "finish_time": "2024-05-25T10:16:45+02:00",
+            "time": "405.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930765,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Street",
+            "lastname": "Ralph",
+            "bib_number": "22",
+            "sex_slug": "male",
+            "birth_year": 1990,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230083",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:10:00+02:00",
+            "finish_time": "2024-05-25T10:16:45+02:00",
+            "time": "405.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930766,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Svensk",
+            "lastname": "Emil",
+            "bib_number": "5",
+            "sex_slug": "male",
+            "birth_year": 1993,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:10:00+02:00",
+            "finish_time": "2024-05-25T10:16:45+02:00",
+            "time": "405.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930767,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Glonek",
+            "lastname": "Jakub",
+            "bib_number": "18",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202346",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:10:00+02:00",
+            "finish_time": "2024-05-25T10:16:55+02:00",
+            "time": "415.000",
+            "time_behind": "11.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930768,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Debertolis",
+            "lastname": "Mattia",
+            "bib_number": "36",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "ITA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "ITA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230120",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:10:00+02:00",
+            "finish_time": "2024-05-25T10:16:57+02:00",
+            "time": "417.000",
+            "time_behind": "13.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1940,
+                "name": {
+                  "de": "Italy",
+                  "en": "Italy",
+                  "fr": "Italy",
+                  "it": "Italy"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167476,
+        "class_id": 726,
+        "name": {
+          "de": "M*QF:4",
+          "en": "M*QF:4",
+          "fr": "M*QF:4",
+          "it": "M*QF:4"
+        },
+        "short_name": "M*QF:4",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 3,
+        "entries": [
+          {
+            "id": 2930769,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Regborn",
+            "lastname": "Martin",
+            "bib_number": "10",
+            "sex_slug": "male",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320232",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:15:00+02:00",
+            "finish_time": "2024-05-25T10:21:27+02:00",
+            "time": "387.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930770,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Jonsson",
+            "lastname": "Elias",
+            "bib_number": "8",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230175",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:15:00+02:00",
+            "finish_time": "2024-05-25T10:21:28+02:00",
+            "time": "388.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930771,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alstad",
+            "lastname": "Tobias",
+            "bib_number": "19",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230176",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:15:00+02:00",
+            "finish_time": "2024-05-25T10:21:28+02:00",
+            "time": "388.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930772,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Lawson",
+            "lastname": "Nathan",
+            "bib_number": "33",
+            "sex_slug": "male",
+            "birth_year": 1997,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230084",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:15:00+02:00",
+            "finish_time": "2024-05-25T10:21:32+02:00",
+            "time": "392.000",
+            "time_behind": "5.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930773,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Mariani",
+            "lastname": "Francesco",
+            "bib_number": "29",
+            "sex_slug": "male",
+            "birth_year": 2001,
+            "city": "ITA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "ITA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230118",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:15:00+02:00",
+            "finish_time": "2024-05-25T10:21:33+02:00",
+            "time": "393.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1940,
+                "name": {
+                  "de": "Italy",
+                  "en": "Italy",
+                  "fr": "Italy",
+                  "it": "Italy"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930774,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Krivda",
+            "lastname": "Tomas",
+            "bib_number": "14",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202350",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:15:00+02:00",
+            "finish_time": "2024-05-25T10:21:46+02:00",
+            "time": "406.000",
+            "time_behind": "19.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167477,
+        "class_id": 727,
+        "name": {
+          "de": "M*QF:5",
+          "en": "M*QF:5",
+          "fr": "M*QF:5",
+          "it": "M*QF:5"
+        },
+        "short_name": "M*QF:5",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 4,
+        "entries": [
+          {
+            "id": 2930775,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Mollen",
+            "lastname": "August",
+            "bib_number": "3",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:20:00+02:00",
+            "finish_time": "2024-05-25T10:26:28+02:00",
+            "time": "388.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930776,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Suter",
+            "lastname": "Timo",
+            "bib_number": "1",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520239",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:20:00+02:00",
+            "finish_time": "2024-05-25T10:26:29+02:00",
+            "time": "389.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930777,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Verove",
+            "lastname": "Guilhem",
+            "bib_number": "20",
+            "sex_slug": "male",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202392",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:20:00+02:00",
+            "finish_time": "2024-05-25T10:26:29+02:00",
+            "time": "389.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930778,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Breivik",
+            "lastname": "Eirik Langedal",
+            "bib_number": "17",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230165",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:20:00+02:00",
+            "finish_time": "2024-05-25T10:26:30+02:00",
+            "time": "390.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930779,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Pezzati",
+            "lastname": "Tobia",
+            "bib_number": "27",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:20:00+02:00",
+            "finish_time": "2024-05-25T10:26:36+02:00",
+            "time": "396.000",
+            "time_behind": "8.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930780,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Olejnik",
+            "lastname": "Michal",
+            "bib_number": "24",
+            "sex_slug": "male",
+            "birth_year": 1992,
+            "city": "POL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "POL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230188",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:20:00+02:00",
+            "finish_time": "2024-05-25T10:26:43+02:00",
+            "time": "403.000",
+            "time_behind": "15.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1944,
+                "name": {
+                  "de": "Poland",
+                  "en": "Poland",
+                  "fr": "Poland",
+                  "it": "Poland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167478,
+        "class_id": 728,
+        "name": {
+          "de": "M*QF:6",
+          "en": "M*QF:6",
+          "fr": "M*QF:6",
+          "it": "M*QF:6"
+        },
+        "short_name": "M*QF:6",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 5,
+        "entries": [
+          {
+            "id": 2930781,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Baklid",
+            "lastname": "Jorgen",
+            "bib_number": "34",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230177",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:25:00+02:00",
+            "finish_time": "2024-05-25T10:31:31+02:00",
+            "time": "391.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930782,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aebersold",
+            "lastname": "Fabian",
+            "bib_number": "26",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230227",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:25:00+02:00",
+            "finish_time": "2024-05-25T10:31:31+02:00",
+            "time": "391.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930783,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Oksanen",
+            "lastname": "Teemu",
+            "bib_number": "12",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202334",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:25:00+02:00",
+            "finish_time": "2024-05-25T10:31:32+02:00",
+            "time": "392.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930784,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Harlem Fosser",
+            "lastname": "Kasper",
+            "bib_number": "9",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202371",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:25:00+02:00",
+            "finish_time": "2024-05-25T10:31:34+02:00",
+            "time": "394.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930785,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Granqvist",
+            "lastname": "Axel",
+            "bib_number": "15",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230240",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:25:00+02:00",
+            "finish_time": "2024-05-25T10:31:52+02:00",
+            "time": "412.000",
+            "time_behind": "21.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930786,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Robertson",
+            "lastname": "Tim",
+            "bib_number": "32",
+            "sex_slug": "male",
+            "birth_year": 1995,
+            "city": "NZL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NZL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8832023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:25:00+02:00",
+            "finish_time": "2024-05-25T10:32:02+02:00",
+            "time": "422.000",
+            "time_behind": "31.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 9440,
+                "name": {
+                  "de": "New Zealand",
+                  "en": "New Zealand",
+                  "fr": "New Zealand",
+                  "it": "New Zealand"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167479,
+        "class_id": 729,
+        "name": {
+          "de": "W*QF:1",
+          "en": "W*QF:1",
+          "fr": "W*QF:1",
+          "it": "W*QF:1"
+        },
+        "short_name": "W*QF:1",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 6,
+        "entries": [
+          {
+            "id": 2930787,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alexandersson",
+            "lastname": "Tove",
+            "bib_number": "103",
+            "sex_slug": "female",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:30:00+02:00",
+            "finish_time": "2024-05-25T10:37:43+02:00",
+            "time": "463.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930788,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Benjaminsen",
+            "lastname": "Andrine",
+            "bib_number": "106",
+            "sex_slug": "female",
+            "birth_year": 1995,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230180",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:30:00+02:00",
+            "finish_time": "2024-05-25T10:37:45+02:00",
+            "time": "465.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930789,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Sonesson",
+            "lastname": "Alva",
+            "bib_number": "127",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230214",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:30:00+02:00",
+            "finish_time": "2024-05-25T10:37:46+02:00",
+            "time": "466.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930790,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gross",
+            "lastname": "Paula",
+            "bib_number": "128",
+            "sex_slug": "female",
+            "birth_year": 1996,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:30:00+02:00",
+            "finish_time": "2024-05-25T10:37:48+02:00",
+            "time": "468.000",
+            "time_behind": "5.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930791,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Stadler",
+            "lastname": "Deborah",
+            "bib_number": "136",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8920234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:30:00+02:00",
+            "finish_time": "2024-05-25T10:37:55+02:00",
+            "time": "475.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930792,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Andersen",
+            "lastname": "Cecilie",
+            "bib_number": "134",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230085",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:30:00+02:00",
+            "finish_time": "2024-05-25T10:38:06+02:00",
+            "time": "486.000",
+            "time_behind": "23.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167480,
+        "class_id": 730,
+        "name": {
+          "de": "W*QF:2",
+          "en": "W*QF:2",
+          "fr": "W*QF:2",
+          "it": "W*QF:2"
+        },
+        "short_name": "W*QF:2",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 7,
+        "entries": [
+          {
+            "id": 2930793,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Lundberg",
+            "lastname": "Hanna",
+            "bib_number": "102",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:35:00+02:00",
+            "finish_time": "2024-05-25T10:42:39+02:00",
+            "time": "459.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930794,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aebi",
+            "lastname": "Marion",
+            "bib_number": "120",
+            "sex_slug": "female",
+            "birth_year": 1993,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230223",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:35:00+02:00",
+            "finish_time": "2024-05-25T10:42:39+02:00",
+            "time": "459.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930795,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Nurminen",
+            "lastname": "Inka",
+            "bib_number": "119",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202385",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:35:00+02:00",
+            "finish_time": "2024-05-25T10:42:49+02:00",
+            "time": "469.000",
+            "time_behind": "10.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930796,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Robertson",
+            "lastname": "Laura",
+            "bib_number": "118",
+            "sex_slug": "female",
+            "birth_year": 1993,
+            "city": "NZL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NZL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:35:00+02:00",
+            "finish_time": "2024-05-25T10:42:50+02:00",
+            "time": "470.000",
+            "time_behind": "11.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 9440,
+                "name": {
+                  "de": "New Zealand",
+                  "en": "New Zealand",
+                  "fr": "New Zealand",
+                  "it": "New Zealand"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930797,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Brown",
+            "lastname": "Rachel",
+            "bib_number": "133",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230150",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:35:00+02:00",
+            "finish_time": "2024-05-25T10:42:53+02:00",
+            "time": "473.000",
+            "time_behind": "14.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930798,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hanssen",
+            "lastname": "Lene Berg",
+            "bib_number": "130",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230163",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:35:00+02:00",
+            "finish_time": "2024-05-25T10:42:54+02:00",
+            "time": "474.000",
+            "time_behind": "15.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167481,
+        "class_id": 731,
+        "name": {
+          "de": "W*QF:3",
+          "en": "W*QF:3",
+          "fr": "W*QF:3",
+          "it": "W*QF:3"
+        },
+        "short_name": "W*QF:3",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 8,
+        "entries": [
+          {
+            "id": 2930799,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Calandry",
+            "lastname": "Cecile",
+            "bib_number": "122",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202396",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:40:00+02:00",
+            "finish_time": "2024-05-25T10:47:32+02:00",
+            "time": "452.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930800,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gemperle",
+            "lastname": "Natalia",
+            "bib_number": "105",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230222",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:40:00+02:00",
+            "finish_time": "2024-05-25T10:47:32+02:00",
+            "time": "452.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930801,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Vik",
+            "lastname": "Pia Young",
+            "bib_number": "104",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230164",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:40:00+02:00",
+            "finish_time": "2024-05-25T10:47:32+02:00",
+            "time": "452.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930802,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Maramarosi",
+            "lastname": "Rita",
+            "bib_number": "126",
+            "sex_slug": "female",
+            "birth_year": 2005,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230097",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:40:00+02:00",
+            "finish_time": "2024-05-25T10:47:33+02:00",
+            "time": "453.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930803,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "von Krusenstierna",
+            "lastname": "Vilma",
+            "bib_number": "132",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230216",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:40:00+02:00",
+            "finish_time": "2024-05-25T10:47:34+02:00",
+            "time": "454.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930804,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Mueller",
+            "lastname": "Katrin",
+            "bib_number": "131",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230224",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:40:00+02:00",
+            "finish_time": "2024-05-25T10:47:49+02:00",
+            "time": "469.000",
+            "time_behind": "17.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167482,
+        "class_id": 732,
+        "name": {
+          "de": "W*QF:4",
+          "en": "W*QF:4",
+          "fr": "W*QF:4",
+          "it": "W*QF:4"
+        },
+        "short_name": "W*QF:4",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 9,
+        "entries": [
+          {
+            "id": 2930805,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Tjernlund",
+            "lastname": "Josefin",
+            "bib_number": "111",
+            "sex_slug": "female",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230215",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:45:00+02:00",
+            "finish_time": "2024-05-25T10:52:58+02:00",
+            "time": "478.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930806,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Agervig Kristiansson",
+            "lastname": "Ida",
+            "bib_number": "109",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202364",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:45:00+02:00",
+            "finish_time": "2024-05-25T10:52:59+02:00",
+            "time": "479.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930807,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Kaasiku",
+            "lastname": "Evely",
+            "bib_number": "125",
+            "sex_slug": "female",
+            "birth_year": 1993,
+            "city": "EST",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "EST",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202313",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:45:00+02:00",
+            "finish_time": "2024-05-25T10:53:00+02:00",
+            "time": "480.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1941,
+                "name": {
+                  "de": "Estonia",
+                  "en": "Estonia",
+                  "fr": "Estonia",
+                  "it": "Estonia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930808,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Sianoja",
+            "lastname": "Maija",
+            "bib_number": "114",
+            "sex_slug": "female",
+            "birth_year": 1988,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202339",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:45:00+02:00",
+            "finish_time": "2024-05-25T10:53:01+02:00",
+            "time": "481.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930809,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Berger",
+            "lastname": "Ines",
+            "bib_number": "113",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230220",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:45:00+02:00",
+            "finish_time": "2024-05-25T10:53:04+02:00",
+            "time": "484.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930810,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Dyrkorn",
+            "lastname": "Ane",
+            "bib_number": "112",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230182",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:45:00+02:00",
+            "finish_time": "2024-05-25T10:53:06+02:00",
+            "time": "486.000",
+            "time_behind": "8.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167483,
+        "class_id": 733,
+        "name": {
+          "de": "W*QF:5",
+          "en": "W*QF:5",
+          "fr": "W*QF:5",
+          "it": "W*QF:5"
+        },
+        "short_name": "W*QF:5",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 10,
+        "entries": [
+          {
+            "id": 2930811,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aebersold",
+            "lastname": "Simona",
+            "bib_number": "108",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230218",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:50:00+02:00",
+            "finish_time": "2024-05-25T10:57:31+02:00",
+            "time": "451.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930812,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Haestad Bjornstad",
+            "lastname": "Victoria",
+            "bib_number": "135",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230162",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:50:00+02:00",
+            "finish_time": "2024-05-25T10:57:31+02:00",
+            "time": "451.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930813,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Harju",
+            "lastname": "Venla",
+            "bib_number": "115",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202381",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:50:00+02:00",
+            "finish_time": "2024-05-25T10:57:32+02:00",
+            "time": "452.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930814,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hornik",
+            "lastname": "Aleksandra",
+            "bib_number": "117",
+            "sex_slug": "female",
+            "birth_year": 1996,
+            "city": "POL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "POL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230191",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:50:00+02:00",
+            "finish_time": "2024-05-25T10:57:32+02:00",
+            "time": "452.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1944,
+                "name": {
+                  "de": "Poland",
+                  "en": "Poland",
+                  "fr": "Poland",
+                  "it": "Poland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930815,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Agervig Kristiansson",
+            "lastname": "Malin",
+            "bib_number": "123",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202365",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:50:00+02:00",
+            "finish_time": "2024-05-25T10:57:35+02:00",
+            "time": "455.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930816,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Toledo",
+            "lastname": "Ana Isabel",
+            "bib_number": "107",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "ESP",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "ESP",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230170",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:50:00+02:00",
+            "finish_time": "2024-05-25T10:58:06+02:00",
+            "time": "486.000",
+            "time_behind": "35.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1934,
+                "name": {
+                  "de": "Spain",
+                  "en": "Spain",
+                  "fr": "Spain",
+                  "it": "Spain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167484,
+        "class_id": 734,
+        "name": {
+          "de": "W*QF:6",
+          "en": "W*QF:6",
+          "fr": "W*QF:6",
+          "it": "W*QF:6"
+        },
+        "short_name": "W*QF:6",
+        "course_length": 1900,
+        "course_climb": 10,
+        "course_control_count": 9,
+        "sort_order": 11,
+        "entries": [
+          {
+            "id": 2930817,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Matejkova",
+            "lastname": "Barbora",
+            "bib_number": "129",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202355",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:55:00+02:00",
+            "finish_time": "2024-05-25T11:02:38+02:00",
+            "time": "458.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930818,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Lind",
+            "lastname": "Josefine",
+            "bib_number": "121",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202362",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:55:00+02:00",
+            "finish_time": "2024-05-25T11:02:40+02:00",
+            "time": "460.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930819,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Eikeland",
+            "lastname": "Ingeborg Rygg",
+            "bib_number": "101",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230185",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:55:00+02:00",
+            "finish_time": "2024-05-25T11:02:40+02:00",
+            "time": "460.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930820,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Grosberga",
+            "lastname": "Sandra",
+            "bib_number": "116",
+            "sex_slug": "female",
+            "birth_year": 1995,
+            "city": "LAT",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "LAT",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230140",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:55:00+02:00",
+            "finish_time": "2024-05-25T11:02:44+02:00",
+            "time": "464.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1942,
+                "name": {
+                  "de": "Latvia",
+                  "en": "Latvia",
+                  "fr": "Latvia",
+                  "it": "Latvia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930821,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Teini",
+            "lastname": "Marika",
+            "bib_number": "124",
+            "sex_slug": "female",
+            "birth_year": 1989,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202386",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:55:00+02:00",
+            "finish_time": "2024-05-25T11:02:51+02:00",
+            "time": "471.000",
+            "time_behind": "13.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930822,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Klemettinen",
+            "lastname": "Veera",
+            "bib_number": "110",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202382",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T10:55:00+02:00",
+            "finish_time": "2024-05-25T11:02:57+02:00",
+            "time": "477.000",
+            "time_behind": "19.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167485,
+        "class_id": 6090,
+        "name": {
+          "de": "M*SF:1",
+          "en": "M*SF:1",
+          "fr": "M*SF:1",
+          "it": "M*SF:1"
+        },
+        "short_name": "M*SF:1",
+        "course_length": 2200,
+        "course_climb": 10,
+        "course_control_count": 15,
+        "sort_order": 12,
+        "entries": [
+          {
+            "id": 2930823,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Heikkila",
+            "lastname": "Tuomas",
+            "bib_number": "2",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202379",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:09:00+02:00",
+            "finish_time": "2024-05-25T12:16:42+02:00",
+            "time": "462.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930824,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gustafsson",
+            "lastname": "Jonatan",
+            "bib_number": "11",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320230",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:09:00+02:00",
+            "finish_time": "2024-05-25T12:16:43+02:00",
+            "time": "463.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930825,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Rancan",
+            "lastname": "Riccardo",
+            "bib_number": "23",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:09:00+02:00",
+            "finish_time": "2024-05-25T12:16:45+02:00",
+            "time": "465.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930826,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Capbern",
+            "lastname": "Loic",
+            "bib_number": "13",
+            "sex_slug": "male",
+            "birth_year": 1993,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202388",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:09:00+02:00",
+            "finish_time": "2024-05-25T12:16:47+02:00",
+            "time": "467.000",
+            "time_behind": "5.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930827,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Bjork",
+            "lastname": "Cornelius",
+            "bib_number": "6",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230178",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:09:00+02:00",
+            "finish_time": "2024-05-25T12:16:50+02:00",
+            "time": "470.000",
+            "time_behind": "8.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930828,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hubmann",
+            "lastname": "Daniel",
+            "bib_number": "21",
+            "sex_slug": "male",
+            "birth_year": 1983,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:09:00+02:00",
+            "finish_time": "2024-05-25T12:16:56+02:00",
+            "time": "476.000",
+            "time_behind": "14.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167486,
+        "class_id": 6091,
+        "name": {
+          "de": "M*SF:2",
+          "en": "M*SF:2",
+          "fr": "M*SF:2",
+          "it": "M*SF:2"
+        },
+        "short_name": "M*SF:2",
+        "course_length": 2200,
+        "course_climb": 10,
+        "course_control_count": 15,
+        "sort_order": 13,
+        "entries": [
+          {
+            "id": 2930829,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hadorn",
+            "lastname": "Joey",
+            "bib_number": "4",
+            "sex_slug": "male",
+            "birth_year": 1997,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:22:30+02:00",
+            "finish_time": "2024-05-25T12:29:56+02:00",
+            "time": "446.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930830,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Regborn",
+            "lastname": "Martin",
+            "bib_number": "10",
+            "sex_slug": "male",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320232",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:22:30+02:00",
+            "finish_time": "2024-05-25T12:29:57+02:00",
+            "time": "447.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930831,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Jonsson",
+            "lastname": "Elias",
+            "bib_number": "8",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230175",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:22:30+02:00",
+            "finish_time": "2024-05-25T12:29:58+02:00",
+            "time": "448.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930832,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Barros Vallet",
+            "lastname": "Mathias",
+            "bib_number": "35",
+            "sex_slug": "male",
+            "birth_year": 2003,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202309",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:22:30+02:00",
+            "finish_time": "2024-05-25T12:29:59+02:00",
+            "time": "449.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930833,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Street",
+            "lastname": "Ralph",
+            "bib_number": "22",
+            "sex_slug": "male",
+            "birth_year": 1990,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230083",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:22:30+02:00",
+            "finish_time": "2024-05-25T12:29:59+02:00",
+            "time": "449.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930834,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alstad",
+            "lastname": "Tobias",
+            "bib_number": "19",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230176",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:22:30+02:00",
+            "finish_time": "2024-05-25T12:30:08+02:00",
+            "time": "458.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167487,
+        "class_id": 6092,
+        "name": {
+          "de": "M*SF:3",
+          "en": "M*SF:3",
+          "fr": "M*SF:3",
+          "it": "M*SF:3"
+        },
+        "short_name": "M*SF:3",
+        "course_length": 2200,
+        "course_climb": 10,
+        "course_control_count": 15,
+        "sort_order": 14,
+        "entries": [
+          {
+            "id": 2930835,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Suter",
+            "lastname": "Timo",
+            "bib_number": "1",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520239",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:34:00+02:00",
+            "finish_time": "2024-05-25T12:41:33+02:00",
+            "time": "453.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930836,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Oksanen",
+            "lastname": "Teemu",
+            "bib_number": "12",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202334",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:34:00+02:00",
+            "finish_time": "2024-05-25T12:41:34+02:00",
+            "time": "454.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930837,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Baklid",
+            "lastname": "Jorgen",
+            "bib_number": "34",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230177",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:34:00+02:00",
+            "finish_time": "2024-05-25T12:41:38+02:00",
+            "time": "458.000",
+            "time_behind": "5.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930838,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aebersold",
+            "lastname": "Fabian",
+            "bib_number": "26",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230227",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:34:00+02:00",
+            "finish_time": "2024-05-25T12:41:39+02:00",
+            "time": "459.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930839,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Verove",
+            "lastname": "Guilhem",
+            "bib_number": "20",
+            "sex_slug": "male",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202392",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:34:00+02:00",
+            "finish_time": "2024-05-25T12:41:41+02:00",
+            "time": "461.000",
+            "time_behind": "8.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930840,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Mollen",
+            "lastname": "August",
+            "bib_number": "3",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:34:00+02:00",
+            "finish_time": "2024-05-25T12:41:45+02:00",
+            "time": "465.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167488,
+        "class_id": 6093,
+        "name": {
+          "de": "W*SF:1",
+          "en": "W*SF:1",
+          "fr": "W*SF:1",
+          "it": "W*SF:1"
+        },
+        "short_name": "W*SF:1",
+        "course_length": 2200,
+        "course_climb": 10,
+        "course_control_count": 15,
+        "sort_order": 15,
+        "entries": [
+          {
+            "id": 2930841,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alexandersson",
+            "lastname": "Tove",
+            "bib_number": "103",
+            "sex_slug": "female",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:47:00+02:00",
+            "finish_time": "2024-05-25T12:55:22+02:00",
+            "time": "502.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930842,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Benjaminsen",
+            "lastname": "Andrine",
+            "bib_number": "106",
+            "sex_slug": "female",
+            "birth_year": 1995,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230180",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:47:00+02:00",
+            "finish_time": "2024-05-25T12:55:26+02:00",
+            "time": "506.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930843,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Lundberg",
+            "lastname": "Hanna",
+            "bib_number": "102",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:47:00+02:00",
+            "finish_time": "2024-05-25T12:55:31+02:00",
+            "time": "511.000",
+            "time_behind": "9.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930844,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Sonesson",
+            "lastname": "Alva",
+            "bib_number": "127",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230214",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:47:00+02:00",
+            "finish_time": "2024-05-25T12:55:58+02:00",
+            "time": "538.000",
+            "time_behind": "36.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930845,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Nurminen",
+            "lastname": "Inka",
+            "bib_number": "119",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202385",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:47:00+02:00",
+            "finish_time": "2024-05-25T12:56:13+02:00",
+            "time": "553.000",
+            "time_behind": "51.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930846,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aebi",
+            "lastname": "Marion",
+            "bib_number": "120",
+            "sex_slug": "female",
+            "birth_year": 1993,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230223",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:47:00+02:00",
+            "finish_time": "2024-05-25T12:56:23+02:00",
+            "time": "563.000",
+            "time_behind": "61.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167489,
+        "class_id": 6094,
+        "name": {
+          "de": "W*SF:2",
+          "en": "W*SF:2",
+          "fr": "W*SF:2",
+          "it": "W*SF:2"
+        },
+        "short_name": "W*SF:2",
+        "course_length": 2200,
+        "course_climb": 10,
+        "course_control_count": 15,
+        "sort_order": 16,
+        "entries": [
+          {
+            "id": 2930847,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gemperle",
+            "lastname": "Natalia",
+            "bib_number": "105",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230222",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:59:30+02:00",
+            "finish_time": "2024-05-25T13:07:57+02:00",
+            "time": "507.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930848,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Agervig Kristiansson",
+            "lastname": "Ida",
+            "bib_number": "109",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202364",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:59:30+02:00",
+            "finish_time": "2024-05-25T13:07:59+02:00",
+            "time": "509.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930849,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Tjernlund",
+            "lastname": "Josefin",
+            "bib_number": "111",
+            "sex_slug": "female",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230215",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:59:30+02:00",
+            "finish_time": "2024-05-25T13:08:00+02:00",
+            "time": "510.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930850,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Calandry",
+            "lastname": "Cecile",
+            "bib_number": "122",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202396",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:59:30+02:00",
+            "finish_time": "2024-05-25T13:08:04+02:00",
+            "time": "514.000",
+            "time_behind": "7.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930851,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Vik",
+            "lastname": "Pia Young",
+            "bib_number": "104",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230164",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:59:30+02:00",
+            "finish_time": "2024-05-25T13:08:19+02:00",
+            "time": "529.000",
+            "time_behind": "22.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930852,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Kaasiku",
+            "lastname": "Evely",
+            "bib_number": "125",
+            "sex_slug": "female",
+            "birth_year": 1993,
+            "city": "EST",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "EST",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202313",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T12:59:30+02:00",
+            "finish_time": "2024-05-25T13:08:36+02:00",
+            "time": "546.000",
+            "time_behind": "39.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1941,
+                "name": {
+                  "de": "Estonia",
+                  "en": "Estonia",
+                  "fr": "Estonia",
+                  "it": "Estonia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167490,
+        "class_id": 6095,
+        "name": {
+          "de": "W*SF:3",
+          "en": "W*SF:3",
+          "fr": "W*SF:3",
+          "it": "W*SF:3"
+        },
+        "short_name": "W*SF:3",
+        "course_length": 2200,
+        "course_climb": 10,
+        "course_control_count": 15,
+        "sort_order": 17,
+        "entries": [
+          {
+            "id": 2930853,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aebersold",
+            "lastname": "Simona",
+            "bib_number": "108",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230218",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:12:30+02:00",
+            "finish_time": "2024-05-25T13:20:50+02:00",
+            "time": "500.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930854,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Haestad Bjornstad",
+            "lastname": "Victoria",
+            "bib_number": "135",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230162",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:12:30+02:00",
+            "finish_time": "2024-05-25T13:20:54+02:00",
+            "time": "504.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930855,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Lind",
+            "lastname": "Josefine",
+            "bib_number": "121",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202362",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:12:30+02:00",
+            "finish_time": "2024-05-25T13:20:56+02:00",
+            "time": "506.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930856,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Matejkova",
+            "lastname": "Barbora",
+            "bib_number": "129",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202355",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:12:30+02:00",
+            "finish_time": "2024-05-25T13:20:59+02:00",
+            "time": "509.000",
+            "time_behind": "9.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930857,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Harju",
+            "lastname": "Venla",
+            "bib_number": "115",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202381",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:12:30+02:00",
+            "finish_time": "2024-05-25T13:21:10+02:00",
+            "time": "520.000",
+            "time_behind": "20.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930858,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Eikeland",
+            "lastname": "Ingeborg Rygg",
+            "bib_number": "101",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230185",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:12:30+02:00",
+            "finish_time": "2024-05-25T13:21:33+02:00",
+            "time": "543.000",
+            "time_behind": "43.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167491,
+        "class_id": 6096,
+        "name": {
+          "de": "M*FIN:A",
+          "en": "M*FIN:A",
+          "fr": "M*FIN:A",
+          "it": "M*FIN:A"
+        },
+        "short_name": "M*FIN:A",
+        "course_length": 2300,
+        "course_climb": 14,
+        "course_control_count": 14,
+        "sort_order": 18,
+        "entries": [
+          {
+            "id": 2930859,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hadorn",
+            "lastname": "Joey",
+            "bib_number": "4",
+            "sex_slug": "male",
+            "birth_year": 1997,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:28:00+02:00",
+            "finish_time": "2024-05-25T13:35:08+02:00",
+            "time": "428.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930860,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gustafsson",
+            "lastname": "Jonatan",
+            "bib_number": "11",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320230",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:28:00+02:00",
+            "finish_time": "2024-05-25T13:35:09+02:00",
+            "time": "429.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930861,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Heikkila",
+            "lastname": "Tuomas",
+            "bib_number": "2",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202379",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:28:00+02:00",
+            "finish_time": "2024-05-25T13:35:10+02:00",
+            "time": "430.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930862,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Regborn",
+            "lastname": "Martin",
+            "bib_number": "10",
+            "sex_slug": "male",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320232",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:28:00+02:00",
+            "finish_time": "2024-05-25T13:35:12+02:00",
+            "time": "432.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930863,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Suter",
+            "lastname": "Timo",
+            "bib_number": "1",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520239",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:28:00+02:00",
+            "finish_time": "2024-05-25T13:35:20+02:00",
+            "time": "440.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930864,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Oksanen",
+            "lastname": "Teemu",
+            "bib_number": "12",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202334",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:28:00+02:00",
+            "finish_time": "2024-05-25T13:35:24+02:00",
+            "time": "444.000",
+            "time_behind": "16.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 167492,
+        "class_id": 6097,
+        "name": {
+          "de": "W*FIN:A",
+          "en": "W*FIN:A",
+          "fr": "W*FIN:A",
+          "it": "W*FIN:A"
+        },
+        "short_name": "W*FIN:A",
+        "course_length": 2300,
+        "course_climb": 14,
+        "course_control_count": 14,
+        "sort_order": 19,
+        "entries": [
+          {
+            "id": 2930865,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alexandersson",
+            "lastname": "Tove",
+            "bib_number": "103",
+            "sex_slug": "female",
+            "birth_year": 1992,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:44:05+02:00",
+            "finish_time": "2024-05-25T13:52:01+02:00",
+            "time": "476.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930866,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aebersold",
+            "lastname": "Simona",
+            "bib_number": "108",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230218",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:44:05+02:00",
+            "finish_time": "2024-05-25T13:52:02+02:00",
+            "time": "477.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930867,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gemperle",
+            "lastname": "Natalia",
+            "bib_number": "105",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230222",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:44:05+02:00",
+            "finish_time": "2024-05-25T13:52:05+02:00",
+            "time": "480.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930868,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Haestad Bjornstad",
+            "lastname": "Victoria",
+            "bib_number": "135",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230162",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:44:05+02:00",
+            "finish_time": "2024-05-25T13:52:18+02:00",
+            "time": "493.000",
+            "time_behind": "17.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930869,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Agervig Kristiansson",
+            "lastname": "Ida",
+            "bib_number": "109",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202364",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:44:05+02:00",
+            "finish_time": "2024-05-25T13:52:21+02:00",
+            "time": "496.000",
+            "time_behind": "20.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2930870,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Benjaminsen",
+            "lastname": "Andrine",
+            "bib_number": "106",
+            "sex_slug": "female",
+            "birth_year": 1995,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230180",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2024-05-25T13:44:05+02:00",
+            "finish_time": "2024-05-25T13:52:25+02:00",
+            "time": "500.000",
+            "time_behind": "24.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 6781,
+        "name": {
+          "de": "Australia",
+          "en": "Australia",
+          "fr": "Australia",
+          "it": "Australia"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1933,
+        "name": {
+          "de": "Austria",
+          "en": "Austria",
+          "fr": "Austria",
+          "it": "Austria"
+        },
+        "is_official": false
+      },
+      {
+        "id": 14038,
+        "name": {
+          "de": "Czechia",
+          "en": "Czechia",
+          "fr": "Czechia",
+          "it": "Czechia"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1931,
+        "name": {
+          "de": "Denmark",
+          "en": "Denmark",
+          "fr": "Denmark",
+          "it": "Denmark"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1941,
+        "name": {
+          "de": "Estonia",
+          "en": "Estonia",
+          "fr": "Estonia",
+          "it": "Estonia"
+        },
+        "is_official": false
+      },
+      {
+        "id": 457,
+        "name": {
+          "de": "Finland",
+          "en": "Finland",
+          "fr": "Finland",
+          "it": "Finland"
+        },
+        "is_official": true
+      },
+      {
+        "id": 1587,
+        "name": {
+          "de": "France",
+          "en": "France",
+          "fr": "France",
+          "it": "France"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1937,
+        "name": {
+          "de": "Great Britain",
+          "en": "Great Britain",
+          "fr": "Great Britain",
+          "it": "Great Britain"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1938,
+        "name": {
+          "de": "Hungary",
+          "en": "Hungary",
+          "fr": "Hungary",
+          "it": "Hungary"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1940,
+        "name": {
+          "de": "Italy",
+          "en": "Italy",
+          "fr": "Italy",
+          "it": "Italy"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1942,
+        "name": {
+          "de": "Latvia",
+          "en": "Latvia",
+          "fr": "Latvia",
+          "it": "Latvia"
+        },
+        "is_official": false
+      },
+      {
+        "id": 9440,
+        "name": {
+          "de": "New Zealand",
+          "en": "New Zealand",
+          "fr": "New Zealand",
+          "it": "New Zealand"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1954,
+        "name": {
+          "de": "Norway",
+          "en": "Norway",
+          "fr": "Norway",
+          "it": "Norway"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1944,
+        "name": {
+          "de": "Poland",
+          "en": "Poland",
+          "fr": "Poland",
+          "it": "Poland"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1934,
+        "name": {
+          "de": "Spain",
+          "en": "Spain",
+          "fr": "Spain",
+          "it": "Spain"
+        },
+        "is_official": false
+      },
+      {
+        "id": 2182,
+        "name": {
+          "de": "Sweden",
+          "en": "Sweden",
+          "fr": "Sweden",
+          "it": "Sweden"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1943,
+        "name": {
+          "de": "Switzerland",
+          "en": "Switzerland",
+          "fr": "Switzerland",
+          "it": "Switzerland"
+        },
+        "is_official": false
+      }
+    ]
+  }
+}

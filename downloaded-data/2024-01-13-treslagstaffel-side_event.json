@@ -1,0 +1,755 @@
+{
+  "data": {
+    "id": "01a26fc2-7f67-739d-9ee6-4ab857545380",
+    "fixture": {
+      "id": "01a26f9d-5d0f-7262-9b2a-146cd3ad118b",
+      "legacy_unique_id": 12262,
+      "name": {
+        "de": "Treslagstaffel"
+      },
+      "start_date": "2024-01-13",
+      "classification_slug": "regional",
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 1216,
+          "name": {
+            "de": "OLG Cordoba Junior Team",
+            "en": "OLG Cordoba Junior Team",
+            "fr": "OLG Cordoba Junior Team",
+            "it": "OLG Cordoba Junior Team"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 7202,
+    "type": "side_event",
+    "name": {
+      "de": "Kids Gesamt"
+    },
+    "description": {
+      "de": "Rangliste als <a href=\"https://archiv.o-l.ch/2024/KINDERTRESLAG24_Results-RELAY_DETAILED.pdf\">PDF</a>"
+    },
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": false,
+    "result_list_status_slug": "complete",
+    "software_slug": "orware",
+    "version": 3,
+    "zero_time": null,
+    "generated_at": "2024-01-13",
+    "result_list_classes": [
+      {
+        "id": 165316,
+        "class_id": 692,
+        "name": {
+          "de": "KIDS",
+          "en": "KIDS",
+          "fr": "KIDS",
+          "it": "KIDS"
+        },
+        "short_name": "KIDS",
+        "course_length": null,
+        "course_climb": null,
+        "course_control_count": null,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 153552,
+            "type": "team",
+            "name": {
+              "de": "Olk Wiggertal/Olg Suhr / OLK Wiggertal/ Olg Suhr"
+            },
+            "bib_number": "102",
+            "clubs": [
+              {
+                "id": 277,
+                "name": {
+                  "de": "OLK Wiggertal / OLG Suhr"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  108,
+                  76
+                ]
+              }
+            ],
+            "time": "1942.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 2892632,
+                "type": "member",
+                "competitor_id": 14604,
+                "firstname": "Henry",
+                "lastname": "Wymann",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2011,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "572.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "1942.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 277,
+                    "name": {
+                      "de": "OLK Wiggertal / OLG Suhr"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": [
+                      108,
+                      76
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 2892633,
+                "type": "member",
+                "competitor_id": 11538,
+                "firstname": "Anouk",
+                "lastname": "Bertschi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "782.000",
+                "time_behind": "10.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "1942.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 277,
+                    "name": {
+                      "de": "OLK Wiggertal / OLG Suhr"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": [
+                      108,
+                      76
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 2892634,
+                "type": "member",
+                "competitor_id": 12754,
+                "firstname": "Samuel",
+                "lastname": "Bieri",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2011,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "588.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "1942.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 277,
+                    "name": {
+                      "de": "OLK Wiggertal / OLG Suhr"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": [
+                      108,
+                      76
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 153553,
+            "type": "team",
+            "name": {
+              "de": "thurgorienta / thurgorienta"
+            },
+            "bib_number": "101",
+            "clubs": [
+              {
+                "id": 45,
+                "name": {
+                  "de": "thurgorienta",
+                  "en": "thurgorienta",
+                  "fr": "thurgorienta",
+                  "it": "thurgorienta"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "2080.000",
+            "time_behind": "138.000",
+            "time_adjustment": null,
+            "position": 2,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 2892635,
+                "type": "member",
+                "competitor_id": 10875,
+                "firstname": "Muriel",
+                "lastname": "Gysin",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "578.000",
+                "time_behind": "6.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "2080.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 45,
+                    "name": {
+                      "de": "thurgorienta",
+                      "en": "thurgorienta",
+                      "fr": "thurgorienta",
+                      "it": "thurgorienta"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 2892636,
+                "type": "member",
+                "competitor_id": 11060,
+                "firstname": "Niculina",
+                "lastname": "Reubi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "772.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "2080.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 45,
+                    "name": {
+                      "de": "thurgorienta",
+                      "en": "thurgorienta",
+                      "fr": "thurgorienta",
+                      "it": "thurgorienta"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 2892637,
+                "type": "member",
+                "competitor_id": 12232,
+                "firstname": "Madlaina",
+                "lastname": "Winteler",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "730.000",
+                "time_behind": "142.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "2080.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 45,
+                    "name": {
+                      "de": "thurgorienta",
+                      "en": "thurgorienta",
+                      "fr": "thurgorienta",
+                      "it": "thurgorienta"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 153554,
+            "type": "team",
+            "name": {
+              "de": "OLC Kapreolo / OLC Kapreolo"
+            },
+            "bib_number": "103",
+            "clubs": [
+              {
+                "id": 33,
+                "name": {
+                  "de": "OLC Kapreolo",
+                  "en": "OLC Kapreolo",
+                  "fr": "OLC Kapreolo",
+                  "it": "OLC Kapreolo"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "2145.000",
+            "time_behind": "203.000",
+            "time_adjustment": null,
+            "position": 3,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 2892638,
+                "type": "member",
+                "competitor_id": 11816,
+                "firstname": "Coralie",
+                "lastname": "Rütti",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "716.000",
+                "time_behind": "144.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "2145.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33,
+                    "name": {
+                      "de": "OLC Kapreolo",
+                      "en": "OLC Kapreolo",
+                      "fr": "OLC Kapreolo",
+                      "it": "OLC Kapreolo"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 2892639,
+                "type": "member",
+                "competitor_id": 11814,
+                "firstname": "Valerie",
+                "lastname": "Rütti",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "806.000",
+                "time_behind": "34.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "2145.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33,
+                    "name": {
+                      "de": "OLC Kapreolo",
+                      "en": "OLC Kapreolo",
+                      "fr": "OLC Kapreolo",
+                      "it": "OLC Kapreolo"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 2892640,
+                "type": "member",
+                "competitor_id": 11815,
+                "firstname": "Natalie",
+                "lastname": "Rütti",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2011,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "623.000",
+                "time_behind": "35.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "2145.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33,
+                    "name": {
+                      "de": "OLC Kapreolo",
+                      "en": "OLC Kapreolo",
+                      "fr": "OLC Kapreolo",
+                      "it": "OLC Kapreolo"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 153555,
+            "type": "team",
+            "name": {
+              "de": "Team Telli / OLG Suhr"
+            },
+            "bib_number": "104",
+            "clubs": [
+              {
+                "id": 30729,
+                "name": {
+                  "de": "Team Telli / OLG Suhr",
+                  "en": "Team Telli / OLG Suhr",
+                  "fr": "Team Telli / OLG Suhr",
+                  "it": "Team Telli / OLG Suhr"
+                },
+                "is_official": false,
+                "individual_club_ids": [
+                  30728,
+                  76
+                ]
+              }
+            ],
+            "time": "2208.000",
+            "time_behind": "266.000",
+            "time_adjustment": null,
+            "position": 4,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 2892641,
+                "type": "member",
+                "competitor_id": 13097,
+                "firstname": "Nino",
+                "lastname": "Baur",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2010,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "639.000",
+                "time_behind": "67.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "2208.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 30729,
+                    "name": {
+                      "de": "Team Telli / OLG Suhr",
+                      "en": "Team Telli / OLG Suhr",
+                      "fr": "Team Telli / OLG Suhr",
+                      "it": "Team Telli / OLG Suhr"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": [
+                      30728,
+                      76
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 2892642,
+                "type": "member",
+                "competitor_id": 14136,
+                "firstname": "Anik",
+                "lastname": "Baur",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2013,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "881.000",
+                "time_behind": "109.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "2208.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 30729,
+                    "name": {
+                      "de": "Team Telli / OLG Suhr",
+                      "en": "Team Telli / OLG Suhr",
+                      "fr": "Team Telli / OLG Suhr",
+                      "it": "Team Telli / OLG Suhr"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": [
+                      30728,
+                      76
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 2892643,
+                "type": "member",
+                "competitor_id": 13872,
+                "firstname": "Elia",
+                "lastname": "Häusermann",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2011,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "688.000",
+                "time_behind": "100.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "2208.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 30729,
+                    "name": {
+                      "de": "Team Telli / OLG Suhr",
+                      "en": "Team Telli / OLG Suhr",
+                      "fr": "Team Telli / OLG Suhr",
+                      "it": "Team Telli / OLG Suhr"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": [
+                      30728,
+                      76
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 33,
+        "name": {
+          "de": "OLC Kapreolo",
+          "en": "OLC Kapreolo",
+          "fr": "OLC Kapreolo",
+          "it": "OLC Kapreolo"
+        },
+        "is_official": true
+      },
+      {
+        "id": 76,
+        "name": {
+          "de": "OLG Suhr",
+          "en": "OLG Suhr",
+          "fr": "OLG Suhr",
+          "it": "OLG Suhr"
+        },
+        "is_official": true
+      },
+      {
+        "id": 108,
+        "name": {
+          "de": "OLK Wiggertal",
+          "en": "OLK Wiggertal",
+          "fr": "OLK Wiggertal",
+          "it": "OLK Wiggertal"
+        },
+        "is_official": true
+      },
+      {
+        "id": 30728,
+        "name": {
+          "de": "Team Telli",
+          "en": "Team Telli",
+          "fr": "Team Telli",
+          "it": "Team Telli"
+        },
+        "is_official": false
+      },
+      {
+        "id": 45,
+        "name": {
+          "de": "thurgorienta",
+          "en": "thurgorienta",
+          "fr": "thurgorienta",
+          "it": "thurgorienta"
+        },
+        "is_official": true
+      }
+    ]
+  }
+}

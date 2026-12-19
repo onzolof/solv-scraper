@@ -1,0 +1,166 @@
+{
+  "data": {
+    "id": "01a26fc4-075e-7bdb-b2ba-3169a5230b9e",
+    "fixture": {
+      "id": "01a26f9d-6999-7fe3-9c6a-e51c8b84b2ab",
+      "legacy_unique_id": 12736,
+      "name": {
+        "de": "Argus Nacht Staffel"
+      },
+      "start_date": "2025-02-22",
+      "classification_slug": "regional",
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 4,
+          "name": {
+            "de": "OLK Argus",
+            "en": "OLK Argus",
+            "fr": "OLK Argus",
+            "it": "OLK Argus"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 7657,
+    "type": "side_event",
+    "name": {
+      "de": "Einzel"
+    },
+    "description": {},
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": true,
+    "result_list_status_slug": "complete",
+    "software_slug": "orware",
+    "version": 2,
+    "zero_time": "18:00:00",
+    "generated_at": "2025-02-22",
+    "result_list_classes": [
+      {
+        "id": 170074,
+        "class_id": 44,
+        "name": {
+          "de": "Offen kurz"
+        },
+        "short_name": "OK",
+        "course_length": 0,
+        "course_climb": 0,
+        "course_control_count": 11,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 2975238,
+            "type": "individual",
+            "competitor_id": 4062,
+            "firstname": "Matthias",
+            "lastname": "Marty",
+            "bib_number": null,
+            "sex_slug": "male",
+            "birth_year": 1951,
+            "city": "Rothenthurm",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8303501",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-02-22T18:54:27+01:00",
+            "finish_time": "2025-02-22T20:29:13+01:00",
+            "time": "5686.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 26,
+                "name": {
+                  "de": "OLG Goldau",
+                  "en": "OLG Goldau",
+                  "fr": "OLG Goldau",
+                  "it": "OLG Goldau"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 2975239,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hans Joerg",
+            "lastname": "Schifferle",
+            "bib_number": null,
+            "sex_slug": "male",
+            "birth_year": 1949,
+            "city": "Baar",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": null,
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8494989",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2025-02-22T18:50:13+01:00",
+            "finish_time": "2025-02-22T20:29:33+01:00",
+            "time": "5960.000",
+            "time_behind": "274.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 67,
+                "name": {
+                  "de": "OLV Zug",
+                  "en": "OLV Zug",
+                  "fr": "OLV Zug",
+                  "it": "OLV Zug"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 26,
+        "name": {
+          "de": "OLG Goldau",
+          "en": "OLG Goldau",
+          "fr": "OLG Goldau",
+          "it": "OLG Goldau"
+        },
+        "is_official": true
+      },
+      {
+        "id": 67,
+        "name": {
+          "de": "OLV Zug",
+          "en": "OLV Zug",
+          "fr": "OLV Zug",
+          "it": "OLV Zug"
+        },
+        "is_official": true
+      }
+    ]
+  }
+}

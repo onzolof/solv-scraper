@@ -1,0 +1,3863 @@
+{
+  "data": {
+    "id": "01a26fc5-1fe4-7ee5-8cd0-a147476a8d25",
+    "fixture": {
+      "id": "01a26f9d-6b03-7dd7-be25-5d25bd2498e8",
+      "legacy_unique_id": 12799,
+      "name": {
+        "de": "Harzer-Staffel"
+      },
+      "start_date": "2025-09-20",
+      "classification_slug": "regional",
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 44,
+          "name": {
+            "de": "OLC Omström Sense",
+            "en": "OLC Omström Sense",
+            "fr": "OLC Omström Sense",
+            "it": "OLC Omström Sense"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 7948,
+    "type": "default",
+    "name": {
+      "de": "Gesamt"
+    },
+    "description": {
+      "de": "Rangliste als <a href=\"https://archiv.o-l.ch/2025/Harzerstaffel_Rangliste.pdf\">PDF</a> und <a href=\"https://archiv.o-l.ch/2025/Harzerstaffel_Clubwertung.pdf\">Clubwertung</a>"
+    },
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": false,
+    "result_list_status_slug": "complete",
+    "software_slug": "orware",
+    "version": 1,
+    "zero_time": "13:15:00",
+    "generated_at": "2025-09-20",
+    "result_list_classes": [
+      {
+        "id": 173301,
+        "class_id": 499,
+        "name": {
+          "de": "HS",
+          "en": "HS",
+          "fr": "HS",
+          "it": "HS"
+        },
+        "short_name": "HS",
+        "course_length": null,
+        "course_climb": null,
+        "course_control_count": null,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 167828,
+            "type": "team",
+            "name": {
+              "de": "CA Rosé Margherita"
+            },
+            "bib_number": "112",
+            "clubs": [
+              {
+                "id": 32516,
+                "name": {
+                  "de": "CA Rosé Margherita",
+                  "en": "CA Rosé Margherita",
+                  "fr": "CA Rosé Margherita",
+                  "it": "CA Rosé Margherita"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "6990.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034111,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Sebastiano",
+                "lastname": "Kesslero",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2003,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2208.000",
+                "time_behind": "289.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "6990.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32516,
+                    "name": {
+                      "de": "CA Rosé Margherita",
+                      "en": "CA Rosé Margherita",
+                      "fr": "CA Rosé Margherita",
+                      "it": "CA Rosé Margherita"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034112,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Anouki",
+                "lastname": "de La Fortezza",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2003,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1797.000",
+                "time_behind": "252.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "6990.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32516,
+                    "name": {
+                      "de": "CA Rosé Margherita",
+                      "en": "CA Rosé Margherita",
+                      "fr": "CA Rosé Margherita",
+                      "it": "CA Rosé Margherita"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034113,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Mattia",
+                "lastname": "Blaiso",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1998,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2985.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "6990.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32516,
+                    "name": {
+                      "de": "CA Rosé Margherita",
+                      "en": "CA Rosé Margherita",
+                      "fr": "CA Rosé Margherita",
+                      "it": "CA Rosé Margherita"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167829,
+            "type": "team",
+            "name": {
+              "de": "CA Rosé 4 fromages"
+            },
+            "bib_number": "113",
+            "clubs": [
+              {
+                "id": 32517,
+                "name": {
+                  "de": "CA Rosé 4 fromages",
+                  "en": "CA Rosé 4 fromages",
+                  "fr": "CA Rosé 4 fromages",
+                  "it": "CA Rosé 4 fromages"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "7296.000",
+            "time_behind": "306.000",
+            "time_adjustment": null,
+            "position": 2,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034114,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Tommaso",
+                "lastname": "Bührero",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1968,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2479.000",
+                "time_behind": "560.000",
+                "time_adjustment": null,
+                "position": 6,
+                "overall_time": "7296.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32517,
+                    "name": {
+                      "de": "CA Rosé 4 fromages",
+                      "en": "CA Rosé 4 fromages",
+                      "fr": "CA Rosé 4 fromages",
+                      "it": "CA Rosé 4 fromages"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034115,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Maria-Lucia",
+                "lastname": "Romanenzio",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1973,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1801.000",
+                "time_behind": "256.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "7296.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32517,
+                    "name": {
+                      "de": "CA Rosé 4 fromages",
+                      "en": "CA Rosé 4 fromages",
+                      "fr": "CA Rosé 4 fromages",
+                      "it": "CA Rosé 4 fromages"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034116,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Terenzio",
+                "lastname": "Risso",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1993,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3016.000",
+                "time_behind": "31.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "7296.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32517,
+                    "name": {
+                      "de": "CA Rosé 4 fromages",
+                      "en": "CA Rosé 4 fromages",
+                      "fr": "CA Rosé 4 fromages",
+                      "it": "CA Rosé 4 fromages"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167830,
+            "type": "team",
+            "name": {
+              "de": "OLG Bern - BantigerBär"
+            },
+            "bib_number": "117",
+            "clubs": [
+              {
+                "id": 32518,
+                "name": {
+                  "de": "OLG Bern - BantigerBär",
+                  "en": "OLG Bern - BantigerBär",
+                  "fr": "OLG Bern - BantigerBär",
+                  "it": "OLG Bern - BantigerBär"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "7305.000",
+            "time_behind": "315.000",
+            "time_adjustment": null,
+            "position": 3,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034117,
+                "type": "member",
+                "competitor_id": 10797,
+                "firstname": "Lukas",
+                "lastname": "Matthäus",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2008,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2174.000",
+                "time_behind": "255.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "7305.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32518,
+                    "name": {
+                      "de": "OLG Bern - BantigerBär",
+                      "en": "OLG Bern - BantigerBär",
+                      "fr": "OLG Bern - BantigerBär",
+                      "it": "OLG Bern - BantigerBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034118,
+                "type": "member",
+                "competitor_id": 10045,
+                "firstname": "Anja",
+                "lastname": "Probst",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2000,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1545.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "7305.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32518,
+                    "name": {
+                      "de": "OLG Bern - BantigerBär",
+                      "en": "OLG Bern - BantigerBär",
+                      "fr": "OLG Bern - BantigerBär",
+                      "it": "OLG Bern - BantigerBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034119,
+                "type": "member",
+                "competitor_id": 13759,
+                "firstname": "Simon",
+                "lastname": "Wenger",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1994,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3586.000",
+                "time_behind": "601.000",
+                "time_adjustment": null,
+                "position": 7,
+                "overall_time": "7305.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32518,
+                    "name": {
+                      "de": "OLG Bern - BantigerBär",
+                      "en": "OLG Bern - BantigerBär",
+                      "fr": "OLG Bern - BantigerBär",
+                      "it": "OLG Bern - BantigerBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167831,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense iis"
+            },
+            "bib_number": "101",
+            "clubs": [
+              {
+                "id": 32519,
+                "name": {
+                  "de": "OLC Omström Sense iis",
+                  "en": "OLC Omström Sense iis",
+                  "fr": "OLC Omström Sense iis",
+                  "it": "OLC Omström Sense iis"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "7878.000",
+            "time_behind": "888.000",
+            "time_adjustment": null,
+            "position": 4,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034120,
+                "type": "member",
+                "competitor_id": 11493,
+                "firstname": "Jonas",
+                "lastname": "Vogel",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2006,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1919.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "7878.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32519,
+                    "name": {
+                      "de": "OLC Omström Sense iis",
+                      "en": "OLC Omström Sense iis",
+                      "fr": "OLC Omström Sense iis",
+                      "it": "OLC Omström Sense iis"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034121,
+                "type": "member",
+                "competitor_id": 10504,
+                "firstname": "Joseph",
+                "lastname": "Brügger",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1962,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2609.000",
+                "time_behind": "1064.000",
+                "time_adjustment": null,
+                "position": 12,
+                "overall_time": "7878.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32519,
+                    "name": {
+                      "de": "OLC Omström Sense iis",
+                      "en": "OLC Omström Sense iis",
+                      "fr": "OLC Omström Sense iis",
+                      "it": "OLC Omström Sense iis"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034122,
+                "type": "member",
+                "competitor_id": 12654,
+                "firstname": "Elias",
+                "lastname": "Schafer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2004,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3350.000",
+                "time_behind": "365.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "7878.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32519,
+                    "name": {
+                      "de": "OLC Omström Sense iis",
+                      "en": "OLC Omström Sense iis",
+                      "fr": "OLC Omström Sense iis",
+                      "it": "OLC Omström Sense iis"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167832,
+            "type": "team",
+            "name": {
+              "de": "OLG Bern - UlmizbergBär"
+            },
+            "bib_number": "118",
+            "clubs": [
+              {
+                "id": 32520,
+                "name": {
+                  "de": "OLG Bern - UlmizbergBär",
+                  "en": "OLG Bern - UlmizbergBär",
+                  "fr": "OLG Bern - UlmizbergBär",
+                  "it": "OLG Bern - UlmizbergBär"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "7973.000",
+            "time_behind": "983.000",
+            "time_adjustment": null,
+            "position": 5,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034123,
+                "type": "member",
+                "competitor_id": 11036,
+                "firstname": "Gaudenz",
+                "lastname": "Steinlin",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1975,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2225.000",
+                "time_behind": "306.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "7973.000",
+                "overall_position": 5,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32520,
+                    "name": {
+                      "de": "OLG Bern - UlmizbergBär",
+                      "en": "OLG Bern - UlmizbergBär",
+                      "fr": "OLG Bern - UlmizbergBär",
+                      "it": "OLG Bern - UlmizbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034124,
+                "type": "member",
+                "competitor_id": 11823,
+                "firstname": "Nina",
+                "lastname": "Probst",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2002,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1711.000",
+                "time_behind": "166.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "7973.000",
+                "overall_position": 5,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32520,
+                    "name": {
+                      "de": "OLG Bern - UlmizbergBär",
+                      "en": "OLG Bern - UlmizbergBär",
+                      "fr": "OLG Bern - UlmizbergBär",
+                      "it": "OLG Bern - UlmizbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034125,
+                "type": "member",
+                "competitor_id": 10677,
+                "firstname": "Thomas",
+                "lastname": "Koenig",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1967,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4037.000",
+                "time_behind": "1052.000",
+                "time_adjustment": null,
+                "position": 11,
+                "overall_time": "7973.000",
+                "overall_position": 5,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32520,
+                    "name": {
+                      "de": "OLG Bern - UlmizbergBär",
+                      "en": "OLG Bern - UlmizbergBär",
+                      "fr": "OLG Bern - UlmizbergBär",
+                      "it": "OLG Bern - UlmizbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167833,
+            "type": "team",
+            "name": {
+              "de": "ANCO 1"
+            },
+            "bib_number": "123",
+            "clubs": [
+              {
+                "id": 8157,
+                "name": {
+                  "de": "ANCO 1",
+                  "en": "ANCO 1",
+                  "fr": "ANCO 1",
+                  "it": "ANCO 1"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "8178.000",
+            "time_behind": "1188.000",
+            "time_adjustment": null,
+            "position": 6,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034126,
+                "type": "member",
+                "competitor_id": 15086,
+                "firstname": "David",
+                "lastname": "Hamel",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1975,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2546.000",
+                "time_behind": "627.000",
+                "time_adjustment": null,
+                "position": 9,
+                "overall_time": "8178.000",
+                "overall_position": 6,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 8157,
+                    "name": {
+                      "de": "ANCO 1",
+                      "en": "ANCO 1",
+                      "fr": "ANCO 1",
+                      "it": "ANCO 1"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034127,
+                "type": "member",
+                "competitor_id": 13691,
+                "firstname": "Romain",
+                "lastname": "Hediger",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2009,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2018.000",
+                "time_behind": "473.000",
+                "time_adjustment": null,
+                "position": 5,
+                "overall_time": "8178.000",
+                "overall_position": 6,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 8157,
+                    "name": {
+                      "de": "ANCO 1",
+                      "en": "ANCO 1",
+                      "fr": "ANCO 1",
+                      "it": "ANCO 1"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034128,
+                "type": "member",
+                "competitor_id": 9763,
+                "firstname": "James",
+                "lastname": "Hottinger",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2007,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3614.000",
+                "time_behind": "629.000",
+                "time_adjustment": null,
+                "position": 8,
+                "overall_time": "8178.000",
+                "overall_position": 6,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 8157,
+                    "name": {
+                      "de": "ANCO 1",
+                      "en": "ANCO 1",
+                      "fr": "ANCO 1",
+                      "it": "ANCO 1"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167834,
+            "type": "team",
+            "name": {
+              "de": "OLG Herzogenbuchsee"
+            },
+            "bib_number": "122",
+            "clubs": [
+              {
+                "id": 27,
+                "name": {
+                  "de": "OLG Herzogenbuchsee",
+                  "en": "OLG Herzogenbuchsee",
+                  "fr": "OLG Herzogenbuchsee",
+                  "it": "OLG Herzogenbuchsee"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "8339.000",
+            "time_behind": "1349.000",
+            "time_adjustment": null,
+            "position": 7,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034129,
+                "type": "member",
+                "competitor_id": 15720,
+                "firstname": "Joël",
+                "lastname": "Morgenthaler",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1994,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2586.000",
+                "time_behind": "667.000",
+                "time_adjustment": null,
+                "position": 11,
+                "overall_time": "8339.000",
+                "overall_position": 7,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 27,
+                    "name": {
+                      "de": "OLG Herzogenbuchsee",
+                      "en": "OLG Herzogenbuchsee",
+                      "fr": "OLG Herzogenbuchsee",
+                      "it": "OLG Herzogenbuchsee"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034130,
+                "type": "member",
+                "competitor_id": 7445,
+                "firstname": "Fritz",
+                "lastname": "Aebi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1957,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2286.000",
+                "time_behind": "741.000",
+                "time_adjustment": null,
+                "position": 6,
+                "overall_time": "8339.000",
+                "overall_position": 7,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 27,
+                    "name": {
+                      "de": "OLG Herzogenbuchsee",
+                      "en": "OLG Herzogenbuchsee",
+                      "fr": "OLG Herzogenbuchsee",
+                      "it": "OLG Herzogenbuchsee"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034131,
+                "type": "member",
+                "competitor_id": 15143,
+                "firstname": "Ivar",
+                "lastname": "Lundanes",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1991,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3467.000",
+                "time_behind": "482.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "8339.000",
+                "overall_position": 7,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 27,
+                    "name": {
+                      "de": "OLG Herzogenbuchsee",
+                      "en": "OLG Herzogenbuchsee",
+                      "fr": "OLG Herzogenbuchsee",
+                      "it": "OLG Herzogenbuchsee"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167835,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense zwüü"
+            },
+            "bib_number": "102",
+            "clubs": [
+              {
+                "id": 32521,
+                "name": {
+                  "de": "OLC Omström Sense zwüü",
+                  "en": "OLC Omström Sense zwüü",
+                  "fr": "OLC Omström Sense zwüü",
+                  "it": "OLC Omström Sense zwüü"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "8458.000",
+            "time_behind": "1468.000",
+            "time_adjustment": null,
+            "position": 8,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034132,
+                "type": "member",
+                "competitor_id": 14536,
+                "firstname": "Carl",
+                "lastname": "Habermayr",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2008,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2297.000",
+                "time_behind": "378.000",
+                "time_adjustment": null,
+                "position": 5,
+                "overall_time": "8458.000",
+                "overall_position": 8,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32521,
+                    "name": {
+                      "de": "OLC Omström Sense zwüü",
+                      "en": "OLC Omström Sense zwüü",
+                      "fr": "OLC Omström Sense zwüü",
+                      "it": "OLC Omström Sense zwüü"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034133,
+                "type": "member",
+                "competitor_id": 14738,
+                "firstname": "Julien",
+                "lastname": "Rohrer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2013,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2686.000",
+                "time_behind": "1141.000",
+                "time_adjustment": null,
+                "position": 13,
+                "overall_time": "8458.000",
+                "overall_position": 8,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32521,
+                    "name": {
+                      "de": "OLC Omström Sense zwüü",
+                      "en": "OLC Omström Sense zwüü",
+                      "fr": "OLC Omström Sense zwüü",
+                      "it": "OLC Omström Sense zwüü"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034134,
+                "type": "member",
+                "competitor_id": 13807,
+                "firstname": "Elia",
+                "lastname": "Schnyder",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2005,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3475.000",
+                "time_behind": "490.000",
+                "time_adjustment": null,
+                "position": 5,
+                "overall_time": "8458.000",
+                "overall_position": 8,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32521,
+                    "name": {
+                      "de": "OLC Omström Sense zwüü",
+                      "en": "OLC Omström Sense zwüü",
+                      "fr": "OLC Omström Sense zwüü",
+                      "it": "OLC Omström Sense zwüü"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167836,
+            "type": "team",
+            "name": {
+              "de": "ANCO 2"
+            },
+            "bib_number": "124",
+            "clubs": [
+              {
+                "id": 7365,
+                "name": {
+                  "de": "ANCO 2",
+                  "en": "ANCO 2",
+                  "fr": "ANCO 2",
+                  "it": "ANCO 2"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "8468.000",
+            "time_behind": "1478.000",
+            "time_adjustment": null,
+            "position": 9,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034135,
+                "type": "member",
+                "competitor_id": 12005,
+                "firstname": "Justine",
+                "lastname": "Hamel",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2005,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2527.000",
+                "time_behind": "608.000",
+                "time_adjustment": null,
+                "position": 8,
+                "overall_time": "8468.000",
+                "overall_position": 9,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 7365,
+                    "name": {
+                      "de": "ANCO 2",
+                      "en": "ANCO 2",
+                      "fr": "ANCO 2",
+                      "it": "ANCO 2"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034136,
+                "type": "member",
+                "competitor_id": 13024,
+                "firstname": "Aurélien",
+                "lastname": "Senn",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2008,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2452.000",
+                "time_behind": "907.000",
+                "time_adjustment": null,
+                "position": 10,
+                "overall_time": "8468.000",
+                "overall_position": 9,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 7365,
+                    "name": {
+                      "de": "ANCO 2",
+                      "en": "ANCO 2",
+                      "fr": "ANCO 2",
+                      "it": "ANCO 2"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034137,
+                "type": "member",
+                "competitor_id": 13999,
+                "firstname": "Jules",
+                "lastname": "Hamel",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2008,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3489.000",
+                "time_behind": "504.000",
+                "time_adjustment": null,
+                "position": 6,
+                "overall_time": "8468.000",
+                "overall_position": 9,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 7365,
+                    "name": {
+                      "de": "ANCO 2",
+                      "en": "ANCO 2",
+                      "fr": "ANCO 2",
+                      "it": "ANCO 2"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167837,
+            "type": "team",
+            "name": {
+              "de": "White Tigers"
+            },
+            "bib_number": "110",
+            "clubs": [
+              {
+                "id": 1359,
+                "name": {
+                  "de": "White Tigers",
+                  "en": "White Tigers",
+                  "fr": "White Tigers",
+                  "it": "White Tigers"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "8830.000",
+            "time_behind": "1840.000",
+            "time_adjustment": null,
+            "position": 10,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034138,
+                "type": "member",
+                "competitor_id": 11840,
+                "firstname": "Aline",
+                "lastname": "Schmuki",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2005,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2548.000",
+                "time_behind": "629.000",
+                "time_adjustment": null,
+                "position": 10,
+                "overall_time": "8830.000",
+                "overall_position": 10,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 1359,
+                    "name": {
+                      "de": "White Tigers",
+                      "en": "White Tigers",
+                      "fr": "White Tigers",
+                      "it": "White Tigers"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034139,
+                "type": "member",
+                "competitor_id": 8510,
+                "firstname": "Fabienne",
+                "lastname": "Steinauer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1997,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2451.000",
+                "time_behind": "906.000",
+                "time_adjustment": null,
+                "position": 9,
+                "overall_time": "8830.000",
+                "overall_position": 10,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 1359,
+                    "name": {
+                      "de": "White Tigers",
+                      "en": "White Tigers",
+                      "fr": "White Tigers",
+                      "it": "White Tigers"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034140,
+                "type": "member",
+                "competitor_id": 9762,
+                "firstname": "Marius",
+                "lastname": "Peter",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2004,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3831.000",
+                "time_behind": "846.000",
+                "time_adjustment": null,
+                "position": 9,
+                "overall_time": "8830.000",
+                "overall_position": 10,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 1359,
+                    "name": {
+                      "de": "White Tigers",
+                      "en": "White Tigers",
+                      "fr": "White Tigers",
+                      "it": "White Tigers"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167838,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense drüü"
+            },
+            "bib_number": "103",
+            "clubs": [
+              {
+                "id": 32522,
+                "name": {
+                  "de": "OLC Omström Sense drüü",
+                  "en": "OLC Omström Sense drüü",
+                  "fr": "OLC Omström Sense drüü",
+                  "it": "OLC Omström Sense drüü"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "9449.000",
+            "time_behind": "2459.000",
+            "time_adjustment": null,
+            "position": 11,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034141,
+                "type": "member",
+                "competitor_id": 7434,
+                "firstname": "Regula",
+                "lastname": "Hulliger",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1979,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3094.000",
+                "time_behind": "1175.000",
+                "time_adjustment": null,
+                "position": 12,
+                "overall_time": "9449.000",
+                "overall_position": 11,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32522,
+                    "name": {
+                      "de": "OLC Omström Sense drüü",
+                      "en": "OLC Omström Sense drüü",
+                      "fr": "OLC Omström Sense drüü",
+                      "it": "OLC Omström Sense drüü"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034142,
+                "type": "member",
+                "competitor_id": 15398,
+                "firstname": "Nathalie",
+                "lastname": "Julmy",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1990,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2519.000",
+                "time_behind": "974.000",
+                "time_adjustment": null,
+                "position": 11,
+                "overall_time": "9449.000",
+                "overall_position": 11,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32522,
+                    "name": {
+                      "de": "OLC Omström Sense drüü",
+                      "en": "OLC Omström Sense drüü",
+                      "fr": "OLC Omström Sense drüü",
+                      "it": "OLC Omström Sense drüü"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034143,
+                "type": "member",
+                "competitor_id": 10943,
+                "firstname": "David",
+                "lastname": "Bürge",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1989,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3836.000",
+                "time_behind": "851.000",
+                "time_adjustment": null,
+                "position": 10,
+                "overall_time": "9449.000",
+                "overall_position": 11,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32522,
+                    "name": {
+                      "de": "OLC Omström Sense drüü",
+                      "en": "OLC Omström Sense drüü",
+                      "fr": "OLC Omström Sense drüü",
+                      "it": "OLC Omström Sense drüü"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167839,
+            "type": "team",
+            "name": {
+              "de": "OLG Bern - FrienisbergBär"
+            },
+            "bib_number": "120",
+            "clubs": [
+              {
+                "id": 32523,
+                "name": {
+                  "de": "OLG Bern - FrienisbergBär",
+                  "en": "OLG Bern - FrienisbergBär",
+                  "fr": "OLG Bern - FrienisbergBär",
+                  "it": "OLG Bern - FrienisbergBär"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "9737.000",
+            "time_behind": "2747.000",
+            "time_adjustment": null,
+            "position": 12,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034144,
+                "type": "member",
+                "competitor_id": 7308,
+                "firstname": "Michael",
+                "lastname": "Steinauer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1964,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3328.000",
+                "time_behind": "1409.000",
+                "time_adjustment": null,
+                "position": 18,
+                "overall_time": "9737.000",
+                "overall_position": 12,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32523,
+                    "name": {
+                      "de": "OLG Bern - FrienisbergBär",
+                      "en": "OLG Bern - FrienisbergBär",
+                      "fr": "OLG Bern - FrienisbergBär",
+                      "it": "OLG Bern - FrienisbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034145,
+                "type": "member",
+                "competitor_id": 13003,
+                "firstname": "Johana",
+                "lastname": "Hanzlikova",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2011,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2286.000",
+                "time_behind": "741.000",
+                "time_adjustment": null,
+                "position": 6,
+                "overall_time": "9737.000",
+                "overall_position": 12,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32523,
+                    "name": {
+                      "de": "OLG Bern - FrienisbergBär",
+                      "en": "OLG Bern - FrienisbergBär",
+                      "fr": "OLG Bern - FrienisbergBär",
+                      "it": "OLG Bern - FrienisbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034146,
+                "type": "member",
+                "competitor_id": 15617,
+                "firstname": "Thomas",
+                "lastname": "Hirter",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1980,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4123.000",
+                "time_behind": "1138.000",
+                "time_adjustment": null,
+                "position": 13,
+                "overall_time": "9737.000",
+                "overall_position": 12,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32523,
+                    "name": {
+                      "de": "OLG Bern - FrienisbergBär",
+                      "en": "OLG Bern - FrienisbergBär",
+                      "fr": "OLG Bern - FrienisbergBär",
+                      "it": "OLG Bern - FrienisbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167840,
+            "type": "team",
+            "name": {
+              "de": "CA Rosé Napoli"
+            },
+            "bib_number": "114",
+            "clubs": [
+              {
+                "id": 32524,
+                "name": {
+                  "de": "CA Rosé Napoli",
+                  "en": "CA Rosé Napoli",
+                  "fr": "CA Rosé Napoli",
+                  "it": "CA Rosé Napoli"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "10068.000",
+            "time_behind": "3078.000",
+            "time_adjustment": null,
+            "position": 13,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034147,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Antoinio",
+                "lastname": "Vullio",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1986,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2486.000",
+                "time_behind": "567.000",
+                "time_adjustment": null,
+                "position": 7,
+                "overall_time": "10068.000",
+                "overall_position": 13,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32524,
+                    "name": {
+                      "de": "CA Rosé Napoli",
+                      "en": "CA Rosé Napoli",
+                      "fr": "CA Rosé Napoli",
+                      "it": "CA Rosé Napoli"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034148,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Peggi",
+                "lastname": "Schafero",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1971,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2789.000",
+                "time_behind": "1244.000",
+                "time_adjustment": null,
+                "position": 15,
+                "overall_time": "10068.000",
+                "overall_position": 13,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32524,
+                    "name": {
+                      "de": "CA Rosé Napoli",
+                      "en": "CA Rosé Napoli",
+                      "fr": "CA Rosé Napoli",
+                      "it": "CA Rosé Napoli"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034149,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Gregorio",
+                "lastname": "Schrago",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1966,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4793.000",
+                "time_behind": "1808.000",
+                "time_adjustment": null,
+                "position": 17,
+                "overall_time": "10068.000",
+                "overall_position": 13,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32524,
+                    "name": {
+                      "de": "CA Rosé Napoli",
+                      "en": "CA Rosé Napoli",
+                      "fr": "CA Rosé Napoli",
+                      "it": "CA Rosé Napoli"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167841,
+            "type": "team",
+            "name": {
+              "de": "OLG Murten 1"
+            },
+            "bib_number": "107",
+            "clubs": [
+              {
+                "id": 17908,
+                "name": {
+                  "de": "OLG Murten 1",
+                  "en": "OLG Murten 1",
+                  "fr": "OLG Murten 1",
+                  "it": "OLG Murten 1"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "10676.000",
+            "time_behind": "3686.000",
+            "time_adjustment": null,
+            "position": 14,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034150,
+                "type": "member",
+                "competitor_id": 10940,
+                "firstname": "Nicole",
+                "lastname": "Kopp",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1990,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3326.000",
+                "time_behind": "1407.000",
+                "time_adjustment": null,
+                "position": 17,
+                "overall_time": "10676.000",
+                "overall_position": 14,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 17908,
+                    "name": {
+                      "de": "OLG Murten 1",
+                      "en": "OLG Murten 1",
+                      "fr": "OLG Murten 1",
+                      "it": "OLG Murten 1"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034151,
+                "type": "member",
+                "competitor_id": 10842,
+                "firstname": "Nathalie",
+                "lastname": "Gerber",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1991,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3263.000",
+                "time_behind": "1718.000",
+                "time_adjustment": null,
+                "position": 19,
+                "overall_time": "10676.000",
+                "overall_position": 14,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 17908,
+                    "name": {
+                      "de": "OLG Murten 1",
+                      "en": "OLG Murten 1",
+                      "fr": "OLG Murten 1",
+                      "it": "OLG Murten 1"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034152,
+                "type": "member",
+                "competitor_id": 9015,
+                "firstname": "Maximilian",
+                "lastname": "Nagel",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2008,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4087.000",
+                "time_behind": "1102.000",
+                "time_adjustment": null,
+                "position": 12,
+                "overall_time": "10676.000",
+                "overall_position": 14,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 17908,
+                    "name": {
+                      "de": "OLG Murten 1",
+                      "en": "OLG Murten 1",
+                      "fr": "OLG Murten 1",
+                      "it": "OLG Murten 1"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167842,
+            "type": "team",
+            "name": {
+              "de": "OLG Murten 2"
+            },
+            "bib_number": "108",
+            "clubs": [
+              {
+                "id": 17907,
+                "name": {
+                  "de": "OLG Murten 2",
+                  "en": "OLG Murten 2",
+                  "fr": "OLG Murten 2",
+                  "it": "OLG Murten 2"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "11042.000",
+            "time_behind": "4052.000",
+            "time_adjustment": null,
+            "position": 15,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034153,
+                "type": "member",
+                "competitor_id": 8453,
+                "firstname": "Olivier",
+                "lastname": "Meyer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1998,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3157.000",
+                "time_behind": "1238.000",
+                "time_adjustment": null,
+                "position": 13,
+                "overall_time": "11042.000",
+                "overall_position": 15,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 17907,
+                    "name": {
+                      "de": "OLG Murten 2",
+                      "en": "OLG Murten 2",
+                      "fr": "OLG Murten 2",
+                      "it": "OLG Murten 2"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034154,
+                "type": "member",
+                "competitor_id": 14135,
+                "firstname": "Andrea",
+                "lastname": "Gut",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1974,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3197.000",
+                "time_behind": "1652.000",
+                "time_adjustment": null,
+                "position": 18,
+                "overall_time": "11042.000",
+                "overall_position": 15,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 17907,
+                    "name": {
+                      "de": "OLG Murten 2",
+                      "en": "OLG Murten 2",
+                      "fr": "OLG Murten 2",
+                      "it": "OLG Murten 2"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034155,
+                "type": "member",
+                "competitor_id": 12787,
+                "firstname": "Siegfried",
+                "lastname": "Nagel",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1968,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4688.000",
+                "time_behind": "1703.000",
+                "time_adjustment": null,
+                "position": 16,
+                "overall_time": "11042.000",
+                "overall_position": 15,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 17907,
+                    "name": {
+                      "de": "OLG Murten 2",
+                      "en": "OLG Murten 2",
+                      "fr": "OLG Murten 2",
+                      "it": "OLG Murten 2"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167843,
+            "type": "team",
+            "name": {
+              "de": "CA Rosé Calzone"
+            },
+            "bib_number": "116",
+            "clubs": [
+              {
+                "id": 32525,
+                "name": {
+                  "de": "CA Rosé Calzone",
+                  "en": "CA Rosé Calzone",
+                  "fr": "CA Rosé Calzone",
+                  "it": "CA Rosé Calzone"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "11150.000",
+            "time_behind": "4160.000",
+            "time_adjustment": null,
+            "position": 16,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034156,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Patrizio",
+                "lastname": "Rossi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1970,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3781.000",
+                "time_behind": "1862.000",
+                "time_adjustment": null,
+                "position": 21,
+                "overall_time": "11150.000",
+                "overall_position": 16,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32525,
+                    "name": {
+                      "de": "CA Rosé Calzone",
+                      "en": "CA Rosé Calzone",
+                      "fr": "CA Rosé Calzone",
+                      "it": "CA Rosé Calzone"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034157,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Maria-Claudia",
+                "lastname": "Rossi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1972,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2788.000",
+                "time_behind": "1243.000",
+                "time_adjustment": null,
+                "position": 14,
+                "overall_time": "11150.000",
+                "overall_position": 16,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32525,
+                    "name": {
+                      "de": "CA Rosé Calzone",
+                      "en": "CA Rosé Calzone",
+                      "fr": "CA Rosé Calzone",
+                      "it": "CA Rosé Calzone"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034158,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Godofredo",
+                "lastname": "Schrago",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1980,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4581.000",
+                "time_behind": "1596.000",
+                "time_adjustment": null,
+                "position": 15,
+                "overall_time": "11150.000",
+                "overall_position": 16,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32525,
+                    "name": {
+                      "de": "CA Rosé Calzone",
+                      "en": "CA Rosé Calzone",
+                      "fr": "CA Rosé Calzone",
+                      "it": "CA Rosé Calzone"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167844,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense füüf"
+            },
+            "bib_number": "105",
+            "clubs": [
+              {
+                "id": 32526,
+                "name": {
+                  "de": "OLC Omström Sense füüf",
+                  "en": "OLC Omström Sense füüf",
+                  "fr": "OLC Omström Sense füüf",
+                  "it": "OLC Omström Sense füüf"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "11171.000",
+            "time_behind": "4181.000",
+            "time_adjustment": null,
+            "position": 17,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034159,
+                "type": "member",
+                "competitor_id": 10272,
+                "firstname": "Andreas",
+                "lastname": "Grote",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1964,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3215.000",
+                "time_behind": "1296.000",
+                "time_adjustment": null,
+                "position": 14,
+                "overall_time": "11171.000",
+                "overall_position": 17,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32526,
+                    "name": {
+                      "de": "OLC Omström Sense füüf",
+                      "en": "OLC Omström Sense füüf",
+                      "fr": "OLC Omström Sense füüf",
+                      "it": "OLC Omström Sense füüf"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034160,
+                "type": "member",
+                "competitor_id": 14605,
+                "firstname": "Veit",
+                "lastname": "Habermayr",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3508.000",
+                "time_behind": "1963.000",
+                "time_adjustment": null,
+                "position": 20,
+                "overall_time": "11171.000",
+                "overall_position": 17,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32526,
+                    "name": {
+                      "de": "OLC Omström Sense füüf",
+                      "en": "OLC Omström Sense füüf",
+                      "fr": "OLC Omström Sense füüf",
+                      "it": "OLC Omström Sense füüf"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034161,
+                "type": "member",
+                "competitor_id": 9929,
+                "firstname": "Thomas",
+                "lastname": "Fasel",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1990,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4448.000",
+                "time_behind": "1463.000",
+                "time_adjustment": null,
+                "position": 14,
+                "overall_time": "11171.000",
+                "overall_position": 17,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32526,
+                    "name": {
+                      "de": "OLC Omström Sense füüf",
+                      "en": "OLC Omström Sense füüf",
+                      "fr": "OLC Omström Sense füüf",
+                      "it": "OLC Omström Sense füüf"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167845,
+            "type": "team",
+            "name": {
+              "de": "OLplus schwadli"
+            },
+            "bib_number": "109",
+            "clubs": [
+              {
+                "id": 32527,
+                "name": {
+                  "de": "OLplus schwadli",
+                  "en": "OLplus schwadli",
+                  "fr": "OLplus schwadli",
+                  "it": "OLplus schwadli"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "12249.000",
+            "time_behind": "5259.000",
+            "time_adjustment": null,
+            "position": 18,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034162,
+                "type": "member",
+                "competitor_id": 12408,
+                "firstname": "Rosa",
+                "lastname": "Lerf",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2000,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3321.000",
+                "time_behind": "1402.000",
+                "time_adjustment": null,
+                "position": 16,
+                "overall_time": "12249.000",
+                "overall_position": 18,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32527,
+                    "name": {
+                      "de": "OLplus schwadli",
+                      "en": "OLplus schwadli",
+                      "fr": "OLplus schwadli",
+                      "it": "OLplus schwadli"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034163,
+                "type": "member",
+                "competitor_id": 494,
+                "firstname": "Franz",
+                "lastname": "Jordi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1969,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3960.000",
+                "time_behind": "2415.000",
+                "time_adjustment": null,
+                "position": 22,
+                "overall_time": "12249.000",
+                "overall_position": 18,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32527,
+                    "name": {
+                      "de": "OLplus schwadli",
+                      "en": "OLplus schwadli",
+                      "fr": "OLplus schwadli",
+                      "it": "OLplus schwadli"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034164,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Ursli",
+                "lastname": "Jordi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1965,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4968.000",
+                "time_behind": "1983.000",
+                "time_adjustment": null,
+                "position": 18,
+                "overall_time": "12249.000",
+                "overall_position": 18,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32527,
+                    "name": {
+                      "de": "OLplus schwadli",
+                      "en": "OLplus schwadli",
+                      "fr": "OLplus schwadli",
+                      "it": "OLplus schwadli"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167846,
+            "type": "team",
+            "name": {
+              "de": "OLG Bern - GurteBär"
+            },
+            "bib_number": "119",
+            "clubs": [
+              {
+                "id": 32528,
+                "name": {
+                  "de": "OLG Bern - GurteBär",
+                  "en": "OLG Bern - GurteBär",
+                  "fr": "OLG Bern - GurteBär",
+                  "it": "OLG Bern - GurteBär"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "12881.000",
+            "time_behind": "5891.000",
+            "time_adjustment": null,
+            "position": 19,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034165,
+                "type": "member",
+                "competitor_id": 12470,
+                "firstname": "Mathieu",
+                "lastname": "Mazuez",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1986,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3218.000",
+                "time_behind": "1299.000",
+                "time_adjustment": null,
+                "position": 15,
+                "overall_time": "12881.000",
+                "overall_position": 19,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32528,
+                    "name": {
+                      "de": "OLG Bern - GurteBär",
+                      "en": "OLG Bern - GurteBär",
+                      "fr": "OLG Bern - GurteBär",
+                      "it": "OLG Bern - GurteBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034166,
+                "type": "member",
+                "competitor_id": 11703,
+                "firstname": "Franziska",
+                "lastname": "Grossenbacher",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1981,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2944.000",
+                "time_behind": "1399.000",
+                "time_adjustment": null,
+                "position": 17,
+                "overall_time": "12881.000",
+                "overall_position": 19,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32528,
+                    "name": {
+                      "de": "OLG Bern - GurteBär",
+                      "en": "OLG Bern - GurteBär",
+                      "fr": "OLG Bern - GurteBär",
+                      "it": "OLG Bern - GurteBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034167,
+                "type": "member",
+                "competitor_id": 14653,
+                "firstname": "Martin",
+                "lastname": "Jörg",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1964,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "6719.000",
+                "time_behind": "3734.000",
+                "time_adjustment": null,
+                "position": 20,
+                "overall_time": "12881.000",
+                "overall_position": 19,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32528,
+                    "name": {
+                      "de": "OLG Bern - GurteBär",
+                      "en": "OLG Bern - GurteBär",
+                      "fr": "OLG Bern - GurteBär",
+                      "it": "OLG Bern - GurteBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167847,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense vier"
+            },
+            "bib_number": "104",
+            "clubs": [
+              {
+                "id": 32529,
+                "name": {
+                  "de": "OLC Omström Sense vier",
+                  "en": "OLC Omström Sense vier",
+                  "fr": "OLC Omström Sense vier",
+                  "it": "OLC Omström Sense vier"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "14703.000",
+            "time_behind": "7713.000",
+            "time_adjustment": null,
+            "position": 20,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034168,
+                "type": "member",
+                "competitor_id": 14920,
+                "firstname": "Nicole",
+                "lastname": "Ruch",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1974,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "5014.000",
+                "time_behind": "3095.000",
+                "time_adjustment": null,
+                "position": 23,
+                "overall_time": "14703.000",
+                "overall_position": 20,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32529,
+                    "name": {
+                      "de": "OLC Omström Sense vier",
+                      "en": "OLC Omström Sense vier",
+                      "fr": "OLC Omström Sense vier",
+                      "it": "OLC Omström Sense vier"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034169,
+                "type": "member",
+                "competitor_id": 14844,
+                "firstname": "Loic",
+                "lastname": "Buchs",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2012,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4319.000",
+                "time_behind": "2774.000",
+                "time_adjustment": null,
+                "position": 23,
+                "overall_time": "14703.000",
+                "overall_position": 20,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32529,
+                    "name": {
+                      "de": "OLC Omström Sense vier",
+                      "en": "OLC Omström Sense vier",
+                      "fr": "OLC Omström Sense vier",
+                      "it": "OLC Omström Sense vier"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034170,
+                "type": "member",
+                "competitor_id": 14735,
+                "firstname": "Didier",
+                "lastname": "Rohrer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1980,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "5370.000",
+                "time_behind": "2385.000",
+                "time_adjustment": null,
+                "position": 19,
+                "overall_time": "14703.000",
+                "overall_position": 20,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32529,
+                    "name": {
+                      "de": "OLC Omström Sense vier",
+                      "en": "OLC Omström Sense vier",
+                      "fr": "OLC Omström Sense vier",
+                      "it": "OLC Omström Sense vier"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167848,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense sächs"
+            },
+            "bib_number": "106",
+            "clubs": [
+              {
+                "id": 32530,
+                "name": {
+                  "de": "OLC Omström Sense sächs",
+                  "en": "OLC Omström Sense sächs",
+                  "fr": "OLC Omström Sense sächs",
+                  "it": "OLC Omström Sense sächs"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "14804.000",
+            "time_behind": "7814.000",
+            "time_adjustment": null,
+            "position": 21,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3034171,
+                "type": "member",
+                "competitor_id": 14734,
+                "firstname": "Christian",
+                "lastname": "Hauck",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1970,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "4962.000",
+                "time_behind": "3043.000",
+                "time_adjustment": null,
+                "position": 22,
+                "overall_time": "14804.000",
+                "overall_position": 21,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32530,
+                    "name": {
+                      "de": "OLC Omström Sense sächs",
+                      "en": "OLC Omström Sense sächs",
+                      "fr": "OLC Omström Sense sächs",
+                      "it": "OLC Omström Sense sächs"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034172,
+                "type": "member",
+                "competitor_id": 10483,
+                "firstname": "Nayana",
+                "lastname": "Gut",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2010,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2901.000",
+                "time_behind": "1356.000",
+                "time_adjustment": null,
+                "position": 16,
+                "overall_time": "14804.000",
+                "overall_position": 21,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32530,
+                    "name": {
+                      "de": "OLC Omström Sense sächs",
+                      "en": "OLC Omström Sense sächs",
+                      "fr": "OLC Omström Sense sächs",
+                      "it": "OLC Omström Sense sächs"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034173,
+                "type": "member",
+                "competitor_id": 7416,
+                "firstname": "Stefan",
+                "lastname": "Schnyder",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1968,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": "6941.000",
+                "time_behind": "3956.000",
+                "time_adjustment": null,
+                "position": 21,
+                "overall_time": "14804.000",
+                "overall_position": 21,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32530,
+                    "name": {
+                      "de": "OLC Omström Sense sächs",
+                      "en": "OLC Omström Sense sächs",
+                      "fr": "OLC Omström Sense sächs",
+                      "it": "OLC Omström Sense sächs"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167849,
+            "type": "team",
+            "name": {
+              "de": "CA Rosé Prosciutto"
+            },
+            "bib_number": "115",
+            "clubs": [
+              {
+                "id": 32531,
+                "name": {
+                  "de": "CA Rosé Prosciutto",
+                  "en": "CA Rosé Prosciutto",
+                  "fr": "CA Rosé Prosciutto",
+                  "it": "CA Rosé Prosciutto"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "iof_status_code": null,
+            "members": [
+              {
+                "id": 3034174,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Loriana",
+                "lastname": "Schafero",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2001,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3387.000",
+                "time_behind": "1468.000",
+                "time_adjustment": null,
+                "position": 19,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32531,
+                    "name": {
+                      "de": "CA Rosé Prosciutto",
+                      "en": "CA Rosé Prosciutto",
+                      "fr": "CA Rosé Prosciutto",
+                      "it": "CA Rosé Prosciutto"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034175,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Loïsa",
+                "lastname": "Loupo",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1962,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3665.000",
+                "time_behind": "2120.000",
+                "time_adjustment": null,
+                "position": 21,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32531,
+                    "name": {
+                      "de": "CA Rosé Prosciutto",
+                      "en": "CA Rosé Prosciutto",
+                      "fr": "CA Rosé Prosciutto",
+                      "it": "CA Rosé Prosciutto"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034176,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Laurina",
+                "lastname": "Cudro-Mauro",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2004,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 3,
+                "leg_order": 3,
+                "start_time": null,
+                "finish_time": null,
+                "time": null,
+                "time_behind": null,
+                "time_adjustment": null,
+                "position": null,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": null,
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32531,
+                    "name": {
+                      "de": "CA Rosé Prosciutto",
+                      "en": "CA Rosé Prosciutto",
+                      "fr": "CA Rosé Prosciutto",
+                      "it": "CA Rosé Prosciutto"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 167850,
+            "type": "team",
+            "name": {
+              "de": "OLG Bern - DentenbergBär"
+            },
+            "bib_number": "121",
+            "clubs": [
+              {
+                "id": 32532,
+                "name": {
+                  "de": "OLG Bern - DentenbergBär",
+                  "en": "OLG Bern - DentenbergBär",
+                  "fr": "OLG Bern - DentenbergBär",
+                  "it": "OLG Bern - DentenbergBär"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "iof_status_code": null,
+            "members": [
+              {
+                "id": 3034177,
+                "type": "member",
+                "competitor_id": 13614,
+                "firstname": "Lars",
+                "lastname": "Wehren",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2009,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "3738.000",
+                "time_behind": "1819.000",
+                "time_adjustment": null,
+                "position": 20,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32532,
+                    "name": {
+                      "de": "OLG Bern - DentenbergBär",
+                      "en": "OLG Bern - DentenbergBär",
+                      "fr": "OLG Bern - DentenbergBär",
+                      "it": "OLG Bern - DentenbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3034178,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Schmid",
+                "lastname": "Lea",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 1998,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2423.000",
+                "time_behind": "878.000",
+                "time_adjustment": null,
+                "position": 8,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 32532,
+                    "name": {
+                      "de": "OLG Bern - DentenbergBär",
+                      "en": "OLG Bern - DentenbergBär",
+                      "fr": "OLG Bern - DentenbergBär",
+                      "it": "OLG Bern - DentenbergBär"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 8157,
+        "name": {
+          "de": "ANCO 1",
+          "en": "ANCO 1",
+          "fr": "ANCO 1",
+          "it": "ANCO 1"
+        },
+        "is_official": false
+      },
+      {
+        "id": 7365,
+        "name": {
+          "de": "ANCO 2",
+          "en": "ANCO 2",
+          "fr": "ANCO 2",
+          "it": "ANCO 2"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32517,
+        "name": {
+          "de": "CA Rosé 4 fromages",
+          "en": "CA Rosé 4 fromages",
+          "fr": "CA Rosé 4 fromages",
+          "it": "CA Rosé 4 fromages"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32525,
+        "name": {
+          "de": "CA Rosé Calzone",
+          "en": "CA Rosé Calzone",
+          "fr": "CA Rosé Calzone",
+          "it": "CA Rosé Calzone"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32516,
+        "name": {
+          "de": "CA Rosé Margherita",
+          "en": "CA Rosé Margherita",
+          "fr": "CA Rosé Margherita",
+          "it": "CA Rosé Margherita"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32524,
+        "name": {
+          "de": "CA Rosé Napoli",
+          "en": "CA Rosé Napoli",
+          "fr": "CA Rosé Napoli",
+          "it": "CA Rosé Napoli"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32531,
+        "name": {
+          "de": "CA Rosé Prosciutto",
+          "en": "CA Rosé Prosciutto",
+          "fr": "CA Rosé Prosciutto",
+          "it": "CA Rosé Prosciutto"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32522,
+        "name": {
+          "de": "OLC Omström Sense drüü",
+          "en": "OLC Omström Sense drüü",
+          "fr": "OLC Omström Sense drüü",
+          "it": "OLC Omström Sense drüü"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32526,
+        "name": {
+          "de": "OLC Omström Sense füüf",
+          "en": "OLC Omström Sense füüf",
+          "fr": "OLC Omström Sense füüf",
+          "it": "OLC Omström Sense füüf"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32519,
+        "name": {
+          "de": "OLC Omström Sense iis",
+          "en": "OLC Omström Sense iis",
+          "fr": "OLC Omström Sense iis",
+          "it": "OLC Omström Sense iis"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32530,
+        "name": {
+          "de": "OLC Omström Sense sächs",
+          "en": "OLC Omström Sense sächs",
+          "fr": "OLC Omström Sense sächs",
+          "it": "OLC Omström Sense sächs"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32529,
+        "name": {
+          "de": "OLC Omström Sense vier",
+          "en": "OLC Omström Sense vier",
+          "fr": "OLC Omström Sense vier",
+          "it": "OLC Omström Sense vier"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32521,
+        "name": {
+          "de": "OLC Omström Sense zwüü",
+          "en": "OLC Omström Sense zwüü",
+          "fr": "OLC Omström Sense zwüü",
+          "it": "OLC Omström Sense zwüü"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32518,
+        "name": {
+          "de": "OLG Bern - BantigerBär",
+          "en": "OLG Bern - BantigerBär",
+          "fr": "OLG Bern - BantigerBär",
+          "it": "OLG Bern - BantigerBär"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32532,
+        "name": {
+          "de": "OLG Bern - DentenbergBär",
+          "en": "OLG Bern - DentenbergBär",
+          "fr": "OLG Bern - DentenbergBär",
+          "it": "OLG Bern - DentenbergBär"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32523,
+        "name": {
+          "de": "OLG Bern - FrienisbergBär",
+          "en": "OLG Bern - FrienisbergBär",
+          "fr": "OLG Bern - FrienisbergBär",
+          "it": "OLG Bern - FrienisbergBär"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32528,
+        "name": {
+          "de": "OLG Bern - GurteBär",
+          "en": "OLG Bern - GurteBär",
+          "fr": "OLG Bern - GurteBär",
+          "it": "OLG Bern - GurteBär"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32520,
+        "name": {
+          "de": "OLG Bern - UlmizbergBär",
+          "en": "OLG Bern - UlmizbergBär",
+          "fr": "OLG Bern - UlmizbergBär",
+          "it": "OLG Bern - UlmizbergBär"
+        },
+        "is_official": false
+      },
+      {
+        "id": 27,
+        "name": {
+          "de": "OLG Herzogenbuchsee",
+          "en": "OLG Herzogenbuchsee",
+          "fr": "OLG Herzogenbuchsee",
+          "it": "OLG Herzogenbuchsee"
+        },
+        "is_official": true
+      },
+      {
+        "id": 17908,
+        "name": {
+          "de": "OLG Murten 1",
+          "en": "OLG Murten 1",
+          "fr": "OLG Murten 1",
+          "it": "OLG Murten 1"
+        },
+        "is_official": false
+      },
+      {
+        "id": 17907,
+        "name": {
+          "de": "OLG Murten 2",
+          "en": "OLG Murten 2",
+          "fr": "OLG Murten 2",
+          "it": "OLG Murten 2"
+        },
+        "is_official": false
+      },
+      {
+        "id": 32527,
+        "name": {
+          "de": "OLplus schwadli",
+          "en": "OLplus schwadli",
+          "fr": "OLplus schwadli",
+          "it": "OLplus schwadli"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1359,
+        "name": {
+          "de": "White Tigers",
+          "en": "White Tigers",
+          "fr": "White Tigers",
+          "it": "White Tigers"
+        },
+        "is_official": false
+      }
+    ]
+  }
+}

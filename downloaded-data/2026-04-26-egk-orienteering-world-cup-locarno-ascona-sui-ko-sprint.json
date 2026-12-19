@@ -1,0 +1,5704 @@
+{
+  "data": {
+    "id": "01a26fc5-e5b4-73a9-a55b-60951510ba3c",
+    "fixture": {
+      "id": "01a26f9d-89a8-78b0-bed9-596495b27965",
+      "legacy_unique_id": 93916,
+      "name": {
+        "de": "EGK Orienteering World Cup Locarno Ascona SUI KO-Sprint"
+      },
+      "start_date": "2026-04-26",
+      "classification_slug": null,
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 847,
+          "name": {
+            "de": "Swiss Orienteering",
+            "en": "Swiss Orienteering",
+            "fr": "Swiss Orienteering",
+            "it": "Swiss Orienteering"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 8169,
+    "type": "default",
+    "name": {},
+    "description": {},
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": true,
+    "result_list_status_slug": "complete",
+    "software_slug": "orware",
+    "version": 1,
+    "zero_time": "10:00:00",
+    "generated_at": "2026-04-26",
+    "result_list_classes": [
+      {
+        "id": 175824,
+        "class_id": 729,
+        "name": {
+          "de": "W*QF:1",
+          "en": "W*QF:1",
+          "fr": "W*QF:1",
+          "it": "W*QF:1"
+        },
+        "short_name": "W*QF:1",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 3078227,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Pia Young",
+            "lastname": "Vik",
+            "bib_number": "2",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202393",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:48:00+02:00",
+            "finish_time": "2026-04-26T10:55:52+02:00",
+            "time": "472.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078228,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Tereza",
+            "lastname": "Rauturier",
+            "bib_number": "1",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230156",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:48:00+02:00",
+            "finish_time": "2026-04-26T10:55:55+02:00",
+            "time": "475.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078229,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Grace",
+            "lastname": "Molloy",
+            "bib_number": "3",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230082",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:48:00+02:00",
+            "finish_time": "2026-04-26T10:56:19+02:00",
+            "time": "499.000",
+            "time_behind": "27.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078230,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Anna",
+            "lastname": "Groell",
+            "bib_number": "4",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "AUT",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "AUT",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8920236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:48:00+02:00",
+            "finish_time": "2026-04-26T10:56:37+02:00",
+            "time": "517.000",
+            "time_behind": "45.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1933,
+                "name": {
+                  "de": "Austria",
+                  "en": "Austria",
+                  "fr": "Austria",
+                  "it": "Austria"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078231,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Fanny",
+            "lastname": "Delahaye",
+            "bib_number": "5",
+            "sex_slug": "female",
+            "birth_year": 2007,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8542023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:48:00+02:00",
+            "finish_time": "2026-04-26T10:56:38+02:00",
+            "time": "518.000",
+            "time_behind": "46.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078232,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Vilma",
+            "lastname": "von Krusenstierna",
+            "bib_number": "6",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820233",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:48:00+02:00",
+            "finish_time": "2026-04-26T10:57:20+02:00",
+            "time": "560.000",
+            "time_behind": "88.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175825,
+        "class_id": 730,
+        "name": {
+          "de": "W*QF:2",
+          "en": "W*QF:2",
+          "fr": "W*QF:2",
+          "it": "W*QF:2"
+        },
+        "short_name": "W*QF:2",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 1,
+        "entries": [
+          {
+            "id": 3078233,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Sanna",
+            "lastname": "Fast",
+            "bib_number": "7",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230222",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:55:00+02:00",
+            "finish_time": "2026-04-26T11:02:49+02:00",
+            "time": "469.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078234,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Venla",
+            "lastname": "Harju",
+            "bib_number": "10",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230197",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:55:00+02:00",
+            "finish_time": "2026-04-26T11:03:00+02:00",
+            "time": "480.000",
+            "time_behind": "11.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078235,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Malin",
+            "lastname": "Agervig Kristiansson",
+            "bib_number": "8",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230149",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:55:00+02:00",
+            "finish_time": "2026-04-26T11:03:04+02:00",
+            "time": "484.000",
+            "time_behind": "15.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078236,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Ana Isabel",
+            "lastname": "Toledo",
+            "bib_number": "9",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "ESP",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "ESP",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230157",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:55:00+02:00",
+            "finish_time": "2026-04-26T11:03:07+02:00",
+            "time": "487.000",
+            "time_behind": "18.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1934,
+                "name": {
+                  "de": "Spain",
+                  "en": "Spain",
+                  "fr": "Spain",
+                  "it": "Spain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078237,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Viktoria",
+            "lastname": "Mag",
+            "bib_number": "11",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202359",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:55:00+02:00",
+            "finish_time": "2026-04-26T11:03:07+02:00",
+            "time": "487.000",
+            "time_behind": "18.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078238,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Sandra",
+            "lastname": "Grosberga",
+            "bib_number": "12",
+            "sex_slug": "female",
+            "birth_year": 1995,
+            "city": "LAT",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "LAT",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202361",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T10:55:00+02:00",
+            "finish_time": "2026-04-26T11:03:09+02:00",
+            "time": "489.000",
+            "time_behind": "20.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1942,
+                "name": {
+                  "de": "Latvia",
+                  "en": "Latvia",
+                  "fr": "Latvia",
+                  "it": "Latvia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175826,
+        "class_id": 731,
+        "name": {
+          "de": "W*QF:3",
+          "en": "W*QF:3",
+          "fr": "W*QF:3",
+          "it": "W*QF:3"
+        },
+        "short_name": "W*QF:3",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 2,
+        "entries": [
+          {
+            "id": 3078239,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Cecile",
+            "lastname": "Calandry",
+            "bib_number": "13",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320230",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:02:00+02:00",
+            "finish_time": "2026-04-26T11:09:55+02:00",
+            "time": "475.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078240,
+            "type": "individual",
+            "competitor_id": 12965,
+            "firstname": "Natalia",
+            "lastname": "Gemperle",
+            "bib_number": "14",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230225",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:02:00+02:00",
+            "finish_time": "2026-04-26T11:09:56+02:00",
+            "time": "476.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078241,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hedvig Valbjorn",
+            "lastname": "Gydesen",
+            "bib_number": "15",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230163",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:02:00+02:00",
+            "finish_time": "2026-04-26T11:09:57+02:00",
+            "time": "477.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078242,
+            "type": "individual",
+            "competitor_id": 15605,
+            "firstname": "Lilly",
+            "lastname": "Graber",
+            "bib_number": "17",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8912023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:02:00+02:00",
+            "finish_time": "2026-04-26T11:09:57+02:00",
+            "time": "477.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078243,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Maiju",
+            "lastname": "Oksanen",
+            "bib_number": "16",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230201",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:02:00+02:00",
+            "finish_time": "2026-04-26T11:10:29+02:00",
+            "time": "509.000",
+            "time_behind": "34.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078244,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Laura",
+            "lastname": "Robertson",
+            "bib_number": "18",
+            "sex_slug": "female",
+            "birth_year": 1993,
+            "city": "NZL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NZL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202388",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:02:00+02:00",
+            "finish_time": "2026-04-26T11:10:36+02:00",
+            "time": "516.000",
+            "time_behind": "41.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 9440,
+                "name": {
+                  "de": "New Zealand",
+                  "en": "New Zealand",
+                  "fr": "New Zealand",
+                  "it": "New Zealand"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175827,
+        "class_id": 732,
+        "name": {
+          "de": "W*QF:4",
+          "en": "W*QF:4",
+          "fr": "W*QF:4",
+          "it": "W*QF:4"
+        },
+        "short_name": "W*QF:4",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 3,
+        "entries": [
+          {
+            "id": 3078245,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hanna",
+            "lastname": "Lundberg",
+            "bib_number": "21",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230138",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:09:00+02:00",
+            "finish_time": "2026-04-26T11:16:47+02:00",
+            "time": "467.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078246,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Annabelle",
+            "lastname": "Delenne",
+            "bib_number": "23",
+            "sex_slug": "female",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:09:00+02:00",
+            "finish_time": "2026-04-26T11:17:05+02:00",
+            "time": "485.000",
+            "time_behind": "18.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078247,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Maija",
+            "lastname": "Sianoja",
+            "bib_number": "24",
+            "sex_slug": "female",
+            "birth_year": 1988,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230193",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:09:00+02:00",
+            "finish_time": "2026-04-26T11:17:05+02:00",
+            "time": "485.000",
+            "time_behind": "18.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078248,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Csilla",
+            "lastname": "Gardonyi",
+            "bib_number": "22",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202338",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:09:00+02:00",
+            "finish_time": "2026-04-26T11:17:07+02:00",
+            "time": "487.000",
+            "time_behind": "20.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078249,
+            "type": "individual",
+            "competitor_id": 2461,
+            "firstname": "Paula",
+            "lastname": "Gross",
+            "bib_number": "19",
+            "sex_slug": "female",
+            "birth_year": 1996,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520237",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:09:00+02:00",
+            "finish_time": "2026-04-26T11:17:16+02:00",
+            "time": "496.000",
+            "time_behind": "29.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078250,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Andrine",
+            "lastname": "Benjaminsen",
+            "bib_number": "20",
+            "sex_slug": "female",
+            "birth_year": 1995,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230098",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:09:00+02:00",
+            "finish_time": "2026-04-26T11:17:39+02:00",
+            "time": "519.000",
+            "time_behind": "52.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175828,
+        "class_id": 733,
+        "name": {
+          "de": "W*QF:5",
+          "en": "W*QF:5",
+          "fr": "W*QF:5",
+          "it": "W*QF:5"
+        },
+        "short_name": "W*QF:5",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 4,
+        "entries": [
+          {
+            "id": 3078251,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alva",
+            "lastname": "Sonesson",
+            "bib_number": "29",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820232",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:16:00+02:00",
+            "finish_time": "2026-04-26T11:23:50+02:00",
+            "time": "470.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078252,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Inka",
+            "lastname": "Nurminen",
+            "bib_number": "27",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230198",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:16:00+02:00",
+            "finish_time": "2026-04-26T11:23:51+02:00",
+            "time": "471.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078253,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Victoria",
+            "lastname": "Haestad Bjornstad",
+            "bib_number": "26",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202379",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:16:00+02:00",
+            "finish_time": "2026-04-26T11:23:52+02:00",
+            "time": "472.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078254,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Maelle",
+            "lastname": "Beauvir",
+            "bib_number": "30",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230231",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:16:00+02:00",
+            "finish_time": "2026-04-26T11:23:52+02:00",
+            "time": "472.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078255,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Rita",
+            "lastname": "Maramarosi",
+            "bib_number": "28",
+            "sex_slug": "female",
+            "birth_year": 2005,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202356",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:16:00+02:00",
+            "finish_time": "2026-04-26T11:23:56+02:00",
+            "time": "476.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078256,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Veera",
+            "lastname": "Klemettinen",
+            "bib_number": "25",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:16:00+02:00",
+            "finish_time": "2026-04-26T11:23:59+02:00",
+            "time": "479.000",
+            "time_behind": "9.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175829,
+        "class_id": 734,
+        "name": {
+          "de": "W*QF:6",
+          "en": "W*QF:6",
+          "fr": "W*QF:6",
+          "it": "W*QF:6"
+        },
+        "short_name": "W*QF:6",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 5,
+        "entries": [
+          {
+            "id": 3078257,
+            "type": "individual",
+            "competitor_id": 8864,
+            "firstname": "Simona",
+            "lastname": "Aebersold",
+            "bib_number": "32",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8832023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:23:00+02:00",
+            "finish_time": "2026-04-26T11:30:50+02:00",
+            "time": "470.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078258,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Ida",
+            "lastname": "Agervig Kristiansson",
+            "bib_number": "31",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230172",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:23:00+02:00",
+            "finish_time": "2026-04-26T11:30:59+02:00",
+            "time": "479.000",
+            "time_behind": "9.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078259,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hanne",
+            "lastname": "Hilo",
+            "bib_number": "33",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230226",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:23:00+02:00",
+            "finish_time": "2026-04-26T11:31:18+02:00",
+            "time": "498.000",
+            "time_behind": "28.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078260,
+            "type": "individual",
+            "competitor_id": 11836,
+            "firstname": "Deborah",
+            "lastname": "Stadler",
+            "bib_number": "36",
+            "sex_slug": "female",
+            "birth_year": 1997,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230182",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:23:00+02:00",
+            "finish_time": "2026-04-26T11:31:22+02:00",
+            "time": "502.000",
+            "time_behind": "32.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078261,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Kristin",
+            "lastname": "Melby Jacobsen",
+            "bib_number": "34",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202380",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:23:00+02:00",
+            "finish_time": "2026-04-26T11:31:22+02:00",
+            "time": "502.000",
+            "time_behind": "32.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078262,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aleksandra",
+            "lastname": "Hornik",
+            "bib_number": "35",
+            "sex_slug": "female",
+            "birth_year": 1996,
+            "city": "POL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "POL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202378",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:23:00+02:00",
+            "finish_time": "2026-04-26T11:33:16+02:00",
+            "time": "616.000",
+            "time_behind": "146.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1944,
+                "name": {
+                  "de": "Poland",
+                  "en": "Poland",
+                  "fr": "Poland",
+                  "it": "Poland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175830,
+        "class_id": 723,
+        "name": {
+          "de": "M*QF:1",
+          "en": "M*QF:1",
+          "fr": "M*QF:1",
+          "it": "M*QF:1"
+        },
+        "short_name": "M*QF:1",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 6,
+        "entries": [
+          {
+            "id": 3078263,
+            "type": "individual",
+            "competitor_id": 15504,
+            "firstname": "Tuomas",
+            "lastname": "Heikkila",
+            "bib_number": "101",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230187",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:30:00+02:00",
+            "finish_time": "2026-04-26T11:36:48+02:00",
+            "time": "408.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078264,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gustav",
+            "lastname": "Runefors",
+            "bib_number": "105",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230208",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:30:00+02:00",
+            "finish_time": "2026-04-26T11:36:49+02:00",
+            "time": "409.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078265,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aaro",
+            "lastname": "Aho",
+            "bib_number": "104",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:30:00+02:00",
+            "finish_time": "2026-04-26T11:36:52+02:00",
+            "time": "412.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078266,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aarni",
+            "lastname": "Ronkainen",
+            "bib_number": "106",
+            "sex_slug": "male",
+            "birth_year": 2003,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230186",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:30:00+02:00",
+            "finish_time": "2026-04-26T11:36:55+02:00",
+            "time": "415.000",
+            "time_behind": "7.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078267,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Lukas",
+            "lastname": "Novak",
+            "bib_number": "103",
+            "sex_slug": "male",
+            "birth_year": 2001,
+            "city": "AUT",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "AUT",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8920234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:30:00+02:00",
+            "finish_time": "2026-04-26T11:37:09+02:00",
+            "time": "429.000",
+            "time_behind": "21.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1933,
+                "name": {
+                  "de": "Austria",
+                  "en": "Austria",
+                  "fr": "Austria",
+                  "it": "Austria"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078268,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Peter",
+            "lastname": "Molloy",
+            "bib_number": "102",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202386",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:30:00+02:00",
+            "finish_time": "2026-04-26T11:37:09+02:00",
+            "time": "429.000",
+            "time_behind": "21.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175831,
+        "class_id": 724,
+        "name": {
+          "de": "M*QF:2",
+          "en": "M*QF:2",
+          "fr": "M*QF:2",
+          "it": "M*QF:2"
+        },
+        "short_name": "M*QF:2",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 7,
+        "entries": [
+          {
+            "id": 3078269,
+            "type": "individual",
+            "competitor_id": 8794,
+            "firstname": "Tino",
+            "lastname": "Polsini",
+            "bib_number": "108",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8852023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:36:00+02:00",
+            "finish_time": "2026-04-26T11:42:51+02:00",
+            "time": "411.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078270,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Isac",
+            "lastname": "von Krusenstierna",
+            "bib_number": "107",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230233",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:36:00+02:00",
+            "finish_time": "2026-04-26T11:42:55+02:00",
+            "time": "415.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078271,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Ferenc",
+            "lastname": "Jonas",
+            "bib_number": "111",
+            "sex_slug": "male",
+            "birth_year": 2001,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8120238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:36:00+02:00",
+            "finish_time": "2026-04-26T11:42:57+02:00",
+            "time": "417.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078272,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Romain",
+            "lastname": "Pichard",
+            "bib_number": "110",
+            "sex_slug": "male",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230219",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:36:00+02:00",
+            "finish_time": "2026-04-26T11:42:58+02:00",
+            "time": "418.000",
+            "time_behind": "7.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078273,
+            "type": "individual",
+            "competitor_id": 9744,
+            "firstname": "Reto",
+            "lastname": "Egger",
+            "bib_number": "109",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:36:00+02:00",
+            "finish_time": "2026-04-26T11:43:00+02:00",
+            "time": "420.000",
+            "time_behind": "9.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078274,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alfred",
+            "lastname": "Bjoerneroed",
+            "bib_number": "112",
+            "sex_slug": "male",
+            "birth_year": 2004,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202373",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:36:00+02:00",
+            "finish_time": "2026-04-26T11:43:48+02:00",
+            "time": "468.000",
+            "time_behind": "57.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175832,
+        "class_id": 725,
+        "name": {
+          "de": "M*QF:3",
+          "en": "M*QF:3",
+          "fr": "M*QF:3",
+          "it": "M*QF:3"
+        },
+        "short_name": "M*QF:3",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 8,
+        "entries": [
+          {
+            "id": 3078275,
+            "type": "individual",
+            "competitor_id": 11975,
+            "firstname": "Fabian",
+            "lastname": "Aebersold",
+            "bib_number": "117",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:42:00+02:00",
+            "finish_time": "2026-04-26T11:48:54+02:00",
+            "time": "414.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078276,
+            "type": "individual",
+            "competitor_id": 12304,
+            "firstname": "Mathieu",
+            "lastname": "Perrin",
+            "bib_number": "118",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8552023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:42:00+02:00",
+            "finish_time": "2026-04-26T11:48:56+02:00",
+            "time": "416.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078277,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Axel",
+            "lastname": "Granqvist",
+            "bib_number": "116",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230223",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:42:00+02:00",
+            "finish_time": "2026-04-26T11:48:58+02:00",
+            "time": "418.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078278,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Teemu",
+            "lastname": "Oksanen",
+            "bib_number": "114",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:42:00+02:00",
+            "finish_time": "2026-04-26T11:49:04+02:00",
+            "time": "424.000",
+            "time_behind": "10.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078279,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Mathias",
+            "lastname": "Barros Vallet",
+            "bib_number": "115",
+            "sex_slug": "male",
+            "birth_year": 2003,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230212",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:42:00+02:00",
+            "finish_time": "2026-04-26T11:49:06+02:00",
+            "time": "426.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078280,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Francesco",
+            "lastname": "Mariani",
+            "bib_number": "113",
+            "sex_slug": "male",
+            "birth_year": 2001,
+            "city": "ITA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "ITA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230117",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:42:00+02:00",
+            "finish_time": "2026-04-26T11:49:24+02:00",
+            "time": "444.000",
+            "time_behind": "30.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1940,
+                "name": {
+                  "de": "Italy",
+                  "en": "Italy",
+                  "fr": "Italy",
+                  "it": "Italy"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175833,
+        "class_id": 726,
+        "name": {
+          "de": "M*QF:4",
+          "en": "M*QF:4",
+          "fr": "M*QF:4",
+          "it": "M*QF:4"
+        },
+        "short_name": "M*QF:4",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 9,
+        "entries": [
+          {
+            "id": 3078281,
+            "type": "individual",
+            "competitor_id": 8097,
+            "firstname": "Benjamin",
+            "lastname": "Wey",
+            "bib_number": "119",
+            "sex_slug": "male",
+            "birth_year": 2003,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8702023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:48:00+02:00",
+            "finish_time": "2026-04-26T11:54:47+02:00",
+            "time": "407.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078282,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Tomas",
+            "lastname": "Krivda",
+            "bib_number": "121",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230170",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:48:00+02:00",
+            "finish_time": "2026-04-26T11:54:48+02:00",
+            "time": "408.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078283,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Eirik Langedal",
+            "lastname": "Breivik",
+            "bib_number": "120",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8220235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:48:00+02:00",
+            "finish_time": "2026-04-26T11:54:50+02:00",
+            "time": "410.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078284,
+            "type": "individual",
+            "competitor_id": 9238,
+            "firstname": "Florian",
+            "lastname": "Attinger",
+            "bib_number": "124",
+            "sex_slug": "male",
+            "birth_year": 1997,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8942023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:48:00+02:00",
+            "finish_time": "2026-04-26T11:55:10+02:00",
+            "time": "430.000",
+            "time_behind": "23.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078285,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Quentin",
+            "lastname": "Andrieux",
+            "bib_number": "122",
+            "sex_slug": "male",
+            "birth_year": 2001,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230168",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:48:00+02:00",
+            "finish_time": "2026-04-26T11:55:23+02:00",
+            "time": "443.000",
+            "time_behind": "36.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078286,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "David",
+            "lastname": "Rojas",
+            "bib_number": "123",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "ESP",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "ESP",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230151",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:48:00+02:00",
+            "finish_time": "2026-04-26T11:55:35+02:00",
+            "time": "455.000",
+            "time_behind": "48.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1934,
+                "name": {
+                  "de": "Spain",
+                  "en": "Spain",
+                  "fr": "Spain",
+                  "it": "Spain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175834,
+        "class_id": 727,
+        "name": {
+          "de": "M*QF:5",
+          "en": "M*QF:5",
+          "fr": "M*QF:5",
+          "it": "M*QF:5"
+        },
+        "short_name": "M*QF:5",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 10,
+        "entries": [
+          {
+            "id": 3078287,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Zoltan",
+            "lastname": "Bujdoso",
+            "bib_number": "126",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202396",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:54:00+02:00",
+            "finish_time": "2026-04-26T12:00:41+02:00",
+            "time": "401.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078288,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Kasper",
+            "lastname": "Harlem Fosser",
+            "bib_number": "125",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202355",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:54:00+02:00",
+            "finish_time": "2026-04-26T12:00:51+02:00",
+            "time": "411.000",
+            "time_behind": "10.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078289,
+            "type": "individual",
+            "competitor_id": 8950,
+            "firstname": "Timo",
+            "lastname": "Suter",
+            "bib_number": "127",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8572023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:54:00+02:00",
+            "finish_time": "2026-04-26T12:00:53+02:00",
+            "time": "413.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078290,
+            "type": "individual",
+            "competitor_id": 12610,
+            "firstname": "Jakub",
+            "lastname": "Glonek",
+            "bib_number": "128",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230158",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:54:00+02:00",
+            "finish_time": "2026-04-26T12:00:54+02:00",
+            "time": "414.000",
+            "time_behind": "13.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078291,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Santeri",
+            "lastname": "Kirjavainen",
+            "bib_number": "129",
+            "sex_slug": "male",
+            "birth_year": 2003,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230169",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:54:00+02:00",
+            "finish_time": "2026-04-26T12:01:15+02:00",
+            "time": "435.000",
+            "time_behind": "34.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078292,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Otto",
+            "lastname": "Kaario",
+            "bib_number": "130",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230207",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T11:54:00+02:00",
+            "finish_time": "2026-04-26T12:01:29+02:00",
+            "time": "449.000",
+            "time_behind": "48.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175835,
+        "class_id": 728,
+        "name": {
+          "de": "M*QF:6",
+          "en": "M*QF:6",
+          "fr": "M*QF:6",
+          "it": "M*QF:6"
+        },
+        "short_name": "M*QF:6",
+        "course_length": 2100,
+        "course_climb": 25,
+        "course_control_count": 15,
+        "sort_order": 11,
+        "entries": [
+          {
+            "id": 3078293,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Guilhem",
+            "lastname": "Verove",
+            "bib_number": "132",
+            "sex_slug": "male",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230137",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T12:00:00+02:00",
+            "finish_time": "2026-04-26T12:06:39+02:00",
+            "time": "399.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078294,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Adrien",
+            "lastname": "Delenne",
+            "bib_number": "135",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T12:00:00+02:00",
+            "finish_time": "2026-04-26T12:06:42+02:00",
+            "time": "402.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078295,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Yannick",
+            "lastname": "Michiels",
+            "bib_number": "131",
+            "sex_slug": "male",
+            "birth_year": 1991,
+            "city": "BEL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "BEL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230148",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T12:00:00+02:00",
+            "finish_time": "2026-04-26T12:06:47+02:00",
+            "time": "407.000",
+            "time_behind": "8.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1946,
+                "name": {
+                  "de": "Belgium",
+                  "en": "Belgium",
+                  "fr": "Belgium",
+                  "it": "Belgium"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078296,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Emil",
+            "lastname": "Svensk",
+            "bib_number": "134",
+            "sex_slug": "male",
+            "birth_year": 1993,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230185",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T12:00:00+02:00",
+            "finish_time": "2026-04-26T12:06:48+02:00",
+            "time": "408.000",
+            "time_behind": "9.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078297,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Havard Sandstad",
+            "lastname": "Eidsmo",
+            "bib_number": "136",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202366",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T12:00:00+02:00",
+            "finish_time": "2026-04-26T12:06:53+02:00",
+            "time": "413.000",
+            "time_behind": "14.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078298,
+            "type": "individual",
+            "competitor_id": 9105,
+            "firstname": "Daniel",
+            "lastname": "Hubmann",
+            "bib_number": "133",
+            "sex_slug": "male",
+            "birth_year": 1983,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8892023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T12:00:00+02:00",
+            "finish_time": "2026-04-26T12:07:16+02:00",
+            "time": "436.000",
+            "time_behind": "37.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175836,
+        "class_id": 6093,
+        "name": {
+          "de": "W*SF:1",
+          "en": "W*SF:1",
+          "fr": "W*SF:1",
+          "it": "W*SF:1"
+        },
+        "short_name": "W*SF:1",
+        "course_length": 1700,
+        "course_climb": 20,
+        "course_control_count": 12,
+        "sort_order": 12,
+        "entries": [
+          {
+            "id": 3078299,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Malin",
+            "lastname": "Agervig Kristiansson",
+            "bib_number": "8",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230149",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:09:00+02:00",
+            "finish_time": "2026-04-26T13:15:35+02:00",
+            "time": "395.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078300,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Pia Young",
+            "lastname": "Vik",
+            "bib_number": "2",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202393",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:09:00+02:00",
+            "finish_time": "2026-04-26T13:15:36+02:00",
+            "time": "396.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078301,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Sanna",
+            "lastname": "Fast",
+            "bib_number": "7",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230222",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:09:00+02:00",
+            "finish_time": "2026-04-26T13:15:36+02:00",
+            "time": "396.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078302,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Tereza",
+            "lastname": "Rauturier",
+            "bib_number": "1",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230156",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:09:00+02:00",
+            "finish_time": "2026-04-26T13:15:46+02:00",
+            "time": "406.000",
+            "time_behind": "11.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078303,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Grace",
+            "lastname": "Molloy",
+            "bib_number": "3",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "GBR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "GBR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230082",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:09:00+02:00",
+            "finish_time": "2026-04-26T13:15:50+02:00",
+            "time": "410.000",
+            "time_behind": "15.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1937,
+                "name": {
+                  "de": "Great Britain",
+                  "en": "Great Britain",
+                  "fr": "Great Britain",
+                  "it": "Great Britain"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078304,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Venla",
+            "lastname": "Harju",
+            "bib_number": "10",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230197",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:09:00+02:00",
+            "finish_time": "2026-04-26T13:15:56+02:00",
+            "time": "416.000",
+            "time_behind": "21.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175837,
+        "class_id": 6094,
+        "name": {
+          "de": "W*SF:2",
+          "en": "W*SF:2",
+          "fr": "W*SF:2",
+          "it": "W*SF:2"
+        },
+        "short_name": "W*SF:2",
+        "course_length": 1700,
+        "course_climb": 20,
+        "course_control_count": 12,
+        "sort_order": 13,
+        "entries": [
+          {
+            "id": 3078305,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hedvig Valbjorn",
+            "lastname": "Gydesen",
+            "bib_number": "15",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230163",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:22:00+02:00",
+            "finish_time": "2026-04-26T13:28:42+02:00",
+            "time": "402.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078306,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Maija",
+            "lastname": "Sianoja",
+            "bib_number": "24",
+            "sex_slug": "female",
+            "birth_year": 1988,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230193",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:22:00+02:00",
+            "finish_time": "2026-04-26T13:28:45+02:00",
+            "time": "405.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078307,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Cecile",
+            "lastname": "Calandry",
+            "bib_number": "13",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8320230",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:22:00+02:00",
+            "finish_time": "2026-04-26T13:28:46+02:00",
+            "time": "406.000",
+            "time_behind": "4.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078308,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Annabelle",
+            "lastname": "Delenne",
+            "bib_number": "23",
+            "sex_slug": "female",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8520236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:22:00+02:00",
+            "finish_time": "2026-04-26T13:28:47+02:00",
+            "time": "407.000",
+            "time_behind": "5.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078309,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hanna",
+            "lastname": "Lundberg",
+            "bib_number": "21",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230138",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:22:00+02:00",
+            "finish_time": "2026-04-26T13:28:48+02:00",
+            "time": "408.000",
+            "time_behind": "6.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078310,
+            "type": "individual",
+            "competitor_id": 12965,
+            "firstname": "Natalia",
+            "lastname": "Gemperle",
+            "bib_number": "14",
+            "sex_slug": "female",
+            "birth_year": 1990,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230225",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:22:00+02:00",
+            "finish_time": "2026-04-26T13:28:54+02:00",
+            "time": "414.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175838,
+        "class_id": 6095,
+        "name": {
+          "de": "W*SF:3",
+          "en": "W*SF:3",
+          "fr": "W*SF:3",
+          "it": "W*SF:3"
+        },
+        "short_name": "W*SF:3",
+        "course_length": 1700,
+        "course_climb": 20,
+        "course_control_count": 12,
+        "sort_order": 14,
+        "entries": [
+          {
+            "id": 3078311,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Victoria",
+            "lastname": "Haestad Bjornstad",
+            "bib_number": "26",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202379",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:35:00+02:00",
+            "finish_time": "2026-04-26T13:41:37+02:00",
+            "time": "397.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078312,
+            "type": "individual",
+            "competitor_id": 8864,
+            "firstname": "Simona",
+            "lastname": "Aebersold",
+            "bib_number": "32",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8832023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:35:00+02:00",
+            "finish_time": "2026-04-26T13:41:38+02:00",
+            "time": "398.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078313,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Alva",
+            "lastname": "Sonesson",
+            "bib_number": "29",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820232",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:35:00+02:00",
+            "finish_time": "2026-04-26T13:41:49+02:00",
+            "time": "409.000",
+            "time_behind": "12.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078314,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Ida",
+            "lastname": "Agervig Kristiansson",
+            "bib_number": "31",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230172",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:35:00+02:00",
+            "finish_time": "2026-04-26T13:41:52+02:00",
+            "time": "412.000",
+            "time_behind": "15.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078315,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Inka",
+            "lastname": "Nurminen",
+            "bib_number": "27",
+            "sex_slug": "female",
+            "birth_year": 2000,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230198",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:35:00+02:00",
+            "finish_time": "2026-04-26T13:41:53+02:00",
+            "time": "413.000",
+            "time_behind": "16.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078316,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hanne",
+            "lastname": "Hilo",
+            "bib_number": "33",
+            "sex_slug": "female",
+            "birth_year": 2002,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230226",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:35:00+02:00",
+            "finish_time": "2026-04-26T13:42:22+02:00",
+            "time": "442.000",
+            "time_behind": "45.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175839,
+        "class_id": 6090,
+        "name": {
+          "de": "M*SF:1",
+          "en": "M*SF:1",
+          "fr": "M*SF:1",
+          "it": "M*SF:1"
+        },
+        "short_name": "M*SF:1",
+        "course_length": 1700,
+        "course_climb": 20,
+        "course_control_count": 12,
+        "sort_order": 15,
+        "entries": [
+          {
+            "id": 3078317,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Isac",
+            "lastname": "von Krusenstierna",
+            "bib_number": "107",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230233",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:50:00+02:00",
+            "finish_time": "2026-04-26T13:55:44+02:00",
+            "time": "344.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078318,
+            "type": "individual",
+            "competitor_id": 15504,
+            "firstname": "Tuomas",
+            "lastname": "Heikkila",
+            "bib_number": "101",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230187",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:50:00+02:00",
+            "finish_time": "2026-04-26T13:55:44+02:00",
+            "time": "344.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078319,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Aaro",
+            "lastname": "Aho",
+            "bib_number": "104",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8420234",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:50:00+02:00",
+            "finish_time": "2026-04-26T13:55:44+02:00",
+            "time": "344.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078320,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Ferenc",
+            "lastname": "Jonas",
+            "bib_number": "111",
+            "sex_slug": "male",
+            "birth_year": 2001,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8120238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:50:00+02:00",
+            "finish_time": "2026-04-26T13:55:47+02:00",
+            "time": "347.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078321,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Gustav",
+            "lastname": "Runefors",
+            "bib_number": "105",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230208",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:50:00+02:00",
+            "finish_time": "2026-04-26T13:55:51+02:00",
+            "time": "351.000",
+            "time_behind": "7.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078322,
+            "type": "individual",
+            "competitor_id": 8794,
+            "firstname": "Tino",
+            "lastname": "Polsini",
+            "bib_number": "108",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8852023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T13:50:00+02:00",
+            "finish_time": "2026-04-26T13:56:06+02:00",
+            "time": "366.000",
+            "time_behind": "22.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175840,
+        "class_id": 6091,
+        "name": {
+          "de": "M*SF:2",
+          "en": "M*SF:2",
+          "fr": "M*SF:2",
+          "it": "M*SF:2"
+        },
+        "short_name": "M*SF:2",
+        "course_length": 1700,
+        "course_climb": 20,
+        "course_control_count": 12,
+        "sort_order": 16,
+        "entries": [
+          {
+            "id": 3078323,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Eirik Langedal",
+            "lastname": "Breivik",
+            "bib_number": "120",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8220235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:02:00+02:00",
+            "finish_time": "2026-04-26T14:07:40+02:00",
+            "time": "340.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078324,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Axel",
+            "lastname": "Granqvist",
+            "bib_number": "116",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230223",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:02:00+02:00",
+            "finish_time": "2026-04-26T14:07:41+02:00",
+            "time": "341.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078325,
+            "type": "individual",
+            "competitor_id": 8097,
+            "firstname": "Benjamin",
+            "lastname": "Wey",
+            "bib_number": "119",
+            "sex_slug": "male",
+            "birth_year": 2003,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8702023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:02:00+02:00",
+            "finish_time": "2026-04-26T14:07:42+02:00",
+            "time": "342.000",
+            "time_behind": "2.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078326,
+            "type": "individual",
+            "competitor_id": 11975,
+            "firstname": "Fabian",
+            "lastname": "Aebersold",
+            "bib_number": "117",
+            "sex_slug": "male",
+            "birth_year": 2000,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820238",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:02:00+02:00",
+            "finish_time": "2026-04-26T14:07:43+02:00",
+            "time": "343.000",
+            "time_behind": "3.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078327,
+            "type": "individual",
+            "competitor_id": 12304,
+            "firstname": "Mathieu",
+            "lastname": "Perrin",
+            "bib_number": "118",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8552023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:02:00+02:00",
+            "finish_time": "2026-04-26T14:07:48+02:00",
+            "time": "348.000",
+            "time_behind": "8.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078328,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Tomas",
+            "lastname": "Krivda",
+            "bib_number": "121",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "CZE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "CZE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230170",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:02:00+02:00",
+            "finish_time": "2026-04-26T14:08:04+02:00",
+            "time": "364.000",
+            "time_behind": "24.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 14038,
+                "name": {
+                  "de": "Czechia",
+                  "en": "Czechia",
+                  "fr": "Czechia",
+                  "it": "Czechia"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175841,
+        "class_id": 6092,
+        "name": {
+          "de": "M*SF:3",
+          "en": "M*SF:3",
+          "fr": "M*SF:3",
+          "it": "M*SF:3"
+        },
+        "short_name": "M*SF:3",
+        "course_length": 1700,
+        "course_climb": 20,
+        "course_control_count": 12,
+        "sort_order": 17,
+        "entries": [
+          {
+            "id": 3078329,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Kasper",
+            "lastname": "Harlem Fosser",
+            "bib_number": "125",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202355",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:14:00+02:00",
+            "finish_time": "2026-04-26T14:19:42+02:00",
+            "time": "342.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078330,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Guilhem",
+            "lastname": "Verove",
+            "bib_number": "132",
+            "sex_slug": "male",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230137",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:14:00+02:00",
+            "finish_time": "2026-04-26T14:19:42+02:00",
+            "time": "342.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078331,
+            "type": "individual",
+            "competitor_id": 8950,
+            "firstname": "Timo",
+            "lastname": "Suter",
+            "bib_number": "127",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8572023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:14:00+02:00",
+            "finish_time": "2026-04-26T14:19:43+02:00",
+            "time": "343.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078332,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Adrien",
+            "lastname": "Delenne",
+            "bib_number": "135",
+            "sex_slug": "male",
+            "birth_year": 1996,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8820236",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:14:00+02:00",
+            "finish_time": "2026-04-26T14:19:49+02:00",
+            "time": "349.000",
+            "time_behind": "7.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078333,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Zoltan",
+            "lastname": "Bujdoso",
+            "bib_number": "126",
+            "sex_slug": "male",
+            "birth_year": 2002,
+            "city": "HUN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "HUN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202396",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:14:00+02:00",
+            "finish_time": "2026-04-26T14:19:55+02:00",
+            "time": "355.000",
+            "time_behind": "13.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1938,
+                "name": {
+                  "de": "Hungary",
+                  "en": "Hungary",
+                  "fr": "Hungary",
+                  "it": "Hungary"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078334,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Yannick",
+            "lastname": "Michiels",
+            "bib_number": "131",
+            "sex_slug": "male",
+            "birth_year": 1991,
+            "city": "BEL",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "BEL",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230148",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:14:00+02:00",
+            "finish_time": "2026-04-26T14:20:00+02:00",
+            "time": "360.000",
+            "time_behind": "18.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1946,
+                "name": {
+                  "de": "Belgium",
+                  "en": "Belgium",
+                  "fr": "Belgium",
+                  "it": "Belgium"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175842,
+        "class_id": 6097,
+        "name": {
+          "de": "W*FIN:A",
+          "en": "W*FIN:A",
+          "fr": "W*FIN:A",
+          "it": "W*FIN:A"
+        },
+        "short_name": "W*FIN:A",
+        "course_length": 1800,
+        "course_climb": 60,
+        "course_control_count": 13,
+        "sort_order": 18,
+        "entries": [
+          {
+            "id": 3078335,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Hedvig Valbjorn",
+            "lastname": "Gydesen",
+            "bib_number": "15",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230163",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:28:00+02:00",
+            "finish_time": "2026-04-26T14:36:33+02:00",
+            "time": "513.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078336,
+            "type": "individual",
+            "competitor_id": 8864,
+            "firstname": "Simona",
+            "lastname": "Aebersold",
+            "bib_number": "32",
+            "sex_slug": "female",
+            "birth_year": 1998,
+            "city": "SUI",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SUI",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8832023",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:28:00+02:00",
+            "finish_time": "2026-04-26T14:36:33+02:00",
+            "time": "513.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1943,
+                "name": {
+                  "de": "Switzerland",
+                  "en": "Switzerland",
+                  "fr": "Switzerland",
+                  "it": "Switzerland"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078337,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Maija",
+            "lastname": "Sianoja",
+            "bib_number": "24",
+            "sex_slug": "female",
+            "birth_year": 1988,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230193",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:28:00+02:00",
+            "finish_time": "2026-04-26T14:36:34+02:00",
+            "time": "514.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078338,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Victoria",
+            "lastname": "Haestad Bjornstad",
+            "bib_number": "26",
+            "sex_slug": "female",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202379",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:28:00+02:00",
+            "finish_time": "2026-04-26T14:36:48+02:00",
+            "time": "528.000",
+            "time_behind": "15.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078339,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Pia Young",
+            "lastname": "Vik",
+            "bib_number": "2",
+            "sex_slug": "female",
+            "birth_year": 2003,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202393",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:28:00+02:00",
+            "finish_time": "2026-04-26T14:37:30+02:00",
+            "time": "570.000",
+            "time_behind": "57.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078340,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Malin",
+            "lastname": "Agervig Kristiansson",
+            "bib_number": "8",
+            "sex_slug": "female",
+            "birth_year": 2001,
+            "city": "DEN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "DEN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230149",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:28:00+02:00",
+            "finish_time": "2026-04-26T14:37:32+02:00",
+            "time": "572.000",
+            "time_behind": "59.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1931,
+                "name": {
+                  "de": "Denmark",
+                  "en": "Denmark",
+                  "fr": "Denmark",
+                  "it": "Denmark"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 175843,
+        "class_id": 6096,
+        "name": {
+          "de": "M*FIN:A",
+          "en": "M*FIN:A",
+          "fr": "M*FIN:A",
+          "it": "M*FIN:A"
+        },
+        "short_name": "M*FIN:A",
+        "course_length": 1800,
+        "course_climb": 60,
+        "course_control_count": 13,
+        "sort_order": 19,
+        "entries": [
+          {
+            "id": 3078341,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Kasper",
+            "lastname": "Harlem Fosser",
+            "bib_number": "125",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8202355",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:43:30+02:00",
+            "finish_time": "2026-04-26T14:50:39+02:00",
+            "time": "429.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078342,
+            "type": "individual",
+            "competitor_id": 15504,
+            "firstname": "Tuomas",
+            "lastname": "Heikkila",
+            "bib_number": "101",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "FIN",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FIN",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230187",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:43:30+02:00",
+            "finish_time": "2026-04-26T14:50:40+02:00",
+            "time": "430.000",
+            "time_behind": "1.000",
+            "time_adjustment": null,
+            "position": 2,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 457,
+                "name": {
+                  "de": "Finland",
+                  "en": "Finland",
+                  "fr": "Finland",
+                  "it": "Finland"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078343,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Eirik Langedal",
+            "lastname": "Breivik",
+            "bib_number": "120",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "NOR",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "NOR",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8220235",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:43:30+02:00",
+            "finish_time": "2026-04-26T14:51:09+02:00",
+            "time": "459.000",
+            "time_behind": "30.000",
+            "time_adjustment": null,
+            "position": 3,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1954,
+                "name": {
+                  "de": "Norway",
+                  "en": "Norway",
+                  "fr": "Norway",
+                  "it": "Norway"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078344,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Guilhem",
+            "lastname": "Verove",
+            "bib_number": "132",
+            "sex_slug": "male",
+            "birth_year": 2004,
+            "city": "FRA",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "FRA",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230137",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:43:30+02:00",
+            "finish_time": "2026-04-26T14:51:14+02:00",
+            "time": "464.000",
+            "time_behind": "35.000",
+            "time_adjustment": null,
+            "position": 4,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 1587,
+                "name": {
+                  "de": "France",
+                  "en": "France",
+                  "fr": "France",
+                  "it": "France"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078345,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Isac",
+            "lastname": "von Krusenstierna",
+            "bib_number": "107",
+            "sex_slug": "male",
+            "birth_year": 1998,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230233",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:43:30+02:00",
+            "finish_time": "2026-04-26T14:51:48+02:00",
+            "time": "498.000",
+            "time_behind": "69.000",
+            "time_adjustment": null,
+            "position": 5,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          },
+          {
+            "id": 3078346,
+            "type": "individual",
+            "competitor_id": null,
+            "firstname": "Axel",
+            "lastname": "Granqvist",
+            "bib_number": "116",
+            "sex_slug": "male",
+            "birth_year": 1999,
+            "city": "SWE",
+            "zip": null,
+            "solv_number": null,
+            "iof_id": null,
+            "nationality": "SWE",
+            "control_card_system_slug": "sportident",
+            "control_card_number": "8230223",
+            "course_length_override": null,
+            "leg": null,
+            "leg_order": null,
+            "start_time": "2026-04-26T14:43:30+02:00",
+            "finish_time": "2026-04-26T14:52:54+02:00",
+            "time": "564.000",
+            "time_behind": "135.000",
+            "time_adjustment": null,
+            "position": 6,
+            "overall_time": null,
+            "overall_position": null,
+            "iof_status_code": "OK",
+            "swiss_status_text": null,
+            "clubs": [
+              {
+                "id": 2182,
+                "name": {
+                  "de": "Sweden",
+                  "en": "Sweden",
+                  "fr": "Sweden",
+                  "it": "Sweden"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 1933,
+        "name": {
+          "de": "Austria",
+          "en": "Austria",
+          "fr": "Austria",
+          "it": "Austria"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1946,
+        "name": {
+          "de": "Belgium",
+          "en": "Belgium",
+          "fr": "Belgium",
+          "it": "Belgium"
+        },
+        "is_official": false
+      },
+      {
+        "id": 14038,
+        "name": {
+          "de": "Czechia",
+          "en": "Czechia",
+          "fr": "Czechia",
+          "it": "Czechia"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1931,
+        "name": {
+          "de": "Denmark",
+          "en": "Denmark",
+          "fr": "Denmark",
+          "it": "Denmark"
+        },
+        "is_official": false
+      },
+      {
+        "id": 457,
+        "name": {
+          "de": "Finland",
+          "en": "Finland",
+          "fr": "Finland",
+          "it": "Finland"
+        },
+        "is_official": true
+      },
+      {
+        "id": 1587,
+        "name": {
+          "de": "France",
+          "en": "France",
+          "fr": "France",
+          "it": "France"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1937,
+        "name": {
+          "de": "Great Britain",
+          "en": "Great Britain",
+          "fr": "Great Britain",
+          "it": "Great Britain"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1938,
+        "name": {
+          "de": "Hungary",
+          "en": "Hungary",
+          "fr": "Hungary",
+          "it": "Hungary"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1940,
+        "name": {
+          "de": "Italy",
+          "en": "Italy",
+          "fr": "Italy",
+          "it": "Italy"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1942,
+        "name": {
+          "de": "Latvia",
+          "en": "Latvia",
+          "fr": "Latvia",
+          "it": "Latvia"
+        },
+        "is_official": false
+      },
+      {
+        "id": 9440,
+        "name": {
+          "de": "New Zealand",
+          "en": "New Zealand",
+          "fr": "New Zealand",
+          "it": "New Zealand"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1954,
+        "name": {
+          "de": "Norway",
+          "en": "Norway",
+          "fr": "Norway",
+          "it": "Norway"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1944,
+        "name": {
+          "de": "Poland",
+          "en": "Poland",
+          "fr": "Poland",
+          "it": "Poland"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1934,
+        "name": {
+          "de": "Spain",
+          "en": "Spain",
+          "fr": "Spain",
+          "it": "Spain"
+        },
+        "is_official": false
+      },
+      {
+        "id": 2182,
+        "name": {
+          "de": "Sweden",
+          "en": "Sweden",
+          "fr": "Sweden",
+          "it": "Sweden"
+        },
+        "is_official": false
+      },
+      {
+        "id": 1943,
+        "name": {
+          "de": "Switzerland",
+          "en": "Switzerland",
+          "fr": "Switzerland",
+          "it": "Switzerland"
+        },
+        "is_official": false
+      }
+    ]
+  }
+}

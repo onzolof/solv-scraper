@@ -1,0 +1,799 @@
+{
+  "data": {
+    "id": "01a26fc6-d218-7620-9187-0ce1884894c7",
+    "fixture": {
+      "id": "01a26f9d-72fd-729b-9d02-119bfd1c3bcd",
+      "legacy_unique_id": 13381,
+      "name": {
+        "de": "Harzer-Staffel"
+      },
+      "start_date": "2026-09-19",
+      "classification_slug": "regional",
+      "championship_slug": null,
+      "clubs": [
+        {
+          "id": 44,
+          "name": {
+            "de": "OLC Omström Sense",
+            "en": "OLC Omström Sense",
+            "fr": "OLC Omström Sense",
+            "it": "OLC Omström Sense"
+          },
+          "sort_order": 0
+        }
+      ]
+    },
+    "legacy_id": 8379,
+    "type": "side_event",
+    "name": {
+      "de": "Kinder-Staffel"
+    },
+    "description": {
+      "de": "Rangliste als <a href=\"https://archiv.o-l.ch/2026/HARZERST26_Kinder.pdf\">PDF</a>"
+    },
+    "pdf_url": null,
+    "is_provisional": false,
+    "is_published": true,
+    "has_split_times": false,
+    "result_list_status_slug": "complete",
+    "software_slug": "orware",
+    "version": 3,
+    "zero_time": "12:15:00",
+    "generated_at": "2026-09-19",
+    "result_list_classes": [
+      {
+        "id": 178049,
+        "class_id": 7613,
+        "name": {
+          "de": "KINDER",
+          "en": "KINDER",
+          "fr": "KINDER",
+          "it": "KINDER"
+        },
+        "short_name": "KINDER",
+        "course_length": null,
+        "course_climb": null,
+        "course_control_count": null,
+        "sort_order": 0,
+        "entries": [
+          {
+            "id": 177438,
+            "type": "team",
+            "name": {
+              "de": "ANCO-Atchoum"
+            },
+            "bib_number": "54",
+            "clubs": [
+              {
+                "id": 33249,
+                "name": {
+                  "de": "ANCO-Atchoum",
+                  "en": "ANCO-Atchoum",
+                  "fr": "ANCO-Atchoum",
+                  "it": "ANCO-Atchoum"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "2079.000",
+            "time_behind": "0.000",
+            "time_adjustment": null,
+            "position": 1,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3133853,
+                "type": "member",
+                "competitor_id": 11035,
+                "firstname": "Lena",
+                "lastname": "Lauenstein",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2015,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1341.000",
+                "time_behind": "484.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": "2079.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33249,
+                    "name": {
+                      "de": "ANCO-Atchoum",
+                      "en": "ANCO-Atchoum",
+                      "fr": "ANCO-Atchoum",
+                      "it": "ANCO-Atchoum"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3133854,
+                "type": "member",
+                "competitor_id": 11034,
+                "firstname": "Matti",
+                "lastname": "Lauenstein",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2013,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "738.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "2079.000",
+                "overall_position": 1,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33249,
+                    "name": {
+                      "de": "ANCO-Atchoum",
+                      "en": "ANCO-Atchoum",
+                      "fr": "ANCO-Atchoum",
+                      "it": "ANCO-Atchoum"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 177439,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense Julou"
+            },
+            "bib_number": "57",
+            "clubs": [
+              {
+                "id": 33250,
+                "name": {
+                  "de": "OLC Omström Sense Julou",
+                  "en": "OLC Omström Sense Julou",
+                  "fr": "OLC Omström Sense Julou",
+                  "it": "OLC Omström Sense Julou"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "2414.000",
+            "time_behind": "335.000",
+            "time_adjustment": null,
+            "position": 2,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3133855,
+                "type": "member",
+                "competitor_id": 14738,
+                "firstname": "Julien",
+                "lastname": "Rohrer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2013,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "857.000",
+                "time_behind": "0.000",
+                "time_adjustment": null,
+                "position": 1,
+                "overall_time": "2414.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33250,
+                    "name": {
+                      "de": "OLC Omström Sense Julou",
+                      "en": "OLC Omström Sense Julou",
+                      "fr": "OLC Omström Sense Julou",
+                      "it": "OLC Omström Sense Julou"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3133856,
+                "type": "member",
+                "competitor_id": null,
+                "firstname": "Malou",
+                "lastname": "Hermiz",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2017,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1557.000",
+                "time_behind": "819.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "2414.000",
+                "overall_position": 2,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33250,
+                    "name": {
+                      "de": "OLC Omström Sense Julou",
+                      "en": "OLC Omström Sense Julou",
+                      "fr": "OLC Omström Sense Julou",
+                      "it": "OLC Omström Sense Julou"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 177440,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense"
+            },
+            "bib_number": "52",
+            "clubs": [
+              {
+                "id": 44,
+                "name": {
+                  "de": "OLC Omström Sense",
+                  "en": "OLC Omström Sense",
+                  "fr": "OLC Omström Sense",
+                  "it": "OLC Omström Sense"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "2437.000",
+            "time_behind": "358.000",
+            "time_adjustment": null,
+            "position": 3,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3133857,
+                "type": "member",
+                "competitor_id": 14915,
+                "firstname": "Elina",
+                "lastname": "Ruch",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2015,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1365.000",
+                "time_behind": "508.000",
+                "time_adjustment": null,
+                "position": 4,
+                "overall_time": "2437.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 44,
+                    "name": {
+                      "de": "OLC Omström Sense",
+                      "en": "OLC Omström Sense",
+                      "fr": "OLC Omström Sense",
+                      "it": "OLC Omström Sense"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3133858,
+                "type": "member",
+                "competitor_id": 14843,
+                "firstname": "Elin",
+                "lastname": "Tschumi",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2013,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1072.000",
+                "time_behind": "334.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "2437.000",
+                "overall_position": 3,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 44,
+                    "name": {
+                      "de": "OLC Omström Sense",
+                      "en": "OLC Omström Sense",
+                      "fr": "OLC Omström Sense",
+                      "it": "OLC Omström Sense"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 177441,
+            "type": "team",
+            "name": {
+              "de": "Bucheggberger OL"
+            },
+            "bib_number": "56",
+            "clubs": [
+              {
+                "id": 15,
+                "name": {
+                  "de": "Bucheggberger OL",
+                  "en": "Bucheggberger OL",
+                  "fr": "Bucheggberger OL",
+                  "it": "Bucheggberger OL"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": "3850.000",
+            "time_behind": "1771.000",
+            "time_adjustment": null,
+            "position": 4,
+            "iof_status_code": "OK",
+            "members": [
+              {
+                "id": 3133859,
+                "type": "member",
+                "competitor_id": 15205,
+                "firstname": "Simon",
+                "lastname": "Wyss",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2015,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1361.000",
+                "time_behind": "504.000",
+                "time_adjustment": null,
+                "position": 3,
+                "overall_time": "3850.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 15,
+                    "name": {
+                      "de": "Bucheggberger OL",
+                      "en": "Bucheggberger OL",
+                      "fr": "Bucheggberger OL",
+                      "it": "Bucheggberger OL"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3133860,
+                "type": "member",
+                "competitor_id": 15662,
+                "firstname": "Anina",
+                "lastname": "Wyss",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2018,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "2489.000",
+                "time_behind": "1751.000",
+                "time_adjustment": null,
+                "position": 5,
+                "overall_time": "3850.000",
+                "overall_position": 4,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 15,
+                    "name": {
+                      "de": "Bucheggberger OL",
+                      "en": "Bucheggberger OL",
+                      "fr": "Bucheggberger OL",
+                      "it": "Bucheggberger OL"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 177442,
+            "type": "team",
+            "name": {
+              "de": "OLC Omström Sense"
+            },
+            "bib_number": "51",
+            "clubs": [
+              {
+                "id": 44,
+                "name": {
+                  "de": "OLC Omström Sense",
+                  "en": "OLC Omström Sense",
+                  "fr": "OLC Omström Sense",
+                  "it": "OLC Omström Sense"
+                },
+                "is_official": true,
+                "individual_club_ids": []
+              }
+            ],
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "iof_status_code": null,
+            "members": [
+              {
+                "id": 3133861,
+                "type": "member",
+                "competitor_id": 14916,
+                "firstname": "Maëlle",
+                "lastname": "Ruch",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2015,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": null,
+                "time_behind": null,
+                "time_adjustment": null,
+                "position": null,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": null,
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 44,
+                    "name": {
+                      "de": "OLC Omström Sense",
+                      "en": "OLC Omström Sense",
+                      "fr": "OLC Omström Sense",
+                      "it": "OLC Omström Sense"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3133862,
+                "type": "member",
+                "competitor_id": 14737,
+                "firstname": "Lysa",
+                "lastname": "Rohrer",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2014,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1028.000",
+                "time_behind": "290.000",
+                "time_adjustment": null,
+                "position": 2,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 44,
+                    "name": {
+                      "de": "OLC Omström Sense",
+                      "en": "OLC Omström Sense",
+                      "fr": "OLC Omström Sense",
+                      "it": "OLC Omström Sense"
+                    },
+                    "is_official": true,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 177443,
+            "type": "team",
+            "name": {
+              "de": "OLG Bern-Jung Pelikane"
+            },
+            "bib_number": "53",
+            "clubs": [
+              {
+                "id": 33251,
+                "name": {
+                  "de": "OLG Bern-Jung Pelikane",
+                  "en": "OLG Bern-Jung Pelikane",
+                  "fr": "OLG Bern-Jung Pelikane",
+                  "it": "OLG Bern-Jung Pelikane"
+                },
+                "is_official": false,
+                "individual_club_ids": []
+              }
+            ],
+            "time": null,
+            "time_behind": null,
+            "time_adjustment": null,
+            "position": null,
+            "iof_status_code": null,
+            "members": [
+              {
+                "id": 3133863,
+                "type": "member",
+                "competitor_id": 14741,
+                "firstname": "Ursina",
+                "lastname": "Steinlin",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2018,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 1,
+                "leg_order": 1,
+                "start_time": null,
+                "finish_time": null,
+                "time": "1847.000",
+                "time_behind": "990.000",
+                "time_adjustment": null,
+                "position": 5,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": "OK",
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33251,
+                    "name": {
+                      "de": "OLG Bern-Jung Pelikane",
+                      "en": "OLG Bern-Jung Pelikane",
+                      "fr": "OLG Bern-Jung Pelikane",
+                      "it": "OLG Bern-Jung Pelikane"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              },
+              {
+                "id": 3133864,
+                "type": "member",
+                "competitor_id": 14888,
+                "firstname": "Fadri",
+                "lastname": "Steinlin",
+                "bib_number": null,
+                "sex_slug": null,
+                "birth_year": 2015,
+                "city": null,
+                "zip": null,
+                "solv_number": null,
+                "iof_id": null,
+                "nationality": null,
+                "control_card_system_slug": null,
+                "control_card_number": null,
+                "course_length_override": null,
+                "leg": 2,
+                "leg_order": 2,
+                "start_time": null,
+                "finish_time": null,
+                "time": null,
+                "time_behind": null,
+                "time_adjustment": null,
+                "position": null,
+                "overall_time": null,
+                "overall_position": null,
+                "iof_status_code": null,
+                "swiss_status_text": null,
+                "clubs": [
+                  {
+                    "id": 33251,
+                    "name": {
+                      "de": "OLG Bern-Jung Pelikane",
+                      "en": "OLG Bern-Jung Pelikane",
+                      "fr": "OLG Bern-Jung Pelikane",
+                      "it": "OLG Bern-Jung Pelikane"
+                    },
+                    "is_official": false,
+                    "individual_club_ids": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "clubs": [
+      {
+        "id": 33249,
+        "name": {
+          "de": "ANCO-Atchoum",
+          "en": "ANCO-Atchoum",
+          "fr": "ANCO-Atchoum",
+          "it": "ANCO-Atchoum"
+        },
+        "is_official": false
+      },
+      {
+        "id": 15,
+        "name": {
+          "de": "Bucheggberger OL",
+          "en": "Bucheggberger OL",
+          "fr": "Bucheggberger OL",
+          "it": "Bucheggberger OL"
+        },
+        "is_official": true
+      },
+      {
+        "id": 44,
+        "name": {
+          "de": "OLC Omström Sense",
+          "en": "OLC Omström Sense",
+          "fr": "OLC Omström Sense",
+          "it": "OLC Omström Sense"
+        },
+        "is_official": true
+      },
+      {
+        "id": 33250,
+        "name": {
+          "de": "OLC Omström Sense Julou",
+          "en": "OLC Omström Sense Julou",
+          "fr": "OLC Omström Sense Julou",
+          "it": "OLC Omström Sense Julou"
+        },
+        "is_official": false
+      },
+      {
+        "id": 33251,
+        "name": {
+          "de": "OLG Bern-Jung Pelikane",
+          "en": "OLG Bern-Jung Pelikane",
+          "fr": "OLG Bern-Jung Pelikane",
+          "it": "OLG Bern-Jung Pelikane"
+        },
+        "is_official": false
+      }
+    ]
+  }
+}
